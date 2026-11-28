@@ -147,7 +147,7 @@ def carregar(env: Mapping[str, str]) -> Config:
     rate_cache_max_age_s = _ler_float(
         env, "RATE_CACHE_MAX_AGE_S", 60.0, 0.0, False, "número > 0"
     )
-    sell_timeout_ms = _ler_int(env, "SELL_TIMEOUT_MS", 1500, 1, "inteiro >= 1")
+    sell_timeout_ms = _ler_int(env, "SELL_TIMEOUT_MS", 2000, 1, "inteiro >= 1")
     sell_min_start_ms = _ler_int(env, "SELL_MIN_START_MS", 1000, 1, "inteiro >= 1")
     bonus_inline_timeout_ms = _ler_int(
         env, "BONUS_INLINE_TIMEOUT_MS", 800, 1, "inteiro >= 1"
@@ -163,7 +163,7 @@ def carregar(env: Mapping[str, str]) -> Config:
         env, "BONUS_WORKER_TIMEOUT_MS", 2000, 1, "inteiro >= 1"
     )
     breaker_threshold = _ler_float(
-        env, "BREAKER_THRESHOLD", 3.0, 0.0, False, "número > 0"
+        env, "BREAKER_THRESHOLD", 2.0, 0.0, False, "número > 0"
     )
     breaker_leak_per_s = _ler_float(
         env, "BREAKER_LEAK_PER_S", 0.1, 0.0, True, "número >= 0"

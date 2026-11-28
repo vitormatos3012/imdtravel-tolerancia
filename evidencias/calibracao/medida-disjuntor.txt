@@ -1,0 +1,40 @@
+
+[1m== BREAKER_THRESHOLD=3 (vazamento e tempo aberto como no compose)[0m
+   recriando AirlinesHub, Exchange e Fidelity sem falha
+   aquecimento: status 201, 941 ms
+   aquecimento: usd=469.50 rate=5.4826 rateAsOf="2026-11-28T22:31:54.054498022Z" (log ok)
+   ligando falha em airlineshub: FAULT_FLIGHT_P=1 FAULT_FLIGHT_TTL_SEC=3
+   compra 1: status 201, 1653 ms
+   compra 2: status 201, 1768 ms
+   compra 3: status 201, 1741 ms
+   compra 4: status 201, 1519 ms
+   compra 5: status 201, 1927 ms
+   compra 6: status 201, 378 ms
+   compra 7: status 201, 788 ms
+   compra 8: status 201, 382 ms
+   compra 9: status 201, 502 ms
+   compra 10: status 201, 668 ms
+   maior tempo: 1927 ms; status: 201=10 
+   chegadas ao /flight no AirlinesHub: 5 (sem disjuntor seriam 10)
+   eventos do disjuntor de flight: abriu=1 recusou=5 fechou=0
+
+[1m== BREAKER_THRESHOLD=2 (vazamento e tempo aberto como no compose)[0m
+   recriando AirlinesHub, Exchange e Fidelity sem falha
+   aquecimento: status 201, 713 ms
+   aquecimento: usd=469.50 rate=5.4835 rateAsOf="2026-11-28T22:32:50.863615408Z" (log ok)
+   ligando falha em airlineshub: FAULT_FLIGHT_P=1 FAULT_FLIGHT_TTL_SEC=3
+   compra 1: status 201, 1410 ms
+   compra 2: status 201, 1534 ms
+   compra 3: status 201, 1611 ms
+   compra 4: status 201, 405 ms
+   compra 5: status 201, 787 ms
+   compra 6: status 201, 465 ms
+   compra 7: status 201, 493 ms
+   compra 8: status 201, 576 ms
+   compra 9: status 201, 427 ms
+   compra 10: status 201, 388 ms
+   maior tempo: 1611 ms; status: 201=10 
+   chegadas ao /flight no AirlinesHub: 3 (sem disjuntor seriam 10)
+   eventos do disjuntor de flight: abriu=1 recusou=7 fechou=0
+
+   restaurando: serviços sem falha e IMDTravel reiniciado
