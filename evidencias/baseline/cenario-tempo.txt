@@ -1,0 +1,58 @@
+
+[1m== Cenário: tempo[0m
+   falha no endpoint de FLIGHT, serviço airlineshub: FAULT_FLIGHT_P=1 FAULT_FLIGHT_TTL_SEC=3
+   5 compras de IMD200 em 2026-12-05 para o usuário cen1795896784, uma a cada 1 s
+
+[1m== Preparando: recriando AirlinesHub, Exchange e Fidelity (falha ligada em airlineshub)[0m
+   pronto: estoque reiniciado, falha ligada em airlineshub, IMDTravel reiniciado
+
+[1m== Compras[0m
+   nº   t(s)   status duração   resultado
+   1    +0     201    3.961488s valueBRL=2582.53  rate=5.5006
+   2    +1     201    2.726411s valueBRL=2582.53  rate=5.5006
+   3    +2     201    1.722697s valueBRL=2582.53  rate=5.5006
+   4    +3     201    3.410586s valueBRL=2582.53  rate=5.5006
+   5    +4     201    2.464327s valueBRL=2582.53  rate=5.5006
+
+[1m== Balanço[0m
+   lendo o estoque pelo GET /flight (que também sofre o atraso)...
+   compras respondidas com 201                  5 de 5
+   compras respondidas com 500                  0
+   assentos consumidos no AirlinesHub           5  (estoque 20 → 15)
+   vendas registradas no IMDTravel (/sales)     5
+   bônus creditados no Fidelity                 5
+
+   ✓ estoque, vendas e bônus batem
+
+[1m== Caminho da compra cen1795896784-1 pelos logs (X-Correlation-Id)[0m
+   20:13:28.615  imdtravel  requisicao.recebida  ms=0  /buyTicket
+   20:13:28.622  airlineshub  requisicao.recebida  /flight?flight=IMD200&day=2026-12-05
+   20:13:28.623  airlineshub  falha.disparada  tipo=tempo
+   20:13:28.624  airlineshub  falha.aplicada  ms=2999  tipo=tempo
+   20:13:31.670  airlineshub  resposta.enviada  ms=3047  /flight?flight=IMD200&day=2026-12-05  status=200
+   20:13:31.673  imdtravel  dependencia.resposta  ms=3057.67  /flight  status=200
+   20:13:31.681  exchange  requisicao.recebida  /convert
+   20:13:31.737  exchange  resposta.enviada  ms=58  /convert  status=200
+   20:13:31.739  imdtravel  dependencia.resposta  ms=64.86  /convert  status=200
+   20:13:31.745  airlineshub  requisicao.recebida  /sell
+   20:13:32.562  airlineshub  resposta.enviada  ms=817  /sell  status=201
+   20:13:32.564  imdtravel  dependencia.resposta  ms=824.68  /sell  status=201
+   20:13:32.567  fidelity  requisicao.recebida  /bonus
+   20:13:32.571  fidelity  resposta.enviada  ms=3  /bonus  status=201
+   20:13:32.572  imdtravel  dependencia.resposta  ms=8.25  /bonus  status=201
+   20:13:32.573  imdtravel  resposta.enviada  ms=3957.87  /buyTicket  status=201
+
+[1m== Eventos da falha em airlineshub (todas as compras)[0m
+   20:13:28.623  cen1795896784-1  falha.disparada  fimJanela=20:13:31.623
+   20:13:28.624  cen1795896784-1  falha.aplicada  ms=2999  disparou=true  fimJanela=20:13:31.623
+   20:13:29.624  cen1795896784-2  falha.aplicada  ms=1999  disparou=false  fimJanela=20:13:31.623
+   20:13:30.627  cen1795896784-3  falha.aplicada  ms=996  disparou=false  fimJanela=20:13:31.623
+   20:13:31.633  cen1795896784-4  falha.disparada  fimJanela=20:13:34.633
+   20:13:31.633  cen1795896784-4  falha.janela.fechada  fimJanela=20:13:31.623
+   20:13:31.634  cen1795896784-4  falha.aplicada  ms=2999  disparou=true  fimJanela=20:13:34.633
+   20:13:32.634  cen1795896784-5  falha.aplicada  ms=1999  disparou=false  fimJanela=20:13:34.633
+   20:13:35.342  cen1795896784-leitura  falha.aplicada  ms=3000  disparou=true  fimJanela=20:13:38.342
+   20:13:35.342  cen1795896784-leitura  falha.disparada  fimJanela=20:13:38.342
+   20:13:35.342  cen1795896784-leitura  falha.janela.fechada  fimJanela=20:13:34.633
+
+   falha desligada: airlineshub recriado com os valores padrão (e IMDTravel reiniciado)

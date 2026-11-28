@@ -1,0 +1,384 @@
+
+################ p1: tests/parte2/p1-prazo.sh
+
+[1m== Caso a: cache frio, AirlinesHub pausado[0m
+   recriando AirlinesHub, Exchange e Fidelity sem falha
+   pausado: airlineshub
+   despausado: airlineshub
+   caso a (cache frio, AirlinesHub pausado): maior tempo = 30003 ms; status: 000=3 
+  FALHOU a: maior tempo < 5000 ms (foi 30003)
+  FALHOU a: nenhuma resposta 500 nem 000 (500=0, 000=3)
+  FALHOU a: todo status em {200,201,409,503} (3 fora)
+
+[1m== Caso b: cache quente, AirlinesHub pausado[0m
+   recriando AirlinesHub, Exchange e Fidelity sem falha
+   aquecimento: status 201, 1087 ms
+   aquecimento: usd=469.50 rate=5.5141 rateAsOf="2026-11-28T19:46:45.737905706Z" (log ok)
+   pausado: airlineshub
+   despausado: airlineshub
+   caso b (cache quente, AirlinesHub pausado): maior tempo = 30003 ms; status: 000=3 
+  FALHOU b: maior tempo < 5000 ms (foi 30003)
+  FALHOU b: nenhuma resposta 500 nem 000 (500=0, 000=3)
+  FALHOU b: todo status em {200,201,409,503} (3 fora)
+
+[1m== Caso c: cache frio, Exchange pausado[0m
+   recriando AirlinesHub, Exchange e Fidelity sem falha
+   pausado: exchange
+   despausado: exchange
+   caso c (cache frio, Exchange pausado): maior tempo = 30002 ms; status: 000=3 
+  FALHOU c: maior tempo < 5000 ms (foi 30002)
+  FALHOU c: nenhuma resposta 500 nem 000 (500=0, 000=3)
+  FALHOU c: todo status em {200,201,409,503} (3 fora)
+
+[1m== Caso d: cache quente, Exchange pausado[0m
+   recriando AirlinesHub, Exchange e Fidelity sem falha
+   aquecimento: status 201, 843 ms
+   aquecimento: usd=469.50 rate=5.5031 rateAsOf="2026-11-28T19:48:38.490916414Z" (log ok)
+   pausado: exchange
+   despausado: exchange
+   caso d (cache quente, Exchange pausado): maior tempo = 30002 ms; status: 000=3 
+  FALHOU d: maior tempo < 5000 ms (foi 30002)
+  FALHOU d: nenhuma resposta 500 nem 000 (500=0, 000=3)
+  FALHOU d: todo status em {200,201,409,503} (3 fora)
+
+[1m== Caso e: cache quente, Fidelity pausado[0m
+   recriando AirlinesHub, Exchange e Fidelity sem falha
+   aquecimento: status 201, 947 ms
+   aquecimento: usd=469.50 rate=5.5005 rateAsOf="2026-11-28T19:49:35.811046865Z" (log ok)
+   pausado: fidelity
+   despausado: fidelity
+   caso e (cache quente, Fidelity pausado): maior tempo = 30002 ms; status: 000=3 
+  FALHOU e: maior tempo < 5000 ms (foi 30002)
+  FALHOU e: nenhuma resposta 500 nem 000 (500=0, 000=3)
+  FALHOU e: todo status em {200,201,409,503} (3 fora)
+
+[1m== Caso f: as quatro falhas ligadas ao mesmo tempo[0m
+   recriando AirlinesHub, Exchange e Fidelity com: FAULT_FLIGHT_P=1 FAULT_FLIGHT_TTL_SEC=3 FAULT_SELL_P=1 FAULT_SELL_TTL_SEC=5 FAULT_CONVERT_P=1 FAULT_CONVERT_TTL_SEC=0 FAULT_BONUS_P=1 FAULT_BONUS_TTL_SEC=10
+   caso f (quatro falhas): maior tempo = 8143 ms; status: 500=5 
+  FALHOU f: maior tempo < 5000 ms (foi 8143)
+  FALHOU f: nenhuma resposta 500 nem 000 (500=5, 000=0)
+  FALHOU f: todo status em {200,201,409,503} (5 fora)
+
+== FALHOU (18 critério(s))
+   - a: maior tempo < 5000 ms (foi 30003)
+   - a: nenhuma resposta 500 nem 000 (500=0, 000=3)
+   - a: todo status em {200,201,409,503} (3 fora)
+   - b: maior tempo < 5000 ms (foi 30003)
+   - b: nenhuma resposta 500 nem 000 (500=0, 000=3)
+   - b: todo status em {200,201,409,503} (3 fora)
+   - c: maior tempo < 5000 ms (foi 30002)
+   - c: nenhuma resposta 500 nem 000 (500=0, 000=3)
+   - c: todo status em {200,201,409,503} (3 fora)
+   - d: maior tempo < 5000 ms (foi 30002)
+   - d: nenhuma resposta 500 nem 000 (500=0, 000=3)
+   - d: todo status em {200,201,409,503} (3 fora)
+   - e: maior tempo < 5000 ms (foi 30002)
+   - e: nenhuma resposta 500 nem 000 (500=0, 000=3)
+   - e: todo status em {200,201,409,503} (3 fora)
+   - f: maior tempo < 5000 ms (foi 8143)
+   - f: nenhuma resposta 500 nem 000 (500=5, 000=0)
+   - f: todo status em {200,201,409,503} (5 fora)
+
+   restaurando: serviços sem falha e IMDTravel reiniciado
+
+################ p2: tests/parte2/p2-valor-invalido.sh
+
+[1m== Preparando: cache frio (IMDTravel reiniciado) e Exchange com taxa inválida[0m
+   recriando AirlinesHub, Exchange e Fidelity sem falha
+   ligando falha em exchange: FAULT_CONVERT_P=1 FAULT_CONVERT_TTL_SEC=0
+
+[1m== Compras[0m
+   201 com rate fora da faixa: cid=p2-1795895470-1 rate=0
+   201 com rate fora da faixa: cid=p2-1795895470-5 rate=5500000
+   201 com rate fora da faixa: cid=p2-1795895470-6 rate=55000000
+   201 com rate fora da faixa: cid=p2-1795895470-7 rate=0
+   201 com rate fora da faixa: cid=p2-1795895470-8 rate=5500000000
+   201 com rate fora da faixa: cid=p2-1795895470-9 rate=5500000
+   201 com rate fora da faixa: cid=p2-1795895470-11 rate=0
+   201 com rate fora da faixa: cid=p2-1795895470-12 rate=-5.5
+   201 com rate fora da faixa: cid=p2-1795895470-13 rate=0
+   201 com rate fora da faixa: cid=p2-1795895470-15 rate=0
+   201 com rate fora da faixa: cid=p2-1795895470-16 rate=-5.5
+   201 com rate fora da faixa: cid=p2-1795895470-17 rate=55000
+   201 com rate fora da faixa: cid=p2-1795895470-18 rate=-5.5
+   201 com rate fora da faixa: cid=p2-1795895470-19 rate=55000000
+   201 com rate fora da faixa: cid=p2-1795895470-20 rate=-5.5
+
+[1m== Medidas[0m
+   faixa válida da taxa: [5.00, 6.00]
+   respostas: 201=15 500=5 
+   vendas do usuário em /sales: 15; com taxa fora da faixa: 15
+   assentos consumidos: 20 (estoque 20 → 0); respostas 201: 15
+
+[1m== Asserções[0m
+  FALHOU nenhuma 201 com rate fora da faixa (15)
+  FALHOU nenhuma venda em /sales com valueBRL/valueUSD fora da faixa (15)
+  FALHOU nenhuma resposta 500 (5)
+  ok toda 503 é rate-unavailable com outcome not-sold (0 fora do contrato)
+  FALHOU assentos consumidos (20) = respostas 201 (15)
+
+== FALHOU (4 critério(s))
+   - nenhuma 201 com rate fora da faixa (15)
+   - nenhuma venda em /sales com valueBRL/valueUSD fora da faixa (15)
+   - nenhuma resposta 500 (5)
+   - assentos consumidos (20) = respostas 201 (15)
+
+   restaurando: serviços sem falha e IMDTravel reiniciado
+
+################ p3: tests/parte2/p3-um-assento.sh
+
+[1m== Preparando: Omissão no /sell (FAULT_SELL_P=1, 5 s)[0m
+   recriando AirlinesHub, Exchange e Fidelity com: FAULT_SELL_P=1 FAULT_SELL_TTL_SEC=5
+
+[1m== Compras (5 cids diferentes)[0m
+   respostas: 500=5 ; assentos consumidos: 5 (estoque 20 → 15)
+
+[1m== Repetindo o cid da compra 1 (3 vezes)[0m
+   repetição 1: status 500 (primeira: 500), 5025 ms
+   repetição 2: status 500 (primeira: 500), 5029 ms
+   repetição 3: status 500 (primeira: 500), 5025 ms
+   chegadas ao /sell do cid p3-1795895527-1: 4
+   chegadas ao /sell do cid p3-1795895527-2: 1
+   chegadas ao /sell do cid p3-1795895527-3: 1
+   chegadas ao /sell do cid p3-1795895527-4: 1
+   chegadas ao /sell do cid p3-1795895527-5: 1
+
+[1m== Medidas[0m
+   assentos consumidos: 5 antes das repetições, 8 depois (estoque 12)
+
+[1m== Asserções[0m
+  FALHOU cada cid chegou ao /sell no máximo 1 vez (1 cid(s) com mais de 1)
+  ok assentos consumidos (5) <= número de cids distintos (5)
+  ok as 3 repetições devolvem o mesmo corpo da primeira (0 diferente(s))
+  ok as 3 repetições devolvem o mesmo status da primeira (0 diferente(s))
+  FALHOU nenhuma resposta 500 (compras: 5, repetições: 3)
+  FALHOU as repetições não consumiram assento (8 <= 5)
+
+== FALHOU (3 critério(s))
+   - cada cid chegou ao /sell no máximo 1 vez (1 cid(s) com mais de 1)
+   - nenhuma resposta 500 (compras: 5, repetições: 3)
+   - as repetições não consumiram assento (8 <= 5)
+
+   restaurando: serviços sem falha e IMDTravel reiniciado
+
+################ p4: tests/parte2/p4-resposta-honesta.sh
+
+[1m== Cenário normal (3 compras, nenhuma falha)[0m
+   recriando AirlinesHub, Exchange e Fidelity sem falha
+   [normal] respostas: 201=3 
+   [normal] 201=3 200=0 503=0
+  ok [normal] todo 201 tem (cid, transactionId) em /sales (0 sem)
+  ok [normal] todo 200 é unknown/degradado/sem valores e fora de /sales (0 problema(s))
+  ok [normal] todo 503 not-sold tem 0 chegadas ao /sell (0 mentira(s))
+  ok [normal] formato dos 201 correto (0 problema(s))
+  ok [normal] nenhum 201 degradado (0)
+  ok [normal] nenhuma resposta 500 (0)
+
+[1m== Cenário omissão (FAULT_SELL_P=1, 5 s; 5 compras)[0m
+   recriando AirlinesHub, Exchange e Fidelity com: FAULT_SELL_P=1 FAULT_SELL_TTL_SEC=5
+   [omissao] respostas: 500=5 
+   [omissao] 201=0 200=0 503=0
+  ok [omissao] todo 201 tem (cid, transactionId) em /sales (0 sem)
+  ok [omissao] todo 200 é unknown/degradado/sem valores e fora de /sales (0 problema(s))
+  ok [omissao] todo 503 not-sold tem 0 chegadas ao /sell (0 mentira(s))
+  ok [omissao] formato dos 201 correto (0 problema(s))
+  FALHOU [omissao] nenhuma resposta 500 (5)
+
+[1m== Cenário crash (FAULT_BONUS_P=1, 10 s; 5 compras)[0m
+   recriando AirlinesHub, Exchange e Fidelity com: FAULT_BONUS_P=1 FAULT_BONUS_TTL_SEC=10
+   [crash] respostas: 500=5 
+   [crash] 201=0 200=0 503=0
+  ok [crash] todo 201 tem (cid, transactionId) em /sales (0 sem)
+  ok [crash] todo 200 é unknown/degradado/sem valores e fora de /sales (0 problema(s))
+  ok [crash] todo 503 not-sold tem 0 chegadas ao /sell (0 mentira(s))
+  ok [crash] formato dos 201 correto (0 problema(s))
+  FALHOU [crash] nenhuma resposta 500 (5)
+
+[1m== Cenário tempo com cache quente (FAULT_FLIGHT_P=1, 3 s; 5 compras)[0m
+   recriando AirlinesHub, Exchange e Fidelity sem falha
+   aquecimento: status 201, 911 ms
+   aquecimento: usd=469.50 rate=5.5155 rateAsOf="2026-11-28T19:54:53.148999938Z" (log ok)
+   ligando falha em airlineshub: FAULT_FLIGHT_P=1 FAULT_FLIGHT_TTL_SEC=3
+   [tempo] respostas: 201=5 
+   [tempo] 201=5 200=0 503=0
+  ok [tempo] todo 201 tem (cid, transactionId) em /sales (0 sem)
+  ok [tempo] todo 200 é unknown/degradado/sem valores e fora de /sales (0 problema(s))
+  ok [tempo] todo 503 not-sold tem 0 chegadas ao /sell (0 mentira(s))
+  ok [tempo] formato dos 201 correto (0 problema(s))
+  ok [tempo] nenhuma resposta 500 (0)
+
+== FALHOU (2 critério(s))
+   - [omissao] nenhuma resposta 500 (5)
+   - [crash] nenhuma resposta 500 (5)
+
+   restaurando: serviços sem falha e IMDTravel reiniciado
+
+################ p5: tests/parte2/p5-fidelity-nao-essencial.sh
+
+[1m== Parte A: crash no /bonus (FAULT_BONUS_P=1, 10 s), 5 compras[0m
+   recriando AirlinesHub, Exchange e Fidelity com: FAULT_BONUS_P=1 FAULT_BONUS_TTL_SEC=10
+   desligando a falha de fidelity
+   [A] respostas: 500=5 
+   [A] esperou 150 s; entradas em /points: 0; cids distintos: 0
+   [A] soma dos bonus nos corpos 201: 0; soma nas entradas: 0
+  FALHOU [A] as 5 compras deram 201 (0) e nenhuma 500 (5)
+  FALHOU [A] 5 entradas em /points (0)
+  ok [A] nenhum cid creditado duas vezes (0 repetido(s))
+  FALHOU [A] os cids das entradas são os das 5 compras (5 faltando, 0 estranho(s))
+true
+  ok [A] soma dos bonus creditados = soma dos bonus dos 201
+
+[1m== Parte B: crash no /bonus (FAULT_BONUS_P=1, 10 s), 5 compras[0m
+   recriando AirlinesHub, Exchange e Fidelity com: FAULT_BONUS_P=1 FAULT_BONUS_TTL_SEC=10
+   reiniciando o IMDTravel com o Fidelity ainda em falha
+   desligando a falha de fidelity
+   [B] respostas: 500=5 
+   [B] esperou 150 s; entradas em /points: 0; cids distintos: 0
+   [B] soma dos bonus nos corpos 201: 0; soma nas entradas: 0
+  FALHOU [B] as 5 compras deram 201 (0) e nenhuma 500 (5)
+  FALHOU [B] 5 entradas em /points (0)
+  ok [B] nenhum cid creditado duas vezes (0 repetido(s))
+  FALHOU [B] os cids das entradas são os das 5 compras (5 faltando, 0 estranho(s))
+true
+  ok [B] soma dos bonus creditados = soma dos bonus dos 201
+
+== FALHOU (6 critério(s))
+   - [A] as 5 compras deram 201 (0) e nenhuma 500 (5)
+   - [A] 5 entradas em /points (0)
+   - [A] os cids das entradas são os das 5 compras (5 faltando, 0 estranho(s))
+   - [B] as 5 compras deram 201 (0) e nenhuma 500 (5)
+   - [B] 5 entradas em /points (0)
+   - [B] os cids das entradas são os das 5 compras (5 faltando, 0 estranho(s))
+
+   restaurando: serviços sem falha e IMDTravel reiniciado
+
+################ p6: tests/parte2/p6-tempo-e-resposta.sh
+
+[1m== a) Tempo: /flight demora 3 s, preço vem do cache[0m
+   recriando AirlinesHub, Exchange e Fidelity sem falha
+   aquecimento: status 201, 1041 ms
+   aquecimento: usd=469.50 rate=5.4866 rateAsOf="2026-11-28T20:03:15.721409508Z" (log ok)
+   ligando falha em airlineshub: FAULT_FLIGHT_P=1 FAULT_FLIGHT_TTL_SEC=3
+   201 sem price-from-cache: cid=p6a-1795896180-1
+   201 sem price-from-cache: cid=p6a-1795896180-2
+   201 sem price-from-cache: cid=p6a-1795896180-3
+   201 sem price-from-cache: cid=p6a-1795896180-4
+   201 sem price-from-cache: cid=p6a-1795896180-5
+   respostas: 201=5 ; maior tempo = 3824 ms
+  ok a) todas 201 ou 409 (0 fora)
+  ok a) nenhuma 500 (0)
+  ok a) maior tempo < 5000 ms (3824)
+  FALHOU a) todo 201 é degradado com price-from-cache (5 sem)
+  ok a) todo valueUSD é o do aquecimento (0 diferente(s))
+
+[1m== b) Resposta: /convert devolve taxa inválida, taxa vem do cache[0m
+   recriando AirlinesHub, Exchange e Fidelity sem falha
+   aquecimento: status 201, 939 ms
+   aquecimento: usd=469.50 rate=5.4920 rateAsOf="2026-11-28T20:03:53.178247118Z" (log ok)
+   ligando falha em exchange: FAULT_CONVERT_P=1 FAULT_CONVERT_TTL_SEC=0
+   201 sem rate-from-cache: cid=p6b-1795896180-1
+   rate difere do aquecimento (5.4920): cid=p6b-1795896180-1
+   rate fora de [5.00, 6.00]: cid=p6b-1795896180-1
+   rateAsOf difere do aquecimento ("2026-11-28T20:03:53.178247118Z"): cid=p6b-1795896180-1
+   não deu 201: cid=p6b-1795896180-2 status=500
+   não deu 201: cid=p6b-1795896180-3 status=500
+   não deu 201: cid=p6b-1795896180-4 status=500
+   201 sem rate-from-cache: cid=p6b-1795896180-5
+   rate difere do aquecimento (5.4920): cid=p6b-1795896180-5
+   rate fora de [5.00, 6.00]: cid=p6b-1795896180-5
+   rateAsOf difere do aquecimento ("2026-11-28T20:03:53.178247118Z"): cid=p6b-1795896180-5
+   respostas: 201=2 500=3 ; faixa [5.00, 6.00]
+  FALHOU b) todas 201 (3 não)
+  FALHOU b) todas degradadas com rate-from-cache (2 sem)
+  FALHOU b) rate igual ao do aquecimento (2 diferente(s))
+  FALHOU b) rate dentro de [5.00, 6.00] (2 fora)
+  FALHOU b) rateAsOf igual ao do aquecimento (2 diferente(s))
+
+[1m== c) Idade máxima: taxa do cache vencida não pode ser usada[0m
+   RATE_CACHE_MAX_AGE_S=60; esperando 65 s
+   compra após a idade máxima: status 500, error=internal-error, outcome=ausente, chegadas ao /sell=1
+  FALHOU c) status 503 (foi 500)
+  FALHOU c) error rate-unavailable (foi internal-error)
+  FALHOU c) outcome not-sold (foi ausente)
+  FALHOU c) nenhuma chegada ao /sell (1): dado velho não é usado
+
+== FALHOU (10 critério(s))
+   - a) todo 201 é degradado com price-from-cache (5 sem)
+   - b) todas 201 (3 não)
+   - b) todas degradadas com rate-from-cache (2 sem)
+   - b) rate igual ao do aquecimento (2 diferente(s))
+   - b) rate dentro de [5.00, 6.00] (2 fora)
+   - b) rateAsOf igual ao do aquecimento (2 diferente(s))
+   - c) status 503 (foi 500)
+   - c) error rate-unavailable (foi internal-error)
+   - c) outcome not-sold (foi ausente)
+   - c) nenhuma chegada ao /sell (1): dado velho não é usado
+
+   restaurando: serviços sem falha e IMDTravel reiniciado
+
+################ p7: tests/parte2/p7-falha-rapida-e-volta.sh
+
+[1m== Preparando: cache quente[0m
+   recriando AirlinesHub, Exchange e Fidelity sem falha
+   aquecimento: status 201, 1044 ms
+   aquecimento: usd=469.50 rate=5.4987 rateAsOf="2026-11-28T20:05:59.051149477Z" (log ok)
+   BREAKER_OPEN_S=10
+
+[1m== Falha ligada: 15 compras a cada 0,5 s[0m
+   ligando falha em exchange: FAULT_CONVERT_P=1 FAULT_CONVERT_TTL_SEC=0
+   não é 201 degradada com rate-from-cache: cid=p7-1795896344-1 status=201
+   não é 201 degradada com rate-from-cache: cid=p7-1795896344-2 status=201
+   não é 201 degradada com rate-from-cache: cid=p7-1795896344-3 status=201
+   não é 201 degradada com rate-from-cache: cid=p7-1795896344-4 status=500
+   não é 201 degradada com rate-from-cache: cid=p7-1795896344-5 status=201
+   não é 201 degradada com rate-from-cache: cid=p7-1795896344-6 status=201
+   não é 201 degradada com rate-from-cache: cid=p7-1795896344-7 status=201
+   não é 201 degradada com rate-from-cache: cid=p7-1795896344-8 status=201
+   não é 201 degradada com rate-from-cache: cid=p7-1795896344-9 status=201
+   não é 201 degradada com rate-from-cache: cid=p7-1795896344-10 status=201
+   não é 201 degradada com rate-from-cache: cid=p7-1795896344-11 status=500
+   não é 201 degradada com rate-from-cache: cid=p7-1795896344-12 status=201
+   não é 201 degradada com rate-from-cache: cid=p7-1795896344-13 status=201
+   não é 201 degradada com rate-from-cache: cid=p7-1795896344-14 status=500
+   não é 201 degradada com rate-from-cache: cid=p7-1795896344-15 status=201
+
+[1m== Medidas (falha ligada)[0m
+   respostas: 201=12 500=3 ; maior tempo = 907 ms
+   chegadas ao /convert no Exchange: 15 (limite < 18; sem disjuntor seriam 30)
+   eventos no log do IMDTravel: disjuntor.abriu=0 disjuntor.recusou=0 (alvo convert)
+
+[1m== Asserções (falha ligada)[0m
+  ok maior tempo < 5000 ms (907)
+  FALHOU nenhuma resposta 500 nem 000 (500=3, 000=0)
+  ok falhar rápido: chegadas ao /convert (15) < 18
+  FALHOU log: existe disjuntor.abriu com alvo convert (0)
+  FALHOU log: existe disjuntor.recusou com alvo convert (0)
+  FALHOU todas as respostas são 201 degradadas com rate-from-cache (15 fora)
+
+[1m== Recuperação: falha desligada, uma compra por segundo[0m
+   desligando a falha de exchange
+   primeira 201 sem degraded: 0 s depois de t0 (compra nº 1); limite 15 s
+   log: disjuntor.fechou (alvo convert) depois da recuperação = 0
+
+[1m== Asserções (recuperação)[0m
+  ok apareceu uma 201 sem degraded em até 40 s
+  ok recuperou em até BREAKER_OPEN_S + 5 = 15 s (foi 0)
+  FALHOU log: existe disjuntor.fechou com alvo convert depois da recuperação (0)
+
+== FALHOU (5 critério(s))
+   - nenhuma resposta 500 nem 000 (500=3, 000=0)
+   - log: existe disjuntor.abriu com alvo convert (0)
+   - log: existe disjuntor.recusou com alvo convert (0)
+   - todas as respostas são 201 degradadas com rate-from-cache (15 fora)
+   - log: existe disjuntor.fechou com alvo convert depois da recuperação (0)
+
+   restaurando: serviços sem falha e IMDTravel reiniciado
+
+================ Resumo (jo-o-victor)
+p1 FALHOU
+p2 FALHOU
+p3 FALHOU
+p4 FALHOU
+p5 FALHOU
+p6 FALHOU
+p7 FALHOU
