@@ -12,8 +12,8 @@
 
 [1m== Cenário omissão (FAULT_SELL_P=1, 5 s; 5 compras)[0m
    recriando AirlinesHub, Exchange e Fidelity com: FAULT_SELL_P=1 FAULT_SELL_TTL_SEC=5
-   [omissao] respostas: 200=5 
-   [omissao] 201=0 200=5 503=0
+   [omissao] respostas: 200=4 503=1 
+   [omissao] 201=0 200=4 503=1
   ok [omissao] todo 201 tem (cid, transactionId) em /sales (0 sem)
   ok [omissao] todo 200 é unknown/degradado/sem valores e fora de /sales (0 problema(s))
   ok [omissao] todo 503 not-sold tem 0 chegadas ao /sell (0 mentira(s))
@@ -32,8 +32,8 @@
 
 [1m== Cenário tempo com cache quente (FAULT_FLIGHT_P=1, 3 s; 5 compras)[0m
    recriando AirlinesHub, Exchange e Fidelity sem falha
-   aquecimento: status 201, 596 ms
-   aquecimento: usd=469.50 rate=5.4990 rateAsOf="2026-11-28T23:09:01.534887418Z" (log ok)
+   aquecimento: status 201, 622 ms
+   aquecimento: usd=469.50 rate=5.4880 rateAsOf="2026-11-30T21:08:39.383266658Z" (log ok)
    ligando falha em airlineshub: FAULT_FLIGHT_P=1 FAULT_FLIGHT_TTL_SEC=3
    [tempo] respostas: 201=5 
    [tempo] 201=5 200=0 503=0

@@ -1,20 +1,20 @@
 
 [1m== Preparando: cache quente[0m
    recriando AirlinesHub, Exchange e Fidelity sem falha
-   aquecimento: status 201, 939 ms
-   aquecimento: usd=469.50 rate=5.4992 rateAsOf="2026-11-28T23:14:25.121064310Z" (log ok)
+   aquecimento: status 201, 930 ms
+   aquecimento: usd=469.50 rate=5.4881 rateAsOf="2026-11-30T21:14:18.987371017Z" (log ok)
    BREAKER_OPEN_S=10
 
 [1m== Falha ligada: 15 compras a cada 0,5 s[0m
    ligando falha em exchange: FAULT_CONVERT_P=1 FAULT_CONVERT_TTL_SEC=0
 
 [1m== Medidas (falha ligada)[0m
-   respostas: 201=15 ; maior tempo = 1025 ms
+   respostas: 201=15 ; maior tempo = 992 ms
    chegadas ao /convert no Exchange: 3 (limite < 18; sem disjuntor seriam 30)
    eventos no log do IMDTravel: disjuntor.abriu=1 disjuntor.recusou=14 (alvo convert)
 
 [1m== Asserções (falha ligada)[0m
-  ok maior tempo < 5000 ms (1025)
+  ok maior tempo < 5000 ms (992)
   ok nenhuma resposta 500 nem 000 (500=0, 000=0)
   ok falhar rápido: chegadas ao /convert (3) < 18
   ok log: existe disjuntor.abriu com alvo convert (1)
@@ -23,12 +23,12 @@
 
 [1m== Recuperação: falha desligada, uma compra por segundo[0m
    desligando a falha de exchange
-   primeira 201 sem degraded: 0 s depois de t0 (compra nº 1); limite 15 s
+   primeira 201 sem degraded: 1 s depois de t0 (compra nº 1); limite 15 s
    log: disjuntor.fechou (alvo convert) depois da recuperação = 1
 
 [1m== Asserções (recuperação)[0m
   ok apareceu uma 201 sem degraded em até 40 s
-  ok recuperou em até BREAKER_OPEN_S + 5 = 15 s (foi 0)
+  ok recuperou em até BREAKER_OPEN_S + 5 = 15 s (foi 1)
   ok log: existe disjuntor.fechou com alvo convert depois da recuperação (1)
 
 == PASSOU

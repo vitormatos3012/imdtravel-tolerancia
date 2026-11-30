@@ -3,7 +3,7 @@
    recriando AirlinesHub, Exchange e Fidelity com: FAULT_BONUS_P=1 FAULT_BONUS_TTL_SEC=10
    desligando a falha de fidelity
    [A] respostas: 201=5 
-   [A] esperou 0 s; entradas em /points: 5; cids distintos: 5
+   [A] esperou 6 s; entradas em /points: 5; cids distintos: 5
    [A] soma dos bonus nos corpos 201: 2345; soma nas entradas: 2345
   ok [A] as 5 compras deram 201 (5) e nenhuma 500 (0)
   ok [A] 5 entradas em /points (5)

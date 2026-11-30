@@ -6,7 +6,7 @@
   [32mok[0m fidelity: status ok e uptimeS numérico
 
 == 2. Uma compra bem-sucedida
-  par: IMD100 2026-12-01   usuário: r1795921960-ana   cid: r1795921960-cid-1
+  par: IMD100 2026-12-01   usuário: r1796072443-ana   cid: r1796072443-cid-1
   [32mok[0m status 201
   [32mok[0m resposta tem os 9 campos, nenhum nulo
   [32mok[0m flight, day e user ecoam o pedido
@@ -43,7 +43,7 @@
   [32mok[0m GET /sales inalterado
 
 == 6. Esgotamento sob concorrência
-  par: IMD100 2026-12-03   25 compras simultâneas para 20 assentos
+  par: IMD100 2026-12-02   25 compras simultâneas para 20 assentos
   [32mok[0m respostas 201
   [32mok[0m respostas 409
   [32mok[0m nenhuma outra resposta

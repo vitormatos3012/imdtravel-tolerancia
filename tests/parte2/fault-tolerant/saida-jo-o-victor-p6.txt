@@ -1,20 +1,20 @@
 
 [1m== a) Tempo: /flight demora 3 s, preço vem do cache[0m
    recriando AirlinesHub, Exchange e Fidelity sem falha
-   aquecimento: status 201, 657 ms
-   aquecimento: usd=469.50 rate=5.4974 rateAsOf="2026-11-28T23:11:48.129785101Z" (log ok)
+   aquecimento: status 201, 1157 ms
+   aquecimento: usd=469.50 rate=5.4925 rateAsOf="2026-11-30T21:11:37.867539745Z" (log ok)
    ligando falha em airlineshub: FAULT_FLIGHT_P=1 FAULT_FLIGHT_TTL_SEC=3
-   respostas: 201=5 ; maior tempo = 1924 ms
+   respostas: 201=5 ; maior tempo = 1846 ms
   ok a) todas 201 ou 409 (0 fora)
   ok a) nenhuma 500 (0)
-  ok a) maior tempo < 5000 ms (1924)
+  ok a) maior tempo < 5000 ms (1846)
   ok a) todo 201 é degradado com price-from-cache (0 sem)
   ok a) todo valueUSD é o do aquecimento (0 diferente(s))
 
 [1m== b) Resposta: /convert devolve taxa inválida, taxa vem do cache[0m
    recriando AirlinesHub, Exchange e Fidelity sem falha
-   aquecimento: status 201, 556 ms
-   aquecimento: usd=469.50 rate=5.4971 rateAsOf="2026-11-28T23:12:23.085926078Z" (log ok)
+   aquecimento: status 201, 903 ms
+   aquecimento: usd=469.50 rate=5.5001 rateAsOf="2026-11-30T21:12:14.333126400Z" (log ok)
    ligando falha em exchange: FAULT_CONVERT_P=1 FAULT_CONVERT_TTL_SEC=0
    respostas: 201=5 ; faixa [5.00, 6.00]
   ok b) todas 201 (0 não)
