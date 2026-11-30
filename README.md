@@ -63,11 +63,11 @@ docker compose exec -T imdtravel python -m unittest discover -s tests
 ./testes.sh
 ```
 
-**Um script por propriedade (P1 a P7)**, com as falhas ligadas pelo próprio script. O `rodar-todos.sh` roda os sete em sequência (uns 15 minutos) e guarda a saída de cada um em `tests/parte2/fault-tolerant/saida-<usuário>-p<n>.txt`:
+**Um script por propriedade (P1 a P7)**, com as falhas ligadas pelo próprio script. O `rodar-todos.sh` roda os sete em sequência (uns 15 minutos) e guarda a saída de cada um em `tests/parte2/fault-tolerant/saida-<nome>-p<n>.txt`. O `<nome>` é o primeiro argumento do script (sem argumento, usa o usuário do sistema):
 
 ```
-tests/parte2/rodar-todos.sh
-tests/parte2/p3-um-assento.sh        # ou um só
+./tests/parte2/rodar-todos.sh seu-nome
+./tests/parte2/p3-um-assento.sh     # ou um só
 ```
 
 **Cenários do professor** (ligam uma falha, disparam compras e mostram o balanço):
@@ -92,7 +92,7 @@ FAULT_SELL_P=1 FAULT_SELL_TTL_SEC=5 docker compose up -d --force-recreate airlin
 git worktree add ../imdtravel-baseline BASELINE
 cp docker-compose.yml cenario.sh ../imdtravel-baseline/
 mkdir -p ../imdtravel-baseline/tests && cp -r tests/parte2 ../imdtravel-baseline/tests/
-cd ../imdtravel-baseline && docker compose up -d --build --wait && tests/parte2/rodar-todos.sh
+cd ../imdtravel-baseline && docker compose up -d --build --wait && ./tests/parte2/rodar-todos.sh baseline
 ```
 
 ---
@@ -241,7 +241,7 @@ Pasta [`evidencias/baseline/`](evidencias/baseline/LEIAME.md). Código da tag `B
 
 ### 6.2 Esta versão sob falha (depois)
 
-Saídas em [`tests/parte2/fault-tolerant/`](tests/parte2/fault-tolerant/) (uma por script, com o nome de quem rodou) e em [`evidencias/fault-tolerant/`](evidencias/fault-tolerant/) (`testes.sh`, testes unitários e `cenario.sh`). Resultado no computador do João: **p1 a p7 todos PASSOU**, `testes.sh` **40 de 40**, **135 testes unitários OK**.
+Saídas em [`tests/parte2/fault-tolerant/`](tests/parte2/fault-tolerant/) (uma por script e por pessoa: `saida-jo-o-victor-p1..p7.txt` e `saida-tanhleno-p1..p7.txt`) e em [`evidencias/fault-tolerant/`](evidencias/fault-tolerant/) (`testes.sh`, testes unitários e `cenario.sh`). Resultado no computador do João e no do Tanhleno (rodadas independentes): **p1 a p7 todos PASSOU** nas duas máquinas; no computador do João, `testes.sh` **40 de 40** e **135 testes unitários OK**.
 
 | Propriedade | Medida |
 |---|---|
