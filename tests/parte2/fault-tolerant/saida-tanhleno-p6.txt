@@ -1,0 +1,36 @@
+
+[1m== a) Tempo: /flight demora 3 s, preço vem do cache[0m
+   recriando AirlinesHub, Exchange e Fidelity sem falha
+   aquecimento: status 201, 1207 ms
+   aquecimento: usd=469.50 rate=5.5204 rateAsOf="2026-11-30T19:30:04.493795537Z" (log ok)
+   ligando falha em airlineshub: FAULT_FLIGHT_P=1 FAULT_FLIGHT_TTL_SEC=3
+   respostas: 201=5 ; maior tempo = 1914 ms
+  ok a) todas 201 ou 409 (0 fora)
+  ok a) nenhuma 500 (0)
+  ok a) maior tempo < 5000 ms (1914)
+  ok a) todo 201 é degradado com price-from-cache (0 sem)
+  ok a) todo valueUSD é o do aquecimento (0 diferente(s))
+
+[1m== b) Resposta: /convert devolve taxa inválida, taxa vem do cache[0m
+   recriando AirlinesHub, Exchange e Fidelity sem falha
+   aquecimento: status 201, 1005 ms
+   aquecimento: usd=469.50 rate=5.4953 rateAsOf="2026-11-30T19:30:51.171458119Z" (log ok)
+   ligando falha em exchange: FAULT_CONVERT_P=1 FAULT_CONVERT_TTL_SEC=0
+   respostas: 201=5 ; faixa [5.00, 6.00]
+  ok b) todas 201 (0 não)
+  ok b) todas degradadas com rate-from-cache (0 sem)
+  ok b) rate igual ao do aquecimento (0 diferente(s))
+  ok b) rate dentro de [5.00, 6.00] (0 fora)
+  ok b) rateAsOf igual ao do aquecimento (0 diferente(s))
+
+[1m== c) Idade máxima: taxa do cache vencida não pode ser usada[0m
+   RATE_CACHE_MAX_AGE_S=60; esperando 65 s
+   compra após a idade máxima: status 503, error=rate-unavailable, outcome=not-sold, chegadas ao /sell=0
+  ok c) status 503 (foi 503)
+  ok c) error rate-unavailable (foi rate-unavailable)
+  ok c) outcome not-sold (foi not-sold)
+  ok c) nenhuma chegada ao /sell (0): dado velho não é usado
+
+== PASSOU
+
+   restaurando: serviços sem falha e IMDTravel reiniciado
