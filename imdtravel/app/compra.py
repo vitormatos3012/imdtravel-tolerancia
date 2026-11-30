@@ -77,6 +77,15 @@ def _tentar_concluir_incerta(
         log("estado.falha", cid=cid, operacao="concluir_incerta", erro=str(exc))
 
 
+def _tentar_liberar(cid: str, flight: str, day: str, user: str) -> None:
+    # Só é chamado quando se tem certeza de que nada foi vendido. Se o SQLite falhar aqui,
+    # a linha SELLING fica para recuperar_orfas; a resposta ao cliente não muda.
+    try:
+        ESTADO.liberar(cid, flight, day, user)
+    except sqlite3.Error as exc:
+        log("estado.falha", cid=cid, operacao="liberar", erro=str(exc))
+
+
 def comprar(flight: str, day: str, user: str, cid: str) -> tuple[int, dict[str, object]]:
     # O prazo conta da chegada da requisição 0 (P1): é a primeira instrução.
     prazo = Prazo(CONFIG.deadline_ms, CONFIG.deadline_margin_ms)
@@ -166,7 +175,6 @@ def comprar(flight: str, day: str, user: str, cid: str) -> tuple[int, dict[str, 
             erro_taxa = "no-time" if tentativas_realizadas == 0 else "rate-unavailable"
             return 503, recusa_503(erro_taxa, cid)
 
-    bonus = int(price_usd)
     try:
         value_brl = (Decimal(str(price_usd)) * Decimal(str(rate))).quantize(
             Decimal("0.01"),
@@ -176,6 +184,7 @@ def comprar(flight: str, day: str, user: str, cid: str) -> tuple[int, dict[str, 
         # Preço fora de escala (ex.: 1E+30): o cálculo não cabe na precisão. Nada foi enviado.
         log("preco.invalido", cid=cid, motivo="valor_fora_de_escala")
         return 503, recusa_503("price-unavailable", cid)
+    bonus = int(price_usd)
 
     # 3) /sell
     if not prazo.cabe(CONFIG.sell_min_start_ms):
@@ -204,7 +213,7 @@ def comprar(flight: str, day: str, user: str, cid: str) -> tuple[int, dict[str, 
     # Nada foi enviado ainda, então apagar a linha e recusar é seguro.
     t_venda = prazo.timeout_ms(CONFIG.sell_timeout_ms)
     if not prazo.cabe(CONFIG.sell_min_start_ms) or t_venda is None:
-        ESTADO.liberar(cid, flight, day, user)
+        _tentar_liberar(cid, flight, day, user)
         return 503, recusa_503("no-time", cid)
 
     concluida = False
@@ -274,30 +283,28 @@ def comprar(flight: str, day: str, user: str, cid: str) -> tuple[int, dict[str, 
                 )
         elif res_venda.tipo == "definitivo" and res_venda.status == 409:
             corpo_esgotado: dict[str, object] = {"error": "sold-out"}
-            ESTADO.concluir_nao_vendida(
-                cid,
-                flight,
-                day,
-                user,
-                409,
-                json_exato(corpo_esgotado),
-            )
+            try:
+                ESTADO.concluir_nao_vendida(
+                    cid,
+                    flight,
+                    day,
+                    user,
+                    409,
+                    json_exato(corpo_esgotado),
+                )
+            except sqlite3.Error as exc:
+                # Nada foi vendido: o 409 continua valendo; só se tenta apagar a linha.
+                log("estado.falha", cid=cid, operacao="concluir_nao_vendida", erro=str(exc))
+                _tentar_liberar(cid, flight, day, user)
             concluida = True
             return 409, corpo_esgotado
         elif res_venda.tipo == "falha_segura":
-            ESTADO.liberar(cid, flight, day, user)
+            _tentar_liberar(cid, flight, day, user)
             concluida = True
             return 503, recusa_503("sell-unavailable", cid)
         else:
             corpo_incerto = corpo_202(cid, flight, day, user, degradations)
-            ESTADO.concluir_incerta(
-                cid,
-                flight,
-                day,
-                user,
-                STATUS_VENDA_INCERTA,
-                json_exato(corpo_incerto),
-            )
+            _tentar_concluir_incerta(cid, flight, day, user, corpo_incerto)
             concluida = True
             log("venda.incerta", cid=cid, motivo=res_venda.motivo)
             return STATUS_VENDA_INCERTA, corpo_incerto
@@ -327,7 +334,12 @@ def comprar(flight: str, day: str, user: str, cid: str) -> tuple[int, dict[str, 
         bonus_ok = res_bonus.tipo == "ok"
 
     if bonus_ok:
-        ESTADO.marcar_bonus_creditado(cid, flight, day, user)
+        try:
+            ESTADO.marcar_bonus_creditado(cid, flight, day, user)
+        except sqlite3.Error as exc:
+            # O bônus foi creditado. A linha continua PENDENTE e o worker a reconcilia por
+            # GET /points sem enviar de novo.
+            log("estado.falha", cid=cid, operacao="marcar_bonus_creditado", erro=str(exc))
         if degradations:
             log("compra.degradada", cid=cid, degradations=list(degradations))
         return 201, corpo
@@ -346,16 +358,21 @@ def comprar(flight: str, day: str, user: str, cid: str) -> tuple[int, dict[str, 
         degradations=degradations_adiada,
     )
     proxima_em = time.time() + CONFIG.bonus_backoff_initial_ms / 1000.0
-    ESTADO.registrar_bonus_adiado(
-        cid,
-        flight,
-        day,
-        user,
-        tentativas_bonus,
-        proxima_em,
-        201,
-        json_exato(corpo_novo),
-    )
+    try:
+        ESTADO.registrar_bonus_adiado(
+            cid,
+            flight,
+            day,
+            user,
+            tentativas_bonus,
+            proxima_em,
+            201,
+            json_exato(corpo_novo),
+        )
+    except sqlite3.Error as exc:
+        # A venda está confirmada e a linha já está PENDENTE (concluir_vendida): o worker a
+        # pega quando o prazo da reserva vencer. Só a resposta guardada fica sem bonus-deferred.
+        log("estado.falha", cid=cid, operacao="registrar_bonus_adiado", erro=str(exc))
     log("bonus.adiado", cid=cid, tentativas=tentativas_bonus, motivo=motivo_bonus)
     log("compra.degradada", cid=cid, degradations=list(degradations_adiada))
     return 201, corpo_novo

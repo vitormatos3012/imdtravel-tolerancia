@@ -777,6 +777,71 @@ class TestCompra(unittest.TestCase):
         self.assertEqual(texto2, texto1)
         self.assertIn('"valueUSD":350.50', texto2)
 
+    def test_33_sqlite_falha_ao_gravar_venda_incerta_ainda_devolve_200_unknown(self) -> None:
+        self.m_vender.return_value = Resultado(
+            tipo="incerto", status=None, dados=None, motivo="timeout", ms=2000.0
+        )
+        with patch.object(
+            self.estado,
+            "concluir_incerta",
+            side_effect=sqlite3.OperationalError("database is locked"),
+        ):
+            status, corpo = comprar("LA3001", "2026-12-01", "joao", "cid-33")
+
+        self.assertEqual(status, 200)
+        self.assertEqual(corpo["outcome"], "unknown")
+        self.assertIn("sale-unconfirmed", corpo["degradations"])
+        self.m_vender.assert_called_once()
+        self.m_registrar.assert_not_called()
+
+    def test_34_sqlite_falha_ao_gravar_409_ainda_devolve_409(self) -> None:
+        self.m_vender.return_value = Resultado(
+            tipo="definitivo", status=409, dados=None, motivo="status_409", ms=10.0
+        )
+        with patch.object(
+            self.estado,
+            "concluir_nao_vendida",
+            side_effect=sqlite3.OperationalError("database is locked"),
+        ):
+            status, corpo = comprar("LA3001", "2026-12-01", "joao", "cid-34")
+
+        self.assertEqual(status, 409)
+        self.assertEqual(corpo, {"error": "sold-out"})
+        self.m_registrar.assert_not_called()
+
+    def test_35_sqlite_falha_ao_enfileirar_bonus_ainda_devolve_201_bonus_deferred(self) -> None:
+        self.m_creditar_bonus.return_value = Resultado(
+            tipo="incerto", status=500, dados=None, motivo="status_500", ms=10.0
+        )
+        with patch.object(
+            self.estado,
+            "registrar_bonus_adiado",
+            side_effect=sqlite3.OperationalError("database is locked"),
+        ):
+            status, corpo = comprar("LA3001", "2026-12-01", "joao", "cid-35")
+
+        self.assertEqual(status, 201)
+        self.assertEqual(corpo["degradations"], ["bonus-deferred"])
+        linha = self.estado.buscar("cid-35", "LA3001", "2026-12-01", "joao")
+        assert linha is not None
+        # A linha continua PENDENTE (concluir_vendida): o worker ainda a encontra.
+        self.assertEqual(linha.estado, "SOLD")
+        self.assertEqual(linha.bonus_estado, "PENDENTE")
+
+    def test_36_sqlite_falha_ao_marcar_bonus_creditado_ainda_devolve_201(self) -> None:
+        with patch.object(
+            self.estado,
+            "marcar_bonus_creditado",
+            side_effect=sqlite3.OperationalError("database is locked"),
+        ):
+            status, corpo = comprar("LA3001", "2026-12-01", "joao", "cid-36")
+
+        self.assertEqual(status, 201)
+        self.assertNotIn("degraded", corpo)
+        linha = self.estado.buscar("cid-36", "LA3001", "2026-12-01", "joao")
+        assert linha is not None
+        self.assertEqual(linha.bonus_estado, "PENDENTE")
+
 
 if __name__ == "__main__":
     unittest.main()
