@@ -1,0 +1,23 @@
+
+[1m== Preparando: cache frio (IMDTravel reiniciado) e Exchange com taxa inválida[0m
+   recriando AirlinesHub, Exchange e Fidelity sem falha
+   ligando falha em exchange: FAULT_CONVERT_P=1 FAULT_CONVERT_TTL_SEC=0
+
+[1m== Compras[0m
+
+[1m== Medidas[0m
+   faixa válida da taxa: [5.00, 6.00]
+   respostas: 503=20 
+   vendas do usuário em /sales: 0; com taxa fora da faixa: 0
+   assentos consumidos: 0 (estoque 20 → 20); respostas 201: 0
+
+[1m== Asserções[0m
+  ok nenhuma 201 com rate fora da faixa (0)
+  ok nenhuma venda em /sales com valueBRL/valueUSD fora da faixa (0)
+  ok nenhuma resposta 500 (0)
+  ok toda 503 é rate-unavailable com outcome not-sold (0 fora do contrato)
+  ok assentos consumidos (0) = respostas 201 (0)
+
+== PASSOU
+
+   restaurando: serviços sem falha e IMDTravel reiniciado
