@@ -1,0 +1,31 @@
+
+[1m== Parte A: crash no /bonus (FAULT_BONUS_P=1, 10 s), 5 compras[0m
+   recriando AirlinesHub, Exchange e Fidelity com: FAULT_BONUS_P=1 FAULT_BONUS_TTL_SEC=10
+   desligando a falha de fidelity
+   [A] respostas: 201=5 
+   [A] esperou 6 s; entradas em /points: 5; cids distintos: 5
+   [A] soma dos bonus nos corpos 201: 2345; soma nas entradas: 2345
+  ok [A] as 5 compras deram 201 (5) e nenhuma 500 (0)
+  ok [A] 5 entradas em /points (5)
+  ok [A] nenhum cid creditado duas vezes (0 repetido(s))
+  ok [A] os cids das entradas são os das 5 compras (0 faltando, 0 estranho(s))
+true
+  ok [A] soma dos bonus creditados = soma dos bonus dos 201
+
+[1m== Parte B: crash no /bonus (FAULT_BONUS_P=1, 10 s), 5 compras[0m
+   recriando AirlinesHub, Exchange e Fidelity com: FAULT_BONUS_P=1 FAULT_BONUS_TTL_SEC=10
+   reiniciando o IMDTravel com o Fidelity ainda em falha
+   desligando a falha de fidelity
+   [B] respostas: 201=5 
+   [B] esperou 6 s; entradas em /points: 5; cids distintos: 5
+   [B] soma dos bonus nos corpos 201: 2345; soma nas entradas: 2345
+  ok [B] as 5 compras deram 201 (5) e nenhuma 500 (0)
+  ok [B] 5 entradas em /points (5)
+  ok [B] nenhum cid creditado duas vezes (0 repetido(s))
+  ok [B] os cids das entradas são os das 5 compras (0 faltando, 0 estranho(s))
+true
+  ok [B] soma dos bonus creditados = soma dos bonus dos 201
+
+== PASSOU
+
+   restaurando: serviços sem falha e IMDTravel reiniciado

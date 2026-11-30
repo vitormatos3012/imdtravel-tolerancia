@@ -1,0 +1,148 @@
+....{"ts": "2026-11-30T21:00:27.781Z", "svc": "imdtravel", "cid": "cid-a", "event": "bonus.creditado", "ms": 0, "tentativas": 1}
+.{"ts": "2026-11-30T21:00:27.809Z", "svc": "imdtravel", "cid": "cid-b", "event": "bonus.reconciliado", "ms": 0}
+.{"ts": "2026-11-30T21:00:27.838Z", "svc": "imdtravel", "cid": "cid-c", "event": "bonus.adiado", "ms": 0, "tentativas": 1, "motivo": "timeout"}
+.{"ts": "2026-11-30T21:00:27.868Z", "svc": "imdtravel", "cid": "cid-d", "event": "bonus.adiado", "ms": 0, "tentativas": 1, "motivo": "conexao_recusada"}
+.{"ts": "2026-11-30T21:00:27.890Z", "svc": "imdtravel", "cid": "cid-e", "event": "bonus.rejeitado", "ms": 0, "motivo": "status_400"}
+{"ts": "2026-11-30T21:00:27.896Z", "svc": "imdtravel", "cid": "cid-e", "event": "bonus.adiado", "ms": 0, "tentativas": 1, "motivo": "status_400"}
+...{"ts": "2026-11-30T21:00:27.936Z", "svc": "imdtravel", "cid": "cid-h", "event": "bonus.adiado", "ms": 0, "tentativas": 1, "motivo": "conexao"}
+{"ts": "2026-11-30T21:00:27.942Z", "svc": "imdtravel", "cid": "cid-h", "event": "bonus.creditado", "ms": 0, "tentativas": 2}
+.{"ts": "2026-11-30T21:00:27.972Z", "svc": "imdtravel", "cid": "cid-thread", "event": "bonus.creditado", "ms": 0, "tentativas": 1}
+.......{"ts": "2026-11-30T21:00:28.027Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 3.89, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-11-30T21:00:28.032Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 4.12, "alvo": "airlineshub", "path": "/flight", "status": 404, "tipo": "definitivo", "motivo": "status_404"}
+{"ts": "2026-11-30T21:00:28.035Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 2.15, "alvo": "airlineshub", "path": "/flight", "status": 500, "tipo": "falha_segura", "motivo": "status_500"}
+{"ts": "2026-11-30T21:00:28.038Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 2.28, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "falha_segura", "motivo": "resposta_invalida"}
+{"ts": "2026-11-30T21:00:28.291Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 251.89, "alvo": "airlineshub", "path": "/flight", "erro": "HTTPConnectionPool(host='127.0.0.1', port=39139): Read timed out. (read timeout=0.25)", "tipo": "falha_segura", "motivo": "timeout"}
+..{"ts": "2026-11-30T21:00:30.034Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 2.85, "alvo": "fidelity", "path": "/bonus", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-11-30T21:00:30.037Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 2.35, "alvo": "fidelity", "path": "/bonus", "status": 400, "tipo": "definitivo", "motivo": "status_400"}
+{"ts": "2026-11-30T21:00:30.039Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 1.16, "alvo": "fidelity", "path": "/bonus", "erro": "HTTPConnectionPool(host='127.0.0.1', port=49739): Max retries exceeded with url: /bonus (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=49739): Failed to establish a new connection: [Errno 111] Connection refused\"))", "tipo": "falha_segura", "motivo": "conexao_recusada"}
+{"ts": "2026-11-30T21:00:30.291Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 251.62, "alvo": "fidelity", "path": "/bonus", "erro": "HTTPConnectionPool(host='127.0.0.1', port=40831): Read timed out. (read timeout=0.25)", "tipo": "incerto", "motivo": "timeout"}
+.{"ts": "2026-11-30T21:00:31.040Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 2.84, "alvo": "exchange", "path": "/convert", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-11-30T21:00:31.043Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 2.1, "alvo": "exchange", "path": "/convert", "status": 200, "tipo": "falha_segura", "motivo": "taxa_invalida"}
+{"ts": "2026-11-30T21:00:31.046Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 2.56, "alvo": "exchange", "path": "/convert", "status": 200, "tipo": "falha_segura", "motivo": "taxa_invalida"}
+.{"ts": "2026-11-30T21:00:32.545Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 3.39, "alvo": "airlineshub", "path": "/sell", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-11-30T21:00:32.548Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 2.26, "alvo": "airlineshub", "path": "/sell", "status": 201, "tipo": "incerto", "motivo": "201_sem_transactionId"}
+{"ts": "2026-11-30T21:00:32.551Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 2.29, "alvo": "airlineshub", "path": "/sell", "status": 409, "tipo": "definitivo", "motivo": "status_409"}
+{"ts": "2026-11-30T21:00:32.555Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 2.62, "alvo": "airlineshub", "path": "/sell", "status": 400, "tipo": "falha_segura", "motivo": "status_400"}
+{"ts": "2026-11-30T21:00:32.558Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 2.87, "alvo": "airlineshub", "path": "/sell", "status": 500, "tipo": "incerto", "motivo": "status_500"}
+{"ts": "2026-11-30T21:00:32.861Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 301.82, "alvo": "airlineshub", "path": "/sell", "erro": "HTTPConnectionPool(host='127.0.0.1', port=36019): Read timed out. (read timeout=0.3)", "tipo": "incerto", "motivo": "timeout"}
+{"ts": "2026-11-30T21:00:32.864Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 1.93, "alvo": "airlineshub", "path": "/sell", "erro": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))", "tipo": "incerto", "motivo": "conexao_interrompida"}
+{"ts": "2026-11-30T21:00:32.865Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 1.36, "alvo": "airlineshub", "path": "/sell", "erro": "HTTPConnectionPool(host='127.0.0.1', port=56197): Max retries exceeded with url: /sell (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=56197): Failed to establish a new connection: [Errno 111] Connection refused\"))", "tipo": "falha_segura", "motivo": "conexao_recusada"}
+.{"ts": "2026-11-30T21:00:35.052Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 2.11, "alvo": "airlineshub", "path": "/sell", "erro": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))", "tipo": "incerto", "motivo": "conexao_interrompida"}
+..{"ts": "2026-11-30T21:00:35.179Z", "svc": "imdtravel", "cid": "cid-2", "event": "compra.degradada", "ms": 0, "degradations": ["price-from-cache"]}
+.....{"ts": "2026-11-30T21:00:35.269Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.abriu", "ms": 0, "alvo": "convert", "nivel": 2.0}
+{"ts": "2026-11-30T21:00:35.286Z", "svc": "imdtravel", "cid": "cid-7", "event": "compra.degradada", "ms": 0, "degradations": ["rate-from-cache"]}
+.{"ts": "2026-11-30T21:00:35.300Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.abriu", "ms": 0, "alvo": "convert", "nivel": 2.0}
+.{"ts": "2026-11-30T21:00:35.314Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.abriu", "ms": 0, "alvo": "convert", "nivel": 2.0}
+.{"ts": "2026-11-30T21:00:35.331Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.abriu", "ms": 0, "alvo": "convert", "nivel": 2.0}
+{"ts": "2026-11-30T21:00:35.348Z", "svc": "imdtravel", "cid": "cid-10", "event": "compra.degradada", "ms": 0, "degradations": ["price-from-cache", "rate-from-cache"]}
+...{"ts": "2026-11-30T21:00:35.413Z", "svc": "imdtravel", "cid": "cid-13", "event": "venda.incerta", "ms": 0, "motivo": "status_500"}
+...{"ts": "2026-11-30T21:00:35.516Z", "svc": "imdtravel", "cid": "cid-16", "event": "compra.repetida", "ms": 0, "estado": "SOLD"}
+.{"ts": "2026-11-30T21:00:35.543Z", "svc": "imdtravel", "cid": "cid-17a", "event": "venda.incerta", "ms": 0, "motivo": "timeout"}
+{"ts": "2026-11-30T21:00:35.544Z", "svc": "imdtravel", "cid": "cid-17a", "event": "compra.repetida", "ms": 0, "estado": "UNCERTAIN"}
+{"ts": "2026-11-30T21:00:35.557Z", "svc": "imdtravel", "cid": "cid-17b", "event": "compra.repetida", "ms": 0, "estado": "NOT_SOLD"}
+....{"ts": "2026-11-30T21:00:35.681Z", "svc": "imdtravel", "cid": "cid-21", "event": "bonus.adiado", "ms": 0, "tentativas": 1, "motivo": "status_500"}
+{"ts": "2026-11-30T21:00:35.681Z", "svc": "imdtravel", "cid": "cid-21", "event": "compra.degradada", "ms": 0, "degradations": ["bonus-deferred"]}
+..{"ts": "2026-11-30T21:00:35.742Z", "svc": "imdtravel", "cid": "cid-23", "event": "bonus.adiado", "ms": 0, "tentativas": 1, "motivo": "conexao_recusada"}
+{"ts": "2026-11-30T21:00:35.742Z", "svc": "imdtravel", "cid": "cid-23", "event": "compra.degradada", "ms": 0, "degradations": ["bonus-deferred"]}
+.{"ts": "2026-11-30T21:00:35.772Z", "svc": "imdtravel", "cid": "cid-24", "event": "bonus.adiado", "ms": 0, "tentativas": 0, "motivo": "sem_tempo"}
+{"ts": "2026-11-30T21:00:35.772Z", "svc": "imdtravel", "cid": "cid-24", "event": "compra.degradada", "ms": 0, "degradations": ["bonus-deferred"]}
+.{"ts": "2026-11-30T21:00:35.803Z", "svc": "imdtravel", "cid": "cid-25", "event": "bonus.adiado", "ms": 0, "tentativas": 1, "motivo": "conexao_recusada"}
+{"ts": "2026-11-30T21:00:35.803Z", "svc": "imdtravel", "cid": "cid-25", "event": "compra.degradada", "ms": 0, "degradations": ["bonus-deferred"]}
+{"ts": "2026-11-30T21:00:35.805Z", "svc": "imdtravel", "cid": "cid-25", "event": "compra.repetida", "ms": 0, "estado": "SOLD"}
+.{"ts": "2026-11-30T21:00:35.808Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.abriu", "ms": 0, "alvo": "flight", "nivel": 2.0}
+{"ts": "2026-11-30T21:00:35.821Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.recusou", "ms": 0, "alvo": "flight"}
+{"ts": "2026-11-30T21:00:35.837Z", "svc": "imdtravel", "cid": "cid-26", "event": "compra.degradada", "ms": 0, "degradations": ["price-from-cache"]}
+.{"ts": "2026-11-30T21:00:35.859Z", "svc": "imdtravel", "cid": "cid-26", "event": "venda.confirmada.sem_estado", "ms": 0, "transactionId": "tx-100", "erro": "database is locked"}
+.{"ts": "2026-11-30T21:00:35.867Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.abriu", "ms": 0, "alvo": "flight", "nivel": 2.0}
+{"ts": "2026-11-30T21:00:35.879Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.recusou", "ms": 0, "alvo": "flight"}
+.{"ts": "2026-11-30T21:00:35.900Z", "svc": "imdtravel", "cid": "cid-27", "event": "venda.confirmada.sem_estado", "ms": 0, "transactionId": "tx-100", "erro": "database is locked"}
+{"ts": "2026-11-30T21:00:35.900Z", "svc": "imdtravel", "cid": "cid-27", "event": "estado.falha", "ms": 0, "operacao": "concluir_incerta", "erro": "database is locked"}
+.{"ts": "2026-11-30T21:00:35.903Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.abriu", "ms": 0, "alvo": "convert", "nivel": 2.0}
+{"ts": "2026-11-30T21:00:35.914Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.recusou", "ms": 0, "alvo": "convert"}
+{"ts": "2026-11-30T21:00:35.931Z", "svc": "imdtravel", "cid": "cid-28", "event": "compra.degradada", "ms": 0, "degradations": ["rate-from-cache"]}
+.{"ts": "2026-11-30T21:00:35.955Z", "svc": "imdtravel", "cid": "cid-28", "event": "vendas.registro_falhou", "ms": 0, "transactionId": "tx-100", "erro": "disco cheio"}
+.{"ts": "2026-11-30T21:00:35.964Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.abriu", "ms": 0, "alvo": "sell", "nivel": 2.0}
+{"ts": "2026-11-30T21:00:35.976Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.recusou", "ms": 0, "alvo": "sell"}
+...{"ts": "2026-11-30T21:00:36.039Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.abriu", "ms": 0, "alvo": "bonus", "nivel": 2.0}
+{"ts": "2026-11-30T21:00:36.064Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.recusou", "ms": 0, "alvo": "bonus"}
+{"ts": "2026-11-30T21:00:36.069Z", "svc": "imdtravel", "cid": "cid-30", "event": "bonus.adiado", "ms": 0, "tentativas": 0, "motivo": "disjuntor_aberto"}
+{"ts": "2026-11-30T21:00:36.069Z", "svc": "imdtravel", "cid": "cid-30", "event": "compra.degradada", "ms": 0, "degradations": ["bonus-deferred"]}
+.{"ts": "2026-11-30T21:00:36.084Z", "svc": "imdtravel", "cid": null, "event": "admissao.recusou", "ms": 0, "motivo": "fila_bonus_cheia"}
+.{"ts": "2026-11-30T21:00:36.100Z", "svc": "imdtravel", "cid": "cid-31", "event": "preco.invalido", "ms": 0, "motivo": "valor_fora_de_escala"}
+.{"ts": "2026-11-30T21:00:36.131Z", "svc": "imdtravel", "cid": "cid-32-0", "event": "compra.degradada", "ms": 0, "degradations": ["price-from-cache"]}
+{"ts": "2026-11-30T21:00:36.132Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.abriu", "ms": 0, "alvo": "flight", "nivel": 2.0}
+{"ts": "2026-11-30T21:00:36.148Z", "svc": "imdtravel", "cid": "cid-32-1", "event": "compra.degradada", "ms": 0, "degradations": ["price-from-cache"]}
+{"ts": "2026-11-30T21:00:36.149Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.recusou", "ms": 0, "alvo": "flight"}
+{"ts": "2026-11-30T21:00:36.166Z", "svc": "imdtravel", "cid": "cid-32-final", "event": "compra.degradada", "ms": 0, "degradations": ["price-from-cache"]}
+.{"ts": "2026-11-30T21:00:36.203Z", "svc": "imdtravel", "cid": "cid-32", "event": "compra.repetida", "ms": 0, "estado": "SOLD"}
+.{"ts": "2026-11-30T21:00:36.225Z", "svc": "imdtravel", "cid": "cid-33", "event": "estado.falha", "ms": 0, "operacao": "concluir_incerta", "erro": "database is locked"}
+{"ts": "2026-11-30T21:00:36.225Z", "svc": "imdtravel", "cid": "cid-33", "event": "venda.incerta", "ms": 0, "motivo": "timeout"}
+.{"ts": "2026-11-30T21:00:36.248Z", "svc": "imdtravel", "cid": "cid-34", "event": "estado.falha", "ms": 0, "operacao": "concluir_nao_vendida", "erro": "database is locked"}
+.{"ts": "2026-11-30T21:00:36.280Z", "svc": "imdtravel", "cid": "cid-35", "event": "estado.falha", "ms": 0, "operacao": "registrar_bonus_adiado", "erro": "database is locked"}
+{"ts": "2026-11-30T21:00:36.280Z", "svc": "imdtravel", "cid": "cid-35", "event": "bonus.adiado", "ms": 0, "tentativas": 1, "motivo": "status_500"}
+{"ts": "2026-11-30T21:00:36.280Z", "svc": "imdtravel", "cid": "cid-35", "event": "compra.degradada", "ms": 0, "degradations": ["bonus-deferred"]}
+.{"ts": "2026-11-30T21:00:36.307Z", "svc": "imdtravel", "cid": "cid-36", "event": "estado.falha", "ms": 0, "operacao": "marcar_bonus_creditado", "erro": "database is locked"}
+.......{"ts": "2026-11-30T21:00:36.315Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 2.9, "alvo": "fidelity", "path": "/points", "status": 200, "tipo": "falha_segura", "motivo": "resposta_invalida"}
+.{"ts": "2026-11-30T21:00:36.819Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 2.94, "alvo": "fidelity", "path": "/points", "status": 200, "tipo": "ok", "motivo": "ok"}
+.{"ts": "2026-11-30T21:00:37.323Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 3.0, "alvo": "fidelity", "path": "/points", "status": 200, "tipo": "ok", "motivo": "ok"}
+.{"ts": "2026-11-30T21:00:37.828Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 2.88, "alvo": "fidelity", "path": "/points", "status": 200, "tipo": "falha_segura", "motivo": "resposta_invalida"}
+.{"ts": "2026-11-30T21:00:38.332Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 3.05, "alvo": "fidelity", "path": "/points", "status": 200, "tipo": "ok", "motivo": "ok"}
+.{"ts": "2026-11-30T21:00:38.837Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 3.11, "alvo": "fidelity", "path": "/points", "status": 200, "tipo": "falha_segura", "motivo": "resposta_invalida"}
+.{"ts": "2026-11-30T21:00:39.341Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 3.12, "alvo": "fidelity", "path": "/points", "status": 500, "tipo": "falha_segura", "motivo": "status_500"}
+..{"ts": "2026-11-30T21:00:39.843Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 1.59, "alvo": "fidelity", "path": "/points", "erro": "HTTPConnectionPool(host='127.0.0.1', port=59475): Max retries exceeded with url: /points?user=joao (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=59475): Failed to establish a new connection: [Errno 111] Connection refused\"))", "tipo": "falha_segura", "motivo": "conexao"}
+{"ts": "2026-11-30T21:00:39.896Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 51.61, "alvo": "fidelity", "path": "/points", "erro": "HTTPConnectionPool(host='127.0.0.1', port=33941): Read timed out. (read timeout=0.05)", "tipo": "falha_segura", "motivo": "timeout"}
+...{"ts": "2026-11-30T21:00:39.946Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.abriu", "ms": 0, "alvo": "teste", "nivel": 3.0}
+..{"ts": "2026-11-30T21:00:39.947Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.abriu", "ms": 0, "alvo": "teste", "nivel": 3.0}
+{"ts": "2026-11-30T21:00:39.947Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.abriu", "ms": 0, "alvo": "teste", "nivel": 3.0}
+{"ts": "2026-11-30T21:00:39.947Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.meio_aberto", "ms": 0, "alvo": "teste"}
+.{"ts": "2026-11-30T21:00:39.948Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.abriu", "ms": 0, "alvo": "teste", "nivel": 3.0}
+{"ts": "2026-11-30T21:00:39.948Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.meio_aberto", "ms": 0, "alvo": "teste"}
+{"ts": "2026-11-30T21:00:39.948Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.fechou", "ms": 0, "alvo": "teste"}
+.{"ts": "2026-11-30T21:00:39.948Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.abriu", "ms": 0, "alvo": "teste", "nivel": 3.0}
+{"ts": "2026-11-30T21:00:39.948Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.abriu", "ms": 0, "alvo": "teste", "nivel": 3.0}
+{"ts": "2026-11-30T21:00:39.948Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.meio_aberto", "ms": 0, "alvo": "teste"}
+{"ts": "2026-11-30T21:00:39.948Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.abriu", "ms": 0, "alvo": "teste", "nivel": 1.5}
+{"ts": "2026-11-30T21:00:39.949Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.meio_aberto", "ms": 0, "alvo": "teste"}
+.{"ts": "2026-11-30T21:00:39.949Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.abriu", "ms": 0, "alvo": "teste", "nivel": 3.0}
+{"ts": "2026-11-30T21:00:39.949Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.meio_aberto", "ms": 0, "alvo": "teste"}
+.{"ts": "2026-11-30T21:00:39.949Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.abriu", "ms": 0, "alvo": "teste", "nivel": 3.0}
+{"ts": "2026-11-30T21:00:39.949Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.meio_aberto", "ms": 0, "alvo": "teste"}
+.{"ts": "2026-11-30T21:00:39.949Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.abriu", "ms": 0, "alvo": "teste", "nivel": 3.0}
+{"ts": "2026-11-30T21:00:39.949Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.meio_aberto", "ms": 0, "alvo": "teste"}
+.{"ts": "2026-11-30T21:00:39.950Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.abriu", "ms": 0, "alvo": "flight", "nivel": 2.0}
+.{"ts": "2026-11-30T21:00:39.950Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.abriu", "ms": 0, "alvo": "flight", "nivel": 2.0}
+{"ts": "2026-11-30T21:00:39.951Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.recusou", "ms": 0, "alvo": "flight"}
+.{"ts": "2026-11-30T21:00:39.951Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.abriu", "ms": 0, "alvo": "convert", "nivel": 2.0}
+{"ts": "2026-11-30T21:00:39.951Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.meio_aberto", "ms": 0, "alvo": "convert"}
+{"ts": "2026-11-30T21:00:39.951Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.fechou", "ms": 0, "alvo": "convert"}
+.{"ts": "2026-11-30T21:00:39.951Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.abriu", "ms": 0, "alvo": "sell", "nivel": 2.0}
+{"ts": "2026-11-30T21:00:39.952Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.abriu", "ms": 0, "alvo": "bonus", "nivel": 2.0}
+..{"ts": "2026-11-30T21:00:39.954Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.abriu", "ms": 0, "alvo": "flight", "nivel": 2.0}
+{"ts": "2026-11-30T21:00:39.954Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.abriu", "ms": 0, "alvo": "convert", "nivel": 2.0}
+{"ts": "2026-11-30T21:00:39.954Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.abriu", "ms": 0, "alvo": "sell", "nivel": 2.0}
+{"ts": "2026-11-30T21:00:39.954Z", "svc": "imdtravel", "cid": null, "event": "disjuntor.abriu", "ms": 0, "alvo": "bonus", "nivel": 2.0}
+......{"ts": "2026-11-30T21:00:40.146Z", "svc": "imdtravel", "cid": "cid-orfa-1", "event": "venda.incerta.recuperada", "ms": 0}
+{"ts": "2026-11-30T21:00:40.146Z", "svc": "imdtravel", "cid": "cid-orfa-2", "event": "venda.incerta.recuperada", "ms": 0}
+..........{"ts": "2026-11-30T21:00:43.238Z", "svc": "imdtravel", "cid": "cid-worker", "event": "bonus.creditado", "ms": 0}
+..{"ts": "2026-11-30T21:00:43.246Z", "svc": "imdtravel", "cid": "cid-req", "event": "evento", "ms": 0}
+{"ts": "2026-11-30T21:00:43.246Z", "svc": "imdtravel", "cid": null, "event": "evento.sem.cid", "ms": 0}
+.........{"ts": "2026-11-30T21:00:43.250Z", "svc": "imdtravel", "cid": "328d2a82-ae2d-4c74-a9b2-caaa0fab2f5f", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-11-30T21:00:43.251Z", "svc": "imdtravel", "cid": "328d2a82-ae2d-4c74-a9b2-caaa0fab2f5f", "event": "resposta.enviada", "ms": 0.41, "path": "/buyTicket", "status": 201}
+.{"ts": "2026-11-30T21:00:43.252Z", "svc": "imdtravel", "cid": "9c4c7edc-4293-4e8e-b5b2-d4ffb3684973", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-11-30T21:00:43.252Z", "svc": "imdtravel", "cid": "9c4c7edc-4293-4e8e-b5b2-d4ffb3684973", "event": "resposta.enviada", "ms": 0.34, "path": "/buyTicket", "status": 503}
+.....{"ts": "2026-11-30T21:00:43.254Z", "svc": "imdtravel", "cid": "cid-rota", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-11-30T21:00:43.254Z", "svc": "imdtravel", "cid": "cid-rota", "event": "admissao.recusou", "ms": 0, "em_andamento": 1}
+{"ts": "2026-11-30T21:00:43.254Z", "svc": "imdtravel", "cid": "cid-rota", "event": "resposta.enviada", "ms": 0.38, "path": "/buyTicket", "status": 503}
+.{"ts": "2026-11-30T21:00:43.255Z", "svc": "imdtravel", "cid": "cid-rota", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-11-30T21:00:43.256Z", "svc": "imdtravel", "cid": "cid-rota", "event": "resposta.enviada", "ms": 0.3, "path": "/buyTicket", "status": 409}
+.{"ts": "2026-11-30T21:00:43.257Z", "svc": "imdtravel", "cid": "cid-rota", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-11-30T21:00:43.257Z", "svc": "imdtravel", "cid": "cid-rota", "event": "erro.nao_tratado", "ms": 0, "error": "boom"}
+{"ts": "2026-11-30T21:00:43.257Z", "svc": "imdtravel", "cid": "cid-rota", "event": "resposta.enviada", "ms": 0.43, "path": "/buyTicket", "status": 500}
+..{"ts": "2026-11-30T21:00:43.261Z", "svc": "imdtravel", "cid": "f59c9fc7-8604-405b-bad5-8302997a111c", "event": "bonus.worker.reiniciado", "ms": 0}
+.{"ts": "2026-11-30T21:00:43.263Z", "svc": "imdtravel", "cid": "76f95b24-f6d5-480e-9c63-54aeee03e035", "event": "bonus.worker.reiniciado", "ms": 0}
+{"ts": "2026-11-30T21:00:43.263Z", "svc": "imdtravel", "cid": "76f95b24-f6d5-480e-9c63-54aeee03e035", "event": "resposta.enviada", "ms": 0.64, "path": "/health", "status": 503}
+...
+----------------------------------------------------------------------
+Ran 139 tests in 15.537s
+
+OK

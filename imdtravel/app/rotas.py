@@ -1,13 +1,14 @@
-import json
 import os
 import tempfile
 import time
-from decimal import Decimal
 from flask import Flask, Response, g, jsonify, request
 from werkzeug.exceptions import HTTPException
+from app.admissao import ADMISSAO
+from app.bonus_worker import WORKER
 from app.compra import comprar
-from app.config import SALES_DIR
+from app.config import CONFIG, SALES_DIR
 from app.instrumentacao import log, registrar_instrumentacao
+from app.resposta import json_exato, recusa_503
 from app.vendas import listar
 
 app = Flask(__name__)
@@ -34,17 +35,10 @@ def _texto_nao_vazio(valor: object) -> bool:
     return isinstance(valor, str) and bool(valor.strip())
 
 
-def _json_com_numeros_exatos(corpo: dict[str, object]) -> str:
-    # O testes.sh compara o texto dos números (350.50 não é igual a 350.5),
-    # então os Decimal são escritos exatamente como foram recebidos.
-    partes = []
-    for chave, valor in corpo.items():
-        if isinstance(valor, Decimal):
-            texto = format(valor, "f")
-        else:
-            texto = json.dumps(valor, ensure_ascii=False)
-        partes.append(f"{json.dumps(chave)}:{texto}")
-    return "{" + ",".join(partes) + "}"
+def _resposta_503(corpo: dict[str, object]):
+    resp = jsonify(corpo)
+    resp.headers["Retry-After"] = str(CONFIG.retry_after_s)
+    return resp, 503
 
 
 @app.get("/health")
@@ -52,6 +46,14 @@ def health():
     ok, reason = _check_sales_dir()
     if not ok:
         return jsonify({"status": "down", "reason": reason}), 503
+
+    # Vigilância do worker (Watchdog 18 e Restart 31): o healthcheck do compose chama
+    # este endpoint periodicamente e faz o papel de vigia.
+    if not WORKER.esta_vivo():
+        WORKER.iniciar()
+        log("bonus.worker.reiniciado")
+        if not WORKER.esta_vivo():
+            return jsonify({"status": "down", "reason": "bonus_worker_dead"}), 503
 
     uptime_s = int(time.monotonic() - _START_TIME)
     return jsonify({"status": "ok", "uptimeS": uptime_s}), 200
@@ -75,18 +77,28 @@ def buy_ticket():
     ):
         return jsonify({"error": "invalid-request"}), 400
 
-    status, resposta = comprar(
-        corpo["flight"].strip(),
-        corpo["day"].strip(),
-        corpo["user"].strip(),
-        g.cid,
-    )
+    if not ADMISSAO.tentar_entrar():
+        log("admissao.recusou", em_andamento=ADMISSAO.em_andamento())
+        return _resposta_503(recusa_503("overloaded", g.cid))
+
+    try:
+        status, resposta = comprar(
+            corpo["flight"].strip(),
+            corpo["day"].strip(),
+            corpo["user"].strip(),
+            g.cid,
+        )
+    finally:
+        ADMISSAO.sair()
+
     if status == 201:
         return Response(
-            _json_com_numeros_exatos(resposta),
+            json_exato(resposta),
             status=201,
             mimetype="application/json",
         )
+    if status == 503:
+        return _resposta_503(resposta)
     return jsonify(resposta), status
 
 

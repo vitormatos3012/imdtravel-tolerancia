@@ -1,0 +1,19 @@
+
+[1m== Medida sob carga: 3 rodada(s) de 50 compras simultâneas, sem falha[0m
+   recriando AirlinesHub, Exchange e Fidelity sem falha
+   rodada 1: 201=20 409=30 ; maior tempo: 1484 ms
+   recriando AirlinesHub, Exchange e Fidelity sem falha
+   rodada 2: 201=20 409=30 ; maior tempo: 1739 ms
+   recriando AirlinesHub, Exchange e Fidelity sem falha
+   rodada 3: 201=20 409=30 ; maior tempo: 1552 ms
+
+[1m== Tempo total das compras (ms, todas as rodadas)[0m
+   n=150  p50=947  p95=1319  p99=1552  max=1739
+
+[1m== Tempo por endpoint, visto pelo IMDTravel (ms)[0m
+   /bonus  n=60  p50=3.97  p95=52.31  max=56.4
+   /convert  n=150  p50=20.15  p95=65.85  max=83.38
+   /flight  n=150  p50=29.46  p95=95.63  max=105.12
+   /sell  n=150  p50=616.43  p95=886.09  max=950.51
+
+   restaurando: serviços sem falha e IMDTravel reiniciado

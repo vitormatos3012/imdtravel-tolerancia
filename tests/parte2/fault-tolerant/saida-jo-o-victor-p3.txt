@@ -1,0 +1,31 @@
+
+[1m== Preparando: Omissão no /sell (FAULT_SELL_P=1, 5 s)[0m
+   recriando AirlinesHub, Exchange e Fidelity com: FAULT_SELL_P=1 FAULT_SELL_TTL_SEC=5
+
+[1m== Compras (5 cids diferentes)[0m
+   respostas: 200=4 503=1 ; assentos consumidos: 4 (estoque 20 → 16)
+
+[1m== Repetindo o cid da compra 1 (3 vezes)[0m
+   repetição 1: status 200 (primeira: 200), 5 ms
+   repetição 2: status 200 (primeira: 200), 5 ms
+   repetição 3: status 200 (primeira: 200), 4 ms
+   chegadas ao /sell do cid p3-1796072769-1: 1
+   chegadas ao /sell do cid p3-1796072769-2: 1
+   chegadas ao /sell do cid p3-1796072769-3: 1
+   chegadas ao /sell do cid p3-1796072769-4: 1
+   chegadas ao /sell do cid p3-1796072769-5: 0
+
+[1m== Medidas[0m
+   assentos consumidos: 4 antes das repetições, 4 depois (estoque 16)
+
+[1m== Asserções[0m
+  ok cada cid chegou ao /sell no máximo 1 vez (0 cid(s) com mais de 1)
+  ok assentos consumidos (4) <= número de cids distintos (5)
+  ok as 3 repetições devolvem o mesmo corpo da primeira (0 diferente(s))
+  ok as 3 repetições devolvem o mesmo status da primeira (0 diferente(s))
+  ok nenhuma resposta 500 (compras: 0, repetições: 0)
+  ok as repetições não consumiram assento (4 <= 4)
+
+== PASSOU
+
+   restaurando: serviços sem falha e IMDTravel reiniciado

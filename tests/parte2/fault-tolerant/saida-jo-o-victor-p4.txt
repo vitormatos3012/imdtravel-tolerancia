@@ -1,0 +1,48 @@
+
+[1m== Cenário normal (3 compras, nenhuma falha)[0m
+   recriando AirlinesHub, Exchange e Fidelity sem falha
+   [normal] respostas: 201=3 
+   [normal] 201=3 200=0 503=0
+  ok [normal] todo 201 tem (cid, transactionId) em /sales (0 sem)
+  ok [normal] todo 200 é unknown/degradado/sem valores e fora de /sales (0 problema(s))
+  ok [normal] todo 503 not-sold tem 0 chegadas ao /sell (0 mentira(s))
+  ok [normal] formato dos 201 correto (0 problema(s))
+  ok [normal] nenhum 201 degradado (0)
+  ok [normal] nenhuma resposta 500 (0)
+
+[1m== Cenário omissão (FAULT_SELL_P=1, 5 s; 5 compras)[0m
+   recriando AirlinesHub, Exchange e Fidelity com: FAULT_SELL_P=1 FAULT_SELL_TTL_SEC=5
+   [omissao] respostas: 200=4 503=1 
+   [omissao] 201=0 200=4 503=1
+  ok [omissao] todo 201 tem (cid, transactionId) em /sales (0 sem)
+  ok [omissao] todo 200 é unknown/degradado/sem valores e fora de /sales (0 problema(s))
+  ok [omissao] todo 503 not-sold tem 0 chegadas ao /sell (0 mentira(s))
+  ok [omissao] formato dos 201 correto (0 problema(s))
+  ok [omissao] nenhuma resposta 500 (0)
+
+[1m== Cenário crash (FAULT_BONUS_P=1, 10 s; 5 compras)[0m
+   recriando AirlinesHub, Exchange e Fidelity com: FAULT_BONUS_P=1 FAULT_BONUS_TTL_SEC=10
+   [crash] respostas: 201=5 
+   [crash] 201=5 200=0 503=0
+  ok [crash] todo 201 tem (cid, transactionId) em /sales (0 sem)
+  ok [crash] todo 200 é unknown/degradado/sem valores e fora de /sales (0 problema(s))
+  ok [crash] todo 503 not-sold tem 0 chegadas ao /sell (0 mentira(s))
+  ok [crash] formato dos 201 correto (0 problema(s))
+  ok [crash] nenhuma resposta 500 (0)
+
+[1m== Cenário tempo com cache quente (FAULT_FLIGHT_P=1, 3 s; 5 compras)[0m
+   recriando AirlinesHub, Exchange e Fidelity sem falha
+   aquecimento: status 201, 622 ms
+   aquecimento: usd=469.50 rate=5.4880 rateAsOf="2026-11-30T21:08:39.383266658Z" (log ok)
+   ligando falha em airlineshub: FAULT_FLIGHT_P=1 FAULT_FLIGHT_TTL_SEC=3
+   [tempo] respostas: 201=5 
+   [tempo] 201=5 200=0 503=0
+  ok [tempo] todo 201 tem (cid, transactionId) em /sales (0 sem)
+  ok [tempo] todo 200 é unknown/degradado/sem valores e fora de /sales (0 problema(s))
+  ok [tempo] todo 503 not-sold tem 0 chegadas ao /sell (0 mentira(s))
+  ok [tempo] formato dos 201 correto (0 problema(s))
+  ok [tempo] nenhuma resposta 500 (0)
+
+== PASSOU
+
+   restaurando: serviços sem falha e IMDTravel reiniciado
