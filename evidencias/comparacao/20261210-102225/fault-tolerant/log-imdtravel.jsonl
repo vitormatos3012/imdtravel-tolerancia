@@ -1,0 +1,734 @@
+ * Serving Flask app 'app.rotas'
+ * Debug mode: off
+{"ts": "2026-12-10T13:24:49.495Z", "svc": "imdtravel", "cid": "cmp102225-0002", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.496Z", "svc": "imdtravel", "cid": "cmp102225-0001", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.497Z", "svc": "imdtravel", "cid": "1902fcd7-385f-4a3c-bf3a-602c5e82180e", "event": "requisicao.recebida", "ms": 0, "method": "GET", "path": "/status"}
+{"ts": "2026-12-10T13:24:49.497Z", "svc": "imdtravel", "cid": "1902fcd7-385f-4a3c-bf3a-602c5e82180e", "event": "resposta.enviada", "ms": 0.34, "path": "/status", "status": 404}
+{"ts": "2026-12-10T13:24:49.499Z", "svc": "imdtravel", "cid": "cmp102225-0003", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.499Z", "svc": "imdtravel", "cid": "cmp102225-0004", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.500Z", "svc": "imdtravel", "cid": "cmp102225-0005", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.501Z", "svc": "imdtravel", "cid": "cmp102225-0006", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.505Z", "svc": "imdtravel", "cid": "cmp102225-0007", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.507Z", "svc": "imdtravel", "cid": "cmp102225-0008", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.510Z", "svc": "imdtravel", "cid": "cmp102225-0009", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.511Z", "svc": "imdtravel", "cid": "cmp102225-0010", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.514Z", "svc": "imdtravel", "cid": "cmp102225-0011", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.516Z", "svc": "imdtravel", "cid": "cmp102225-0012", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.517Z", "svc": "imdtravel", "cid": "cmp102225-0013", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.518Z", "svc": "imdtravel", "cid": "cmp102225-0014", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.522Z", "svc": "imdtravel", "cid": "cmp102225-0016", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.523Z", "svc": "imdtravel", "cid": "cmp102225-0015", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.526Z", "svc": "imdtravel", "cid": "cmp102225-0018", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.529Z", "svc": "imdtravel", "cid": "cmp102225-0017", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.531Z", "svc": "imdtravel", "cid": "cmp102225-0019", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.532Z", "svc": "imdtravel", "cid": "cmp102225-0020", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.539Z", "svc": "imdtravel", "cid": "cmp102225-0021", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.542Z", "svc": "imdtravel", "cid": "cmp102225-0022", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.547Z", "svc": "imdtravel", "cid": "cmp102225-0023", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.554Z", "svc": "imdtravel", "cid": "cmp102225-0010", "event": "dependencia.resposta", "ms": 35.38, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.558Z", "svc": "imdtravel", "cid": "cmp102225-0003", "event": "dependencia.resposta", "ms": 47.62, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.559Z", "svc": "imdtravel", "cid": "cmp102225-0016", "event": "dependencia.resposta", "ms": 19.87, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.560Z", "svc": "imdtravel", "cid": "cmp102225-0001", "event": "dependencia.resposta", "ms": 52.33, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.564Z", "svc": "imdtravel", "cid": "cmp102225-0004", "event": "dependencia.resposta", "ms": 48.72, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.564Z", "svc": "imdtravel", "cid": "cmp102225-0012", "event": "dependencia.resposta", "ms": 33.35, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.567Z", "svc": "imdtravel", "cid": "cmp102225-0008", "event": "dependencia.resposta", "ms": 37.01, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.568Z", "svc": "imdtravel", "cid": "cmp102225-0005", "event": "dependencia.resposta", "ms": 46.66, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.572Z", "svc": "imdtravel", "cid": "cmp102225-0015", "event": "dependencia.resposta", "ms": 26.34, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.575Z", "svc": "imdtravel", "cid": "cmp102225-0017", "event": "dependencia.resposta", "ms": 15.51, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.578Z", "svc": "imdtravel", "cid": "cmp102225-0019", "event": "dependencia.resposta", "ms": 18.82, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.578Z", "svc": "imdtravel", "cid": "cmp102225-0018", "event": "dependencia.resposta", "ms": 20.8, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.580Z", "svc": "imdtravel", "cid": "cmp102225-0011", "event": "dependencia.resposta", "ms": 35.66, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.583Z", "svc": "imdtravel", "cid": "cmp102225-0002", "event": "dependencia.resposta", "ms": 57.18, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.585Z", "svc": "imdtravel", "cid": "cmp102225-0014", "event": "dependencia.resposta", "ms": 31.91, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.591Z", "svc": "imdtravel", "cid": "cmp102225-0013", "event": "dependencia.resposta", "ms": 36.6, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.596Z", "svc": "imdtravel", "cid": "cmp102225-0009", "event": "dependencia.resposta", "ms": 45.06, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.602Z", "svc": "imdtravel", "cid": "cmp102225-0020", "event": "dependencia.resposta", "ms": 17.47, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.602Z", "svc": "imdtravel", "cid": "cmp102225-0024", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.602Z", "svc": "imdtravel", "cid": "cmp102225-0006", "event": "dependencia.resposta", "ms": 51.57, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.604Z", "svc": "imdtravel", "cid": "cmp102225-0022", "event": "dependencia.resposta", "ms": 13.3, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.605Z", "svc": "imdtravel", "cid": "cmp102225-0007", "event": "dependencia.resposta", "ms": 50.82, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.607Z", "svc": "imdtravel", "cid": "cmp102225-0021", "event": "dependencia.resposta", "ms": 15.62, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.610Z", "svc": "imdtravel", "cid": "cmp102225-0009", "event": "dependencia.resposta", "ms": 10.44, "alvo": "exchange", "path": "/convert", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.611Z", "svc": "imdtravel", "cid": "cmp102225-0026", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.616Z", "svc": "imdtravel", "cid": "cmp102225-0025", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.618Z", "svc": "imdtravel", "cid": "cmp102225-0030", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.626Z", "svc": "imdtravel", "cid": "cmp102225-0029", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.627Z", "svc": "imdtravel", "cid": "cmp102225-0027", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.630Z", "svc": "imdtravel", "cid": "cmp102225-0023", "event": "dependencia.resposta", "ms": 10.4, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.631Z", "svc": "imdtravel", "cid": "cmp102225-0036", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.635Z", "svc": "imdtravel", "cid": "cmp102225-0038", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.638Z", "svc": "imdtravel", "cid": "cmp102225-0039", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.641Z", "svc": "imdtravel", "cid": "cmp102225-0034", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.642Z", "svc": "imdtravel", "cid": "cmp102225-0035", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.642Z", "svc": "imdtravel", "cid": "cmp102225-0037", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.643Z", "svc": "imdtravel", "cid": "cmp102225-0001", "event": "dependencia.resposta", "ms": 28.5, "alvo": "exchange", "path": "/convert", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.645Z", "svc": "imdtravel", "cid": "cmp102225-0003", "event": "dependencia.resposta", "ms": 30.38, "alvo": "exchange", "path": "/convert", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.649Z", "svc": "imdtravel", "cid": "cmp102225-0004", "event": "dependencia.resposta", "ms": 28.28, "alvo": "exchange", "path": "/convert", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.650Z", "svc": "imdtravel", "cid": "cmp102225-0017", "event": "dependencia.resposta", "ms": 17.91, "alvo": "exchange", "path": "/convert", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.654Z", "svc": "imdtravel", "cid": "cmp102225-0012", "event": "dependencia.resposta", "ms": 29.15, "alvo": "exchange", "path": "/convert", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.658Z", "svc": "imdtravel", "cid": "cmp102225-0033", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.660Z", "svc": "imdtravel", "cid": "cmp102225-0010", "event": "dependencia.resposta", "ms": 41.58, "alvo": "exchange", "path": "/convert", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.661Z", "svc": "imdtravel", "cid": "cmp102225-0005", "event": "dependencia.resposta", "ms": 25.16, "alvo": "exchange", "path": "/convert", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.662Z", "svc": "imdtravel", "cid": "cmp102225-0016", "event": "dependencia.resposta", "ms": 36.59, "alvo": "exchange", "path": "/convert", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.667Z", "svc": "imdtravel", "cid": "cmp102225-0015", "event": "dependencia.resposta", "ms": 23.85, "alvo": "exchange", "path": "/convert", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.667Z", "svc": "imdtravel", "cid": "cmp102225-0043", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.668Z", "svc": "imdtravel", "cid": "cmp102225-0008", "event": "dependencia.resposta", "ms": 33.15, "alvo": "exchange", "path": "/convert", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.670Z", "svc": "imdtravel", "cid": "cmp102225-0013", "event": "dependencia.resposta", "ms": 10.1, "alvo": "exchange", "path": "/convert", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.671Z", "svc": "imdtravel", "cid": "cmp102225-0031", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.674Z", "svc": "imdtravel", "cid": "cmp102225-0011", "event": "dependencia.resposta", "ms": 27.03, "alvo": "exchange", "path": "/convert", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.675Z", "svc": "imdtravel", "cid": "cmp102225-0052", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.676Z", "svc": "imdtravel", "cid": "cmp102225-0020", "event": "dependencia.resposta", "ms": 9.69, "alvo": "exchange", "path": "/convert", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.679Z", "svc": "imdtravel", "cid": "cmp102225-0028", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.682Z", "svc": "imdtravel", "cid": "cmp102225-0014", "event": "dependencia.resposta", "ms": 26.98, "alvo": "exchange", "path": "/convert", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.684Z", "svc": "imdtravel", "cid": "cmp102225-0032", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.685Z", "svc": "imdtravel", "cid": "cmp102225-0006", "event": "dependencia.resposta", "ms": 13.47, "alvo": "exchange", "path": "/convert", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.688Z", "svc": "imdtravel", "cid": "cmp102225-0040", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.690Z", "svc": "imdtravel", "cid": "cmp102225-0002", "event": "dependencia.resposta", "ms": 33.7, "alvo": "exchange", "path": "/convert", "status": 200, "tipo": "falha_segura", "motivo": "taxa_invalida"}
+{"ts": "2026-12-10T13:24:49.693Z", "svc": "imdtravel", "cid": "cmp102225-0019", "event": "dependencia.resposta", "ms": 40.38, "alvo": "exchange", "path": "/convert", "status": 200, "tipo": "falha_segura", "motivo": "taxa_invalida"}
+{"ts": "2026-12-10T13:24:49.695Z", "svc": "imdtravel", "cid": "cmp102225-0018", "event": "dependencia.resposta", "ms": 45.78, "alvo": "exchange", "path": "/convert", "status": 200, "tipo": "falha_segura", "motivo": "taxa_invalida"}
+{"ts": "2026-12-10T13:24:49.696Z", "svc": "imdtravel", "cid": "cmp102225-0024", "event": "dependencia.resposta", "ms": 13.91, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.696Z", "svc": "imdtravel", "cid": "cmp102225-0022", "event": "dependencia.resposta", "ms": 18.23, "alvo": "exchange", "path": "/convert", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.697Z", "svc": "imdtravel", "cid": "cmp102225-0044", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.698Z", "svc": "imdtravel", "cid": "cmp102225-0007", "event": "dependencia.resposta", "ms": 21.53, "alvo": "exchange", "path": "/convert", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.700Z", "svc": "imdtravel", "cid": "cmp102225-0041", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.701Z", "svc": "imdtravel", "cid": "cmp102225-0021", "event": "dependencia.resposta", "ms": 12.6, "alvo": "exchange", "path": "/convert", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.702Z", "svc": "imdtravel", "cid": "cmp102225-0026", "event": "dependencia.resposta", "ms": 10.93, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.702Z", "svc": "imdtravel", "cid": "cmp102225-0045", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.703Z", "svc": "imdtravel", "cid": "cmp102225-0042", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.703Z", "svc": "imdtravel", "cid": "cmp102225-0049", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.704Z", "svc": "imdtravel", "cid": "cmp102225-0029", "event": "dependencia.resposta", "ms": 8.59, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.704Z", "svc": "imdtravel", "cid": "cmp102225-0048", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.705Z", "svc": "imdtravel", "cid": "cmp102225-0030", "event": "dependencia.resposta", "ms": 17.29, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.705Z", "svc": "imdtravel", "cid": "cmp102225-0023", "event": "dependencia.resposta", "ms": 9.86, "alvo": "exchange", "path": "/convert", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.705Z", "svc": "imdtravel", "cid": "cmp102225-0025", "event": "dependencia.resposta", "ms": 13.93, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.706Z", "svc": "imdtravel", "cid": "cmp102225-0027", "event": "dependencia.resposta", "ms": 9.48, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.707Z", "svc": "imdtravel", "cid": "cmp102225-0051", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.709Z", "svc": "imdtravel", "cid": "cmp102225-0046", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.710Z", "svc": "imdtravel", "cid": "cmp102225-0047", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.713Z", "svc": "imdtravel", "cid": "cmp102225-0036", "event": "dependencia.resposta", "ms": 12.94, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.717Z", "svc": "imdtravel", "cid": "cmp102225-0038", "event": "dependencia.resposta", "ms": 8.14, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.718Z", "svc": "imdtravel", "cid": "cmp102225-0053", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.718Z", "svc": "imdtravel", "cid": "cmp102225-0039", "event": "dependencia.resposta", "ms": 7.49, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.719Z", "svc": "imdtravel", "cid": "cmp102225-0035", "event": "dependencia.resposta", "ms": 13.8, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.719Z", "svc": "imdtravel", "cid": "cmp102225-0054", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.719Z", "svc": "imdtravel", "cid": "cmp102225-0057", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.720Z", "svc": "imdtravel", "cid": "cmp102225-0034", "event": "dependencia.resposta", "ms": 10.89, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.720Z", "svc": "imdtravel", "cid": "cmp102225-0055", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.721Z", "svc": "imdtravel", "cid": "cmp102225-0037", "event": "dependencia.resposta", "ms": 10.46, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.722Z", "svc": "imdtravel", "cid": "cmp102225-0058", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.722Z", "svc": "imdtravel", "cid": "cmp102225-0056", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.723Z", "svc": "imdtravel", "cid": "cmp102225-0062", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.724Z", "svc": "imdtravel", "cid": "cmp102225-0061", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.724Z", "svc": "imdtravel", "cid": "cmp102225-0063", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.725Z", "svc": "imdtravel", "cid": "cmp102225-0033", "event": "dependencia.resposta", "ms": 10.06, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.725Z", "svc": "imdtravel", "cid": "cmp102225-0065", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.726Z", "svc": "imdtravel", "cid": "cmp102225-0060", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.726Z", "svc": "imdtravel", "cid": "cmp102225-0064", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.726Z", "svc": "imdtravel", "cid": "cmp102225-0043", "event": "dependencia.resposta", "ms": 7.16, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.727Z", "svc": "imdtravel", "cid": "cmp102225-0069", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.727Z", "svc": "imdtravel", "cid": "cmp102225-0068", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.727Z", "svc": "imdtravel", "cid": "cmp102225-0072", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.728Z", "svc": "imdtravel", "cid": "cmp102225-0031", "event": "dependencia.resposta", "ms": 9.28, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.728Z", "svc": "imdtravel", "cid": "cmp102225-0066", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.728Z", "svc": "imdtravel", "cid": "cmp102225-0067", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.728Z", "svc": "imdtravel", "cid": "cmp102225-0052", "event": "dependencia.resposta", "ms": 10.75, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.729Z", "svc": "imdtravel", "cid": "cmp102225-0018", "event": "disjuntor.abriu", "ms": 0, "alvo": "convert", "nivel": 2.999524872000256}
+{"ts": "2026-12-10T13:24:49.730Z", "svc": "imdtravel", "cid": "cmp102225-0032", "event": "dependencia.resposta", "ms": 7.15, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.730Z", "svc": "imdtravel", "cid": "cmp102225-0071", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.730Z", "svc": "imdtravel", "cid": "cmp102225-0070", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.731Z", "svc": "imdtravel", "cid": "cmp102225-0050", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.731Z", "svc": "imdtravel", "cid": "cmp102225-0050", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.731Z", "svc": "imdtravel", "cid": "cmp102225-0059", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.732Z", "svc": "imdtravel", "cid": "cmp102225-0040", "event": "dependencia.resposta", "ms": 7.77, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.732Z", "svc": "imdtravel", "cid": "cmp102225-0073", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.732Z", "svc": "imdtravel", "cid": "cmp102225-0045", "event": "dependencia.resposta", "ms": 3.99, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.734Z", "svc": "imdtravel", "cid": "cmp102225-0041", "event": "dependencia.resposta", "ms": 5.17, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.734Z", "svc": "imdtravel", "cid": "cmp102225-0074", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.735Z", "svc": "imdtravel", "cid": "cmp102225-0047", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.736Z", "svc": "imdtravel", "cid": "cmp102225-0075", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.736Z", "svc": "imdtravel", "cid": "cmp102225-0049", "event": "dependencia.resposta", "ms": 7.74, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.737Z", "svc": "imdtravel", "cid": "cmp102225-0044", "event": "dependencia.resposta", "ms": 15.61, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.737Z", "svc": "imdtravel", "cid": "cmp102225-0076", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.737Z", "svc": "imdtravel", "cid": "cmp102225-0046", "event": "dependencia.resposta", "ms": 4.44, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.738Z", "svc": "imdtravel", "cid": "cmp102225-0048", "event": "dependencia.resposta", "ms": 8.84, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.738Z", "svc": "imdtravel", "cid": "cmp102225-0053", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.739Z", "svc": "imdtravel", "cid": "cmp102225-0077", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.739Z", "svc": "imdtravel", "cid": "cmp102225-0054", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.739Z", "svc": "imdtravel", "cid": "cmp102225-0057", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.739Z", "svc": "imdtravel", "cid": "cmp102225-0079", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.740Z", "svc": "imdtravel", "cid": "cmp102225-0078", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.741Z", "svc": "imdtravel", "cid": "cmp102225-0055", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.741Z", "svc": "imdtravel", "cid": "cmp102225-0051", "event": "dependencia.resposta", "ms": 5.9, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.741Z", "svc": "imdtravel", "cid": "cmp102225-0042", "event": "dependencia.resposta", "ms": 8.33, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.742Z", "svc": "imdtravel", "cid": "cmp102225-0058", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.742Z", "svc": "imdtravel", "cid": "cmp102225-0056", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.743Z", "svc": "imdtravel", "cid": "cmp102225-0081", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.743Z", "svc": "imdtravel", "cid": "cmp102225-0062", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.743Z", "svc": "imdtravel", "cid": "cmp102225-0080", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.744Z", "svc": "imdtravel", "cid": "cmp102225-0061", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.744Z", "svc": "imdtravel", "cid": "cmp102225-0082", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.744Z", "svc": "imdtravel", "cid": "cmp102225-0063", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.744Z", "svc": "imdtravel", "cid": "cmp102225-0083", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.745Z", "svc": "imdtravel", "cid": "cmp102225-0065", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.745Z", "svc": "imdtravel", "cid": "cmp102225-0060", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.746Z", "svc": "imdtravel", "cid": "cmp102225-0084", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.746Z", "svc": "imdtravel", "cid": "cmp102225-0064", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.747Z", "svc": "imdtravel", "cid": "cmp102225-0069", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.747Z", "svc": "imdtravel", "cid": "cmp102225-0068", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.747Z", "svc": "imdtravel", "cid": "cmp102225-0085", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.748Z", "svc": "imdtravel", "cid": "cmp102225-0072", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.748Z", "svc": "imdtravel", "cid": "cmp102225-0086", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.748Z", "svc": "imdtravel", "cid": "cmp102225-0066", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.749Z", "svc": "imdtravel", "cid": "cmp102225-0067", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.749Z", "svc": "imdtravel", "cid": "cmp102225-0097", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.750Z", "svc": "imdtravel", "cid": "cmp102225-0093", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.750Z", "svc": "imdtravel", "cid": "cmp102225-0024", "event": "disjuntor.recusou", "ms": 0, "alvo": "convert"}
+{"ts": "2026-12-10T13:24:49.750Z", "svc": "imdtravel", "cid": "cmp102225-0071", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.751Z", "svc": "imdtravel", "cid": "cmp102225-0070", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.751Z", "svc": "imdtravel", "cid": "cmp102225-0090", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.751Z", "svc": "imdtravel", "cid": "cmp102225-0050", "event": "resposta.enviada", "ms": 32.34, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.752Z", "svc": "imdtravel", "cid": "cmp102225-0028", "event": "dependencia.resposta", "ms": 12.63, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:49.752Z", "svc": "imdtravel", "cid": "cmp102225-0026", "event": "disjuntor.recusou", "ms": 0, "alvo": "convert"}
+{"ts": "2026-12-10T13:24:49.752Z", "svc": "imdtravel", "cid": "cmp102225-0059", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.753Z", "svc": "imdtravel", "cid": "cmp102225-0029", "event": "disjuntor.recusou", "ms": 0, "alvo": "convert"}
+{"ts": "2026-12-10T13:24:49.753Z", "svc": "imdtravel", "cid": "cmp102225-0030", "event": "disjuntor.recusou", "ms": 0, "alvo": "convert"}
+{"ts": "2026-12-10T13:24:49.754Z", "svc": "imdtravel", "cid": "cmp102225-0094", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.754Z", "svc": "imdtravel", "cid": "cmp102225-0025", "event": "disjuntor.recusou", "ms": 0, "alvo": "convert"}
+{"ts": "2026-12-10T13:24:49.754Z", "svc": "imdtravel", "cid": "cmp102225-0073", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.754Z", "svc": "imdtravel", "cid": "cmp102225-0027", "event": "disjuntor.recusou", "ms": 0, "alvo": "convert"}
+{"ts": "2026-12-10T13:24:49.755Z", "svc": "imdtravel", "cid": "cmp102225-0091", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.755Z", "svc": "imdtravel", "cid": "cmp102225-0036", "event": "disjuntor.recusou", "ms": 0, "alvo": "convert"}
+{"ts": "2026-12-10T13:24:49.755Z", "svc": "imdtravel", "cid": "cmp102225-0074", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.756Z", "svc": "imdtravel", "cid": "cmp102225-0038", "event": "disjuntor.recusou", "ms": 0, "alvo": "convert"}
+{"ts": "2026-12-10T13:24:49.756Z", "svc": "imdtravel", "cid": "cmp102225-0087", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.757Z", "svc": "imdtravel", "cid": "cmp102225-0095", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.757Z", "svc": "imdtravel", "cid": "cmp102225-0047", "event": "resposta.enviada", "ms": 86.33, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.758Z", "svc": "imdtravel", "cid": "cmp102225-0039", "event": "disjuntor.recusou", "ms": 0, "alvo": "convert"}
+{"ts": "2026-12-10T13:24:49.758Z", "svc": "imdtravel", "cid": "cmp102225-0075", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.758Z", "svc": "imdtravel", "cid": "cmp102225-0035", "event": "disjuntor.recusou", "ms": 0, "alvo": "convert"}
+{"ts": "2026-12-10T13:24:49.759Z", "svc": "imdtravel", "cid": "cmp102225-0092", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.760Z", "svc": "imdtravel", "cid": "cmp102225-0088", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.760Z", "svc": "imdtravel", "cid": "cmp102225-0034", "event": "disjuntor.recusou", "ms": 0, "alvo": "convert"}
+{"ts": "2026-12-10T13:24:49.760Z", "svc": "imdtravel", "cid": "cmp102225-0037", "event": "disjuntor.recusou", "ms": 0, "alvo": "convert"}
+{"ts": "2026-12-10T13:24:49.761Z", "svc": "imdtravel", "cid": "cmp102225-0033", "event": "disjuntor.recusou", "ms": 0, "alvo": "convert"}
+{"ts": "2026-12-10T13:24:49.761Z", "svc": "imdtravel", "cid": "cmp102225-0043", "event": "disjuntor.recusou", "ms": 0, "alvo": "convert"}
+{"ts": "2026-12-10T13:24:49.763Z", "svc": "imdtravel", "cid": "cmp102225-0076", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.763Z", "svc": "imdtravel", "cid": "cmp102225-0031", "event": "disjuntor.recusou", "ms": 0, "alvo": "convert"}
+{"ts": "2026-12-10T13:24:49.764Z", "svc": "imdtravel", "cid": "cmp102225-0052", "event": "disjuntor.recusou", "ms": 0, "alvo": "convert"}
+{"ts": "2026-12-10T13:24:49.764Z", "svc": "imdtravel", "cid": "cmp102225-0096", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.765Z", "svc": "imdtravel", "cid": "cmp102225-0032", "event": "disjuntor.recusou", "ms": 0, "alvo": "convert"}
+{"ts": "2026-12-10T13:24:49.765Z", "svc": "imdtravel", "cid": "cmp102225-0089", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.766Z", "svc": "imdtravel", "cid": "cmp102225-0053", "event": "resposta.enviada", "ms": 86.56, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.766Z", "svc": "imdtravel", "cid": "cmp102225-0040", "event": "disjuntor.recusou", "ms": 0, "alvo": "convert"}
+{"ts": "2026-12-10T13:24:49.766Z", "svc": "imdtravel", "cid": "cmp102225-0077", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.767Z", "svc": "imdtravel", "cid": "cmp102225-0045", "event": "disjuntor.recusou", "ms": 0, "alvo": "convert"}
+{"ts": "2026-12-10T13:24:49.768Z", "svc": "imdtravel", "cid": "cmp102225-0098", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.768Z", "svc": "imdtravel", "cid": "cmp102225-0054", "event": "resposta.enviada", "ms": 77.51, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.768Z", "svc": "imdtravel", "cid": "cmp102225-0041", "event": "disjuntor.recusou", "ms": 0, "alvo": "convert"}
+{"ts": "2026-12-10T13:24:49.769Z", "svc": "imdtravel", "cid": "cmp102225-0057", "event": "resposta.enviada", "ms": 77.27, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.770Z", "svc": "imdtravel", "cid": "cmp102225-0049", "event": "disjuntor.recusou", "ms": 0, "alvo": "convert"}
+{"ts": "2026-12-10T13:24:49.771Z", "svc": "imdtravel", "cid": "cmp102225-0079", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.772Z", "svc": "imdtravel", "cid": "cmp102225-0099", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.772Z", "svc": "imdtravel", "cid": "cmp102225-0044", "event": "disjuntor.recusou", "ms": 0, "alvo": "convert"}
+{"ts": "2026-12-10T13:24:49.773Z", "svc": "imdtravel", "cid": "cmp102225-0048", "event": "disjuntor.recusou", "ms": 0, "alvo": "convert"}
+{"ts": "2026-12-10T13:24:49.775Z", "svc": "imdtravel", "cid": "cmp102225-0078", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.776Z", "svc": "imdtravel", "cid": "cmp102225-0046", "event": "disjuntor.recusou", "ms": 0, "alvo": "convert"}
+{"ts": "2026-12-10T13:24:49.776Z", "svc": "imdtravel", "cid": "cmp102225-0055", "event": "resposta.enviada", "ms": 75.76, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.777Z", "svc": "imdtravel", "cid": "cmp102225-0101", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.777Z", "svc": "imdtravel", "cid": "cmp102225-0042", "event": "disjuntor.recusou", "ms": 0, "alvo": "convert"}
+{"ts": "2026-12-10T13:24:49.778Z", "svc": "imdtravel", "cid": "cmp102225-0100", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.779Z", "svc": "imdtravel", "cid": "cmp102225-0058", "event": "resposta.enviada", "ms": 75.44, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.779Z", "svc": "imdtravel", "cid": "cmp102225-0051", "event": "disjuntor.recusou", "ms": 0, "alvo": "convert"}
+{"ts": "2026-12-10T13:24:49.780Z", "svc": "imdtravel", "cid": "cmp102225-0102", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.780Z", "svc": "imdtravel", "cid": "cmp102225-0056", "event": "resposta.enviada", "ms": 74.61, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.781Z", "svc": "imdtravel", "cid": "cmp102225-0081", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.782Z", "svc": "imdtravel", "cid": "cmp102225-0103", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.782Z", "svc": "imdtravel", "cid": "cmp102225-0062", "event": "resposta.enviada", "ms": 73.31, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.783Z", "svc": "imdtravel", "cid": "cmp102225-0080", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.783Z", "svc": "imdtravel", "cid": "cmp102225-0104", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.783Z", "svc": "imdtravel", "cid": "cmp102225-0061", "event": "resposta.enviada", "ms": 72.97, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.784Z", "svc": "imdtravel", "cid": "cmp102225-0082", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.784Z", "svc": "imdtravel", "cid": "cmp102225-0063", "event": "resposta.enviada", "ms": 72.42, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.785Z", "svc": "imdtravel", "cid": "cmp102225-0105", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.786Z", "svc": "imdtravel", "cid": "cmp102225-0083", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.786Z", "svc": "imdtravel", "cid": "cmp102225-0065", "event": "resposta.enviada", "ms": 70.09, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.787Z", "svc": "imdtravel", "cid": "cmp102225-0060", "event": "resposta.enviada", "ms": 69.02, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.787Z", "svc": "imdtravel", "cid": "cmp102225-0084", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.788Z", "svc": "imdtravel", "cid": "cmp102225-0106", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.788Z", "svc": "imdtravel", "cid": "cmp102225-0064", "event": "resposta.enviada", "ms": 68.32, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.788Z", "svc": "imdtravel", "cid": "cmp102225-0107", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.788Z", "svc": "imdtravel", "cid": "cmp102225-0069", "event": "resposta.enviada", "ms": 61.42, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.789Z", "svc": "imdtravel", "cid": "cmp102225-0068", "event": "resposta.enviada", "ms": 61.36, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.789Z", "svc": "imdtravel", "cid": "cmp102225-0108", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.789Z", "svc": "imdtravel", "cid": "cmp102225-0085", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.789Z", "svc": "imdtravel", "cid": "cmp102225-0072", "event": "resposta.enviada", "ms": 59.1, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.790Z", "svc": "imdtravel", "cid": "cmp102225-0109", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.791Z", "svc": "imdtravel", "cid": "cmp102225-0086", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.791Z", "svc": "imdtravel", "cid": "cmp102225-0110", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.791Z", "svc": "imdtravel", "cid": "cmp102225-0066", "event": "resposta.enviada", "ms": 55.63, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.791Z", "svc": "imdtravel", "cid": "cmp102225-0067", "event": "resposta.enviada", "ms": 55.63, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.791Z", "svc": "imdtravel", "cid": "cmp102225-0097", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.791Z", "svc": "imdtravel", "cid": "cmp102225-0093", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.792Z", "svc": "imdtravel", "cid": "cmp102225-0111", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.792Z", "svc": "imdtravel", "cid": "cmp102225-0112", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.792Z", "svc": "imdtravel", "cid": "cmp102225-0071", "event": "resposta.enviada", "ms": 53.63, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.793Z", "svc": "imdtravel", "cid": "cmp102225-0070", "event": "resposta.enviada", "ms": 53.32, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.793Z", "svc": "imdtravel", "cid": "cmp102225-0090", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.793Z", "svc": "imdtravel", "cid": "cmp102225-0113", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.794Z", "svc": "imdtravel", "cid": "cmp102225-0028", "event": "disjuntor.recusou", "ms": 0, "alvo": "convert"}
+{"ts": "2026-12-10T13:24:49.794Z", "svc": "imdtravel", "cid": "cmp102225-0059", "event": "resposta.enviada", "ms": 51.33, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.794Z", "svc": "imdtravel", "cid": "cmp102225-0114", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.794Z", "svc": "imdtravel", "cid": "cmp102225-0114", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.794Z", "svc": "imdtravel", "cid": "cmp102225-0114", "event": "resposta.enviada", "ms": 41.45, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.795Z", "svc": "imdtravel", "cid": "cmp102225-0094", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.795Z", "svc": "imdtravel", "cid": "cmp102225-0073", "event": "resposta.enviada", "ms": 52.19, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.795Z", "svc": "imdtravel", "cid": "cmp102225-0116", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.796Z", "svc": "imdtravel", "cid": "cmp102225-0091", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.796Z", "svc": "imdtravel", "cid": "cmp102225-0118", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.797Z", "svc": "imdtravel", "cid": "cmp102225-0074", "event": "resposta.enviada", "ms": 45.36, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.797Z", "svc": "imdtravel", "cid": "cmp102225-0087", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.797Z", "svc": "imdtravel", "cid": "cmp102225-0119", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.798Z", "svc": "imdtravel", "cid": "cmp102225-0095", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.798Z", "svc": "imdtravel", "cid": "cmp102225-0075", "event": "resposta.enviada", "ms": 46.42, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.798Z", "svc": "imdtravel", "cid": "cmp102225-0120", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.798Z", "svc": "imdtravel", "cid": "cmp102225-0092", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.798Z", "svc": "imdtravel", "cid": "cmp102225-0088", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.799Z", "svc": "imdtravel", "cid": "cmp102225-0121", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.799Z", "svc": "imdtravel", "cid": "cmp102225-0122", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.799Z", "svc": "imdtravel", "cid": "cmp102225-0076", "event": "resposta.enviada", "ms": 46.72, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.799Z", "svc": "imdtravel", "cid": "cmp102225-0125", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.800Z", "svc": "imdtravel", "cid": "cmp102225-0123", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.800Z", "svc": "imdtravel", "cid": "cmp102225-0096", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.800Z", "svc": "imdtravel", "cid": "cmp102225-0124", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.801Z", "svc": "imdtravel", "cid": "cmp102225-0126", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.801Z", "svc": "imdtravel", "cid": "cmp102225-0089", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.801Z", "svc": "imdtravel", "cid": "cmp102225-0077", "event": "resposta.enviada", "ms": 47.83, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.801Z", "svc": "imdtravel", "cid": "cmp102225-0127", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.801Z", "svc": "imdtravel", "cid": "cmp102225-0128", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.802Z", "svc": "imdtravel", "cid": "cmp102225-0098", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.802Z", "svc": "imdtravel", "cid": "cmp102225-0129", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.803Z", "svc": "imdtravel", "cid": "cmp102225-0130", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.803Z", "svc": "imdtravel", "cid": "cmp102225-0131", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.803Z", "svc": "imdtravel", "cid": "cmp102225-0132", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.803Z", "svc": "imdtravel", "cid": "cmp102225-0079", "event": "resposta.enviada", "ms": 51.16, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.803Z", "svc": "imdtravel", "cid": "cmp102225-0133", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.804Z", "svc": "imdtravel", "cid": "cmp102225-0134", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.804Z", "svc": "imdtravel", "cid": "cmp102225-0099", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.804Z", "svc": "imdtravel", "cid": "cmp102225-0135", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.804Z", "svc": "imdtravel", "cid": "cmp102225-0136", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.805Z", "svc": "imdtravel", "cid": "cmp102225-0078", "event": "resposta.enviada", "ms": 55.2, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.805Z", "svc": "imdtravel", "cid": "cmp102225-0137", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.805Z", "svc": "imdtravel", "cid": "cmp102225-0138", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.805Z", "svc": "imdtravel", "cid": "cmp102225-0101", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.806Z", "svc": "imdtravel", "cid": "cmp102225-0139", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.806Z", "svc": "imdtravel", "cid": "cmp102225-0100", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.806Z", "svc": "imdtravel", "cid": "cmp102225-0140", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.806Z", "svc": "imdtravel", "cid": "cmp102225-0141", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.806Z", "svc": "imdtravel", "cid": "cmp102225-0102", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.806Z", "svc": "imdtravel", "cid": "cmp102225-0142", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.806Z", "svc": "imdtravel", "cid": "cmp102225-0143", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.807Z", "svc": "imdtravel", "cid": "cmp102225-0081", "event": "resposta.enviada", "ms": 58.65, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.807Z", "svc": "imdtravel", "cid": "cmp102225-0144", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.807Z", "svc": "imdtravel", "cid": "cmp102225-0103", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.807Z", "svc": "imdtravel", "cid": "cmp102225-0145", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.807Z", "svc": "imdtravel", "cid": "cmp102225-0146", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.808Z", "svc": "imdtravel", "cid": "cmp102225-0080", "event": "resposta.enviada", "ms": 59.11, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.808Z", "svc": "imdtravel", "cid": "cmp102225-0147", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.809Z", "svc": "imdtravel", "cid": "cmp102225-0104", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.809Z", "svc": "imdtravel", "cid": "cmp102225-0082", "event": "resposta.enviada", "ms": 59.5, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.809Z", "svc": "imdtravel", "cid": "cmp102225-0148", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.809Z", "svc": "imdtravel", "cid": "cmp102225-0149", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.809Z", "svc": "imdtravel", "cid": "cmp102225-0150", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.810Z", "svc": "imdtravel", "cid": "cmp102225-0105", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.810Z", "svc": "imdtravel", "cid": "cmp102225-0083", "event": "resposta.enviada", "ms": 60.7, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.810Z", "svc": "imdtravel", "cid": "cmp102225-0084", "event": "resposta.enviada", "ms": 61.47, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.810Z", "svc": "imdtravel", "cid": "cmp102225-0106", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.811Z", "svc": "imdtravel", "cid": "cmp102225-0107", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.811Z", "svc": "imdtravel", "cid": "cmp102225-0108", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.811Z", "svc": "imdtravel", "cid": "cmp102225-0085", "event": "resposta.enviada", "ms": 62.21, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.811Z", "svc": "imdtravel", "cid": "cmp102225-0109", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.812Z", "svc": "imdtravel", "cid": "cmp102225-0086", "event": "resposta.enviada", "ms": 63.09, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.812Z", "svc": "imdtravel", "cid": "cmp102225-0110", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.813Z", "svc": "imdtravel", "cid": "cmp102225-0097", "event": "resposta.enviada", "ms": 63.09, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.813Z", "svc": "imdtravel", "cid": "cmp102225-0093", "event": "resposta.enviada", "ms": 62.56, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.813Z", "svc": "imdtravel", "cid": "cmp102225-0111", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.814Z", "svc": "imdtravel", "cid": "cmp102225-0112", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.814Z", "svc": "imdtravel", "cid": "cmp102225-0090", "event": "resposta.enviada", "ms": 62.64, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.814Z", "svc": "imdtravel", "cid": "cmp102225-0113", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.814Z", "svc": "imdtravel", "cid": "cmp102225-0117", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.814Z", "svc": "imdtravel", "cid": "cmp102225-0115", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:24:49.815Z", "svc": "imdtravel", "cid": "cmp102225-0094", "event": "resposta.enviada", "ms": 62.89, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.815Z", "svc": "imdtravel", "cid": "cmp102225-0116", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.815Z", "svc": "imdtravel", "cid": "cmp102225-0091", "event": "resposta.enviada", "ms": 62.86, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.815Z", "svc": "imdtravel", "cid": "cmp102225-0118", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.816Z", "svc": "imdtravel", "cid": "cmp102225-0087", "event": "resposta.enviada", "ms": 62.58, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.816Z", "svc": "imdtravel", "cid": "cmp102225-0119", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.817Z", "svc": "imdtravel", "cid": "cmp102225-0095", "event": "resposta.enviada", "ms": 62.66, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.817Z", "svc": "imdtravel", "cid": "cmp102225-0120", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.817Z", "svc": "imdtravel", "cid": "cmp102225-0002", "event": "disjuntor.recusou", "ms": 0, "alvo": "convert"}
+{"ts": "2026-12-10T13:24:49.817Z", "svc": "imdtravel", "cid": "cmp102225-0092", "event": "resposta.enviada", "ms": 62.02, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.817Z", "svc": "imdtravel", "cid": "cmp102225-0088", "event": "resposta.enviada", "ms": 61.88, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.818Z", "svc": "imdtravel", "cid": "cmp102225-0121", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.818Z", "svc": "imdtravel", "cid": "cmp102225-0122", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.818Z", "svc": "imdtravel", "cid": "cmp102225-0125", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.819Z", "svc": "imdtravel", "cid": "cmp102225-0123", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.819Z", "svc": "imdtravel", "cid": "cmp102225-0096", "event": "resposta.enviada", "ms": 62.6, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.819Z", "svc": "imdtravel", "cid": "cmp102225-0124", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.819Z", "svc": "imdtravel", "cid": "cmp102225-0126", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.819Z", "svc": "imdtravel", "cid": "cmp102225-0089", "event": "resposta.enviada", "ms": 62.81, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.820Z", "svc": "imdtravel", "cid": "cmp102225-0127", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.820Z", "svc": "imdtravel", "cid": "cmp102225-0128", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.820Z", "svc": "imdtravel", "cid": "cmp102225-0098", "event": "resposta.enviada", "ms": 62.98, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.820Z", "svc": "imdtravel", "cid": "cmp102225-0129", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.820Z", "svc": "imdtravel", "cid": "cmp102225-0130", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.821Z", "svc": "imdtravel", "cid": "cmp102225-0131", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.821Z", "svc": "imdtravel", "cid": "cmp102225-0132", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.821Z", "svc": "imdtravel", "cid": "cmp102225-0133", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.821Z", "svc": "imdtravel", "cid": "cmp102225-0134", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.821Z", "svc": "imdtravel", "cid": "cmp102225-0099", "event": "resposta.enviada", "ms": 64.48, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.821Z", "svc": "imdtravel", "cid": "cmp102225-0135", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.821Z", "svc": "imdtravel", "cid": "cmp102225-0136", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.822Z", "svc": "imdtravel", "cid": "cmp102225-0137", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.822Z", "svc": "imdtravel", "cid": "cmp102225-0138", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.822Z", "svc": "imdtravel", "cid": "cmp102225-0101", "event": "resposta.enviada", "ms": 64.19, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.823Z", "svc": "imdtravel", "cid": "cmp102225-0139", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.823Z", "svc": "imdtravel", "cid": "cmp102225-0100", "event": "resposta.enviada", "ms": 63.91, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.823Z", "svc": "imdtravel", "cid": "cmp102225-0140", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.823Z", "svc": "imdtravel", "cid": "cmp102225-0141", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.823Z", "svc": "imdtravel", "cid": "cmp102225-0102", "event": "resposta.enviada", "ms": 63.68, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.824Z", "svc": "imdtravel", "cid": "cmp102225-0142", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.824Z", "svc": "imdtravel", "cid": "cmp102225-0143", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.824Z", "svc": "imdtravel", "cid": "cmp102225-0144", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.824Z", "svc": "imdtravel", "cid": "cmp102225-0103", "event": "resposta.enviada", "ms": 63.88, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.825Z", "svc": "imdtravel", "cid": "cmp102225-0145", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.825Z", "svc": "imdtravel", "cid": "cmp102225-0146", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.825Z", "svc": "imdtravel", "cid": "cmp102225-0147", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.825Z", "svc": "imdtravel", "cid": "cmp102225-0104", "event": "resposta.enviada", "ms": 64.93, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.825Z", "svc": "imdtravel", "cid": "cmp102225-0148", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.825Z", "svc": "imdtravel", "cid": "cmp102225-0149", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.826Z", "svc": "imdtravel", "cid": "cmp102225-0150", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.826Z", "svc": "imdtravel", "cid": "cmp102225-0105", "event": "resposta.enviada", "ms": 65.34, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.826Z", "svc": "imdtravel", "cid": "cmp102225-0106", "event": "resposta.enviada", "ms": 64.3, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.826Z", "svc": "imdtravel", "cid": "cmp102225-0107", "event": "resposta.enviada", "ms": 64.06, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.826Z", "svc": "imdtravel", "cid": "cmp102225-0108", "event": "resposta.enviada", "ms": 63.64, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.827Z", "svc": "imdtravel", "cid": "cmp102225-0109", "event": "resposta.enviada", "ms": 63.49, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.827Z", "svc": "imdtravel", "cid": "cmp102225-0110", "event": "resposta.enviada", "ms": 63.46, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.827Z", "svc": "imdtravel", "cid": "cmp102225-0111", "event": "resposta.enviada", "ms": 63.53, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.828Z", "svc": "imdtravel", "cid": "cmp102225-0112", "event": "resposta.enviada", "ms": 63.16, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.829Z", "svc": "imdtravel", "cid": "cmp102225-0113", "event": "resposta.enviada", "ms": 62.31, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.829Z", "svc": "imdtravel", "cid": "cmp102225-0117", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.829Z", "svc": "imdtravel", "cid": "cmp102225-0115", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+{"ts": "2026-12-10T13:24:49.830Z", "svc": "imdtravel", "cid": "cmp102225-0116", "event": "resposta.enviada", "ms": 60.32, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.830Z", "svc": "imdtravel", "cid": "cmp102225-0118", "event": "resposta.enviada", "ms": 60.09, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.830Z", "svc": "imdtravel", "cid": "cmp102225-0119", "event": "resposta.enviada", "ms": 60.13, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.831Z", "svc": "imdtravel", "cid": "cmp102225-0120", "event": "resposta.enviada", "ms": 58.41, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.831Z", "svc": "imdtravel", "cid": "cmp102225-0121", "event": "resposta.enviada", "ms": 57.55, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.831Z", "svc": "imdtravel", "cid": "cmp102225-0122", "event": "resposta.enviada", "ms": 56.0, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.832Z", "svc": "imdtravel", "cid": "cmp102225-0125", "event": "resposta.enviada", "ms": 55.05, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.832Z", "svc": "imdtravel", "cid": "cmp102225-0123", "event": "resposta.enviada", "ms": 54.77, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.832Z", "svc": "imdtravel", "cid": "cmp102225-0019", "event": "disjuntor.recusou", "ms": 0, "alvo": "convert"}
+{"ts": "2026-12-10T13:24:49.832Z", "svc": "imdtravel", "cid": "cmp102225-0124", "event": "resposta.enviada", "ms": 54.04, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.833Z", "svc": "imdtravel", "cid": "cmp102225-0126", "event": "resposta.enviada", "ms": 53.81, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.833Z", "svc": "imdtravel", "cid": "cmp102225-0127", "event": "resposta.enviada", "ms": 52.98, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.833Z", "svc": "imdtravel", "cid": "cmp102225-0128", "event": "resposta.enviada", "ms": 52.05, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.834Z", "svc": "imdtravel", "cid": "cmp102225-0129", "event": "resposta.enviada", "ms": 51.65, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.834Z", "svc": "imdtravel", "cid": "cmp102225-0130", "event": "resposta.enviada", "ms": 51.36, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.834Z", "svc": "imdtravel", "cid": "cmp102225-0131", "event": "resposta.enviada", "ms": 50.88, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.835Z", "svc": "imdtravel", "cid": "cmp102225-0132", "event": "resposta.enviada", "ms": 50.44, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.836Z", "svc": "imdtravel", "cid": "cmp102225-0133", "event": "resposta.enviada", "ms": 49.91, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.836Z", "svc": "imdtravel", "cid": "cmp102225-0134", "event": "resposta.enviada", "ms": 49.35, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.837Z", "svc": "imdtravel", "cid": "cmp102225-0135", "event": "resposta.enviada", "ms": 46.74, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.837Z", "svc": "imdtravel", "cid": "cmp102225-0136", "event": "resposta.enviada", "ms": 46.47, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.837Z", "svc": "imdtravel", "cid": "cmp102225-0137", "event": "resposta.enviada", "ms": 46.04, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.837Z", "svc": "imdtravel", "cid": "cmp102225-0138", "event": "resposta.enviada", "ms": 46.01, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.838Z", "svc": "imdtravel", "cid": "cmp102225-0139", "event": "resposta.enviada", "ms": 45.47, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.838Z", "svc": "imdtravel", "cid": "cmp102225-0140", "event": "resposta.enviada", "ms": 44.43, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.839Z", "svc": "imdtravel", "cid": "cmp102225-0141", "event": "resposta.enviada", "ms": 43.92, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.840Z", "svc": "imdtravel", "cid": "cmp102225-0142", "event": "resposta.enviada", "ms": 43.35, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.840Z", "svc": "imdtravel", "cid": "cmp102225-0143", "event": "resposta.enviada", "ms": 43.18, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.841Z", "svc": "imdtravel", "cid": "cmp102225-0144", "event": "resposta.enviada", "ms": 42.63, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.841Z", "svc": "imdtravel", "cid": "cmp102225-0145", "event": "resposta.enviada", "ms": 42.46, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.841Z", "svc": "imdtravel", "cid": "cmp102225-0146", "event": "resposta.enviada", "ms": 42.16, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.842Z", "svc": "imdtravel", "cid": "cmp102225-0147", "event": "resposta.enviada", "ms": 41.84, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.842Z", "svc": "imdtravel", "cid": "cmp102225-0148", "event": "resposta.enviada", "ms": 41.32, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.843Z", "svc": "imdtravel", "cid": "cmp102225-0149", "event": "resposta.enviada", "ms": 41.18, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.843Z", "svc": "imdtravel", "cid": "cmp102225-0150", "event": "resposta.enviada", "ms": 40.71, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.843Z", "svc": "imdtravel", "cid": "cmp102225-0117", "event": "resposta.enviada", "ms": 75.64, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.843Z", "svc": "imdtravel", "cid": "cmp102225-0115", "event": "resposta.enviada", "ms": 75.61, "path": "/buyTicket", "status": 503}
+{"ts": "2026-12-10T13:24:49.847Z", "svc": "imdtravel", "cid": "cmp102225-0018", "event": "disjuntor.recusou", "ms": 0, "alvo": "convert"}
+{"ts": "2026-12-10T13:24:50.052Z", "svc": "imdtravel", "cid": "cmp102225-0008", "event": "dependencia.resposta", "ms": 360.14, "alvo": "airlineshub", "path": "/sell", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:50.097Z", "svc": "imdtravel", "cid": "cmp102225-0008", "event": "dependencia.resposta", "ms": 42.34, "alvo": "fidelity", "path": "/bonus", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:50.103Z", "svc": "imdtravel", "cid": "cmp102225-0008", "event": "resposta.enviada", "ms": 595.75, "path": "/buyTicket", "status": 201}
+{"ts": "2026-12-10T13:24:50.108Z", "svc": "imdtravel", "cid": "cmp102225-0004", "event": "dependencia.resposta", "ms": 405.97, "alvo": "airlineshub", "path": "/sell", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:50.116Z", "svc": "imdtravel", "cid": "cmp102225-0004", "event": "dependencia.resposta", "ms": 3.99, "alvo": "fidelity", "path": "/bonus", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:50.121Z", "svc": "imdtravel", "cid": "cmp102225-0004", "event": "resposta.enviada", "ms": 621.28, "path": "/buyTicket", "status": 201}
+{"ts": "2026-12-10T13:24:50.143Z", "svc": "imdtravel", "cid": "cmp102225-0007", "event": "dependencia.resposta", "ms": 402.83, "alvo": "airlineshub", "path": "/sell", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:50.151Z", "svc": "imdtravel", "cid": "cmp102225-0007", "event": "dependencia.resposta", "ms": 3.94, "alvo": "fidelity", "path": "/bonus", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:50.154Z", "svc": "imdtravel", "cid": "cmp102225-0014", "event": "dependencia.resposta", "ms": 437.12, "alvo": "airlineshub", "path": "/sell", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:50.155Z", "svc": "imdtravel", "cid": "cmp102225-0007", "event": "resposta.enviada", "ms": 650.12, "path": "/buyTicket", "status": 201}
+{"ts": "2026-12-10T13:24:50.165Z", "svc": "imdtravel", "cid": "cmp102225-0014", "event": "dependencia.resposta", "ms": 3.83, "alvo": "fidelity", "path": "/bonus", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:50.168Z", "svc": "imdtravel", "cid": "cmp102225-0016", "event": "dependencia.resposta", "ms": 412.16, "alvo": "airlineshub", "path": "/sell", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:50.169Z", "svc": "imdtravel", "cid": "cmp102225-0014", "event": "resposta.enviada", "ms": 651.48, "path": "/buyTicket", "status": 201}
+{"ts": "2026-12-10T13:24:50.170Z", "svc": "imdtravel", "cid": "cmp102225-0009", "event": "dependencia.resposta", "ms": 526.54, "alvo": "airlineshub", "path": "/sell", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:50.176Z", "svc": "imdtravel", "cid": "cmp102225-0016", "event": "dependencia.resposta", "ms": 3.85, "alvo": "fidelity", "path": "/bonus", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:50.180Z", "svc": "imdtravel", "cid": "cmp102225-0044", "event": "dependencia.resposta", "ms": 394.51, "alvo": "airlineshub", "path": "/sell", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:50.181Z", "svc": "imdtravel", "cid": "cmp102225-0009", "event": "dependencia.resposta", "ms": 3.41, "alvo": "fidelity", "path": "/bonus", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:50.181Z", "svc": "imdtravel", "cid": "cmp102225-0016", "event": "resposta.enviada", "ms": 659.37, "path": "/buyTicket", "status": 201}
+{"ts": "2026-12-10T13:24:50.184Z", "svc": "imdtravel", "cid": "cmp102225-0009", "event": "resposta.enviada", "ms": 674.17, "path": "/buyTicket", "status": 201}
+{"ts": "2026-12-10T13:24:50.195Z", "svc": "imdtravel", "cid": "cmp102225-0044", "event": "dependencia.resposta", "ms": 4.19, "alvo": "fidelity", "path": "/bonus", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:50.199Z", "svc": "imdtravel", "cid": "cmp102225-0044", "event": "compra.degradada", "ms": 0, "degradations": ["rate-from-cache"]}
+{"ts": "2026-12-10T13:24:50.199Z", "svc": "imdtravel", "cid": "cmp102225-0044", "event": "resposta.enviada", "ms": 572.59, "path": "/buyTicket", "status": 201}
+{"ts": "2026-12-10T13:24:50.220Z", "svc": "imdtravel", "cid": "cmp102225-0042", "event": "dependencia.resposta", "ms": 433.65, "alvo": "airlineshub", "path": "/sell", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:50.228Z", "svc": "imdtravel", "cid": "cmp102225-0042", "event": "dependencia.resposta", "ms": 3.71, "alvo": "fidelity", "path": "/bonus", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:50.232Z", "svc": "imdtravel", "cid": "cmp102225-0042", "event": "compra.degradada", "ms": 0, "degradations": ["rate-from-cache"]}
+{"ts": "2026-12-10T13:24:50.232Z", "svc": "imdtravel", "cid": "cmp102225-0042", "event": "resposta.enviada", "ms": 595.92, "path": "/buyTicket", "status": 201}
+{"ts": "2026-12-10T13:24:50.258Z", "svc": "imdtravel", "cid": "cmp102225-0025", "event": "dependencia.resposta", "ms": 485.55, "alvo": "airlineshub", "path": "/sell", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:50.266Z", "svc": "imdtravel", "cid": "cmp102225-0025", "event": "dependencia.resposta", "ms": 4.29, "alvo": "fidelity", "path": "/bonus", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:50.270Z", "svc": "imdtravel", "cid": "cmp102225-0025", "event": "compra.degradada", "ms": 0, "degradations": ["rate-from-cache"]}
+{"ts": "2026-12-10T13:24:50.271Z", "svc": "imdtravel", "cid": "cmp102225-0025", "event": "resposta.enviada", "ms": 710.75, "path": "/buyTicket", "status": 201}
+{"ts": "2026-12-10T13:24:50.274Z", "svc": "imdtravel", "cid": "cmp102225-0001", "event": "dependencia.resposta", "ms": 605.27, "alvo": "airlineshub", "path": "/sell", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:50.282Z", "svc": "imdtravel", "cid": "cmp102225-0001", "event": "dependencia.falha", "ms": 4.8, "alvo": "fidelity", "path": "/bonus", "erro": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))", "tipo": "incerto", "motivo": "conexao_interrompida"}
+{"ts": "2026-12-10T13:24:50.287Z", "svc": "imdtravel", "cid": "cmp102225-0001", "event": "bonus.adiado", "ms": 0, "tentativas": 1, "motivo": "conexao_interrompida"}
+{"ts": "2026-12-10T13:24:50.287Z", "svc": "imdtravel", "cid": "cmp102225-0001", "event": "compra.degradada", "ms": 0, "degradations": ["bonus-deferred"]}
+{"ts": "2026-12-10T13:24:50.287Z", "svc": "imdtravel", "cid": "cmp102225-0001", "event": "resposta.enviada", "ms": 790.44, "path": "/buyTicket", "status": 201}
+{"ts": "2026-12-10T13:24:50.296Z", "svc": "imdtravel", "cid": "cmp102225-0024", "event": "dependencia.resposta", "ms": 538.03, "alvo": "airlineshub", "path": "/sell", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:50.300Z", "svc": "imdtravel", "cid": "cmp102225-0005", "event": "dependencia.resposta", "ms": 571.21, "alvo": "airlineshub", "path": "/sell", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:50.301Z", "svc": "imdtravel", "cid": "cmp102225-0023", "event": "dependencia.resposta", "ms": 552.08, "alvo": "airlineshub", "path": "/sell", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:50.302Z", "svc": "imdtravel", "cid": "cmp102225-0024", "event": "dependencia.falha", "ms": 0.95, "alvo": "fidelity", "path": "/bonus", "erro": "HTTPConnectionPool(host='fidelity', port=8080): Max retries exceeded with url: /bonus (Caused by NewConnectionError(\"HTTPConnection(host='fidelity', port=8080): Failed to establish a new connection: [Errno 111] Connection refused\"))", "tipo": "falha_segura", "motivo": "conexao_recusada"}
+{"ts": "2026-12-10T13:24:50.306Z", "svc": "imdtravel", "cid": "cmp102225-0005", "event": "dependencia.falha", "ms": 0.79, "alvo": "fidelity", "path": "/bonus", "erro": "HTTPConnectionPool(host='fidelity', port=8080): Max retries exceeded with url: /bonus (Caused by NewConnectionError(\"HTTPConnection(host='fidelity', port=8080): Failed to establish a new connection: [Errno 111] Connection refused\"))", "tipo": "falha_segura", "motivo": "conexao_recusada"}
+{"ts": "2026-12-10T13:24:50.306Z", "svc": "imdtravel", "cid": "cmp102225-0005", "event": "disjuntor.abriu", "ms": 0, "alvo": "bonus", "nivel": 2.997667027099669}
+{"ts": "2026-12-10T13:24:50.308Z", "svc": "imdtravel", "cid": "cmp102225-0024", "event": "bonus.adiado", "ms": 0, "tentativas": 1, "motivo": "conexao_recusada"}
+{"ts": "2026-12-10T13:24:50.308Z", "svc": "imdtravel", "cid": "cmp102225-0024", "event": "compra.degradada", "ms": 0, "degradations": ["rate-from-cache", "bonus-deferred"]}
+{"ts": "2026-12-10T13:24:50.308Z", "svc": "imdtravel", "cid": "cmp102225-0024", "event": "resposta.enviada", "ms": 750.67, "path": "/buyTicket", "status": 201}
+{"ts": "2026-12-10T13:24:50.310Z", "svc": "imdtravel", "cid": "cmp102225-0005", "event": "bonus.adiado", "ms": 0, "tentativas": 1, "motivo": "conexao_recusada"}
+{"ts": "2026-12-10T13:24:50.310Z", "svc": "imdtravel", "cid": "cmp102225-0005", "event": "compra.degradada", "ms": 0, "degradations": ["bonus-deferred"]}
+{"ts": "2026-12-10T13:24:50.310Z", "svc": "imdtravel", "cid": "cmp102225-0005", "event": "resposta.enviada", "ms": 810.29, "path": "/buyTicket", "status": 201}
+{"ts": "2026-12-10T13:24:50.323Z", "svc": "imdtravel", "cid": "cmp102225-0023", "event": "disjuntor.recusou", "ms": 0, "alvo": "bonus"}
+{"ts": "2026-12-10T13:24:50.326Z", "svc": "imdtravel", "cid": "cmp102225-0023", "event": "bonus.adiado", "ms": 0, "tentativas": 0, "motivo": "disjuntor_aberto"}
+{"ts": "2026-12-10T13:24:50.326Z", "svc": "imdtravel", "cid": "cmp102225-0023", "event": "compra.degradada", "ms": 0, "degradations": ["bonus-deferred"]}
+{"ts": "2026-12-10T13:24:50.327Z", "svc": "imdtravel", "cid": "cmp102225-0023", "event": "resposta.enviada", "ms": 779.93, "path": "/buyTicket", "status": 201}
+{"ts": "2026-12-10T13:24:50.393Z", "svc": "imdtravel", "cid": "cmp102225-0021", "event": "dependencia.resposta", "ms": 648.17, "alvo": "airlineshub", "path": "/sell", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:50.394Z", "svc": "imdtravel", "cid": "cmp102225-0006", "event": "dependencia.resposta", "ms": 661.16, "alvo": "airlineshub", "path": "/sell", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:50.397Z", "svc": "imdtravel", "cid": "cmp102225-0021", "event": "disjuntor.recusou", "ms": 0, "alvo": "bonus"}
+{"ts": "2026-12-10T13:24:50.399Z", "svc": "imdtravel", "cid": "cmp102225-0021", "event": "bonus.adiado", "ms": 0, "tentativas": 0, "motivo": "disjuntor_aberto"}
+{"ts": "2026-12-10T13:24:50.399Z", "svc": "imdtravel", "cid": "cmp102225-0021", "event": "compra.degradada", "ms": 0, "degradations": ["bonus-deferred"]}
+{"ts": "2026-12-10T13:24:50.399Z", "svc": "imdtravel", "cid": "cmp102225-0021", "event": "resposta.enviada", "ms": 860.24, "path": "/buyTicket", "status": 201}
+{"ts": "2026-12-10T13:24:50.406Z", "svc": "imdtravel", "cid": "cmp102225-0006", "event": "disjuntor.recusou", "ms": 0, "alvo": "bonus"}
+{"ts": "2026-12-10T13:24:50.410Z", "svc": "imdtravel", "cid": "cmp102225-0006", "event": "bonus.adiado", "ms": 0, "tentativas": 0, "motivo": "disjuntor_aberto"}
+{"ts": "2026-12-10T13:24:50.410Z", "svc": "imdtravel", "cid": "cmp102225-0006", "event": "compra.degradada", "ms": 0, "degradations": ["bonus-deferred"]}
+{"ts": "2026-12-10T13:24:50.410Z", "svc": "imdtravel", "cid": "cmp102225-0006", "event": "resposta.enviada", "ms": 909.44, "path": "/buyTicket", "status": 201}
+{"ts": "2026-12-10T13:24:50.492Z", "svc": "imdtravel", "cid": "cmp102225-0013", "event": "dependencia.resposta", "ms": 786.22, "alvo": "airlineshub", "path": "/sell", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:50.497Z", "svc": "imdtravel", "cid": "cmp102225-0013", "event": "disjuntor.recusou", "ms": 0, "alvo": "bonus"}
+{"ts": "2026-12-10T13:24:50.501Z", "svc": "imdtravel", "cid": "cmp102225-0013", "event": "bonus.adiado", "ms": 0, "tentativas": 0, "motivo": "disjuntor_aberto"}
+{"ts": "2026-12-10T13:24:50.501Z", "svc": "imdtravel", "cid": "cmp102225-0013", "event": "compra.degradada", "ms": 0, "degradations": ["bonus-deferred"]}
+{"ts": "2026-12-10T13:24:50.501Z", "svc": "imdtravel", "cid": "cmp102225-0013", "event": "resposta.enviada", "ms": 984.48, "path": "/buyTicket", "status": 201}
+{"ts": "2026-12-10T13:24:50.549Z", "svc": "imdtravel", "cid": "cmp102225-0030", "event": "dependencia.resposta", "ms": 781.45, "alvo": "airlineshub", "path": "/sell", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:50.553Z", "svc": "imdtravel", "cid": "cmp102225-0030", "event": "disjuntor.recusou", "ms": 0, "alvo": "bonus"}
+{"ts": "2026-12-10T13:24:50.557Z", "svc": "imdtravel", "cid": "cmp102225-0030", "event": "bonus.adiado", "ms": 0, "tentativas": 0, "motivo": "disjuntor_aberto"}
+{"ts": "2026-12-10T13:24:50.557Z", "svc": "imdtravel", "cid": "cmp102225-0030", "event": "compra.degradada", "ms": 0, "degradations": ["rate-from-cache", "bonus-deferred"]}
+{"ts": "2026-12-10T13:24:50.558Z", "svc": "imdtravel", "cid": "cmp102225-0030", "event": "resposta.enviada", "ms": 990.36, "path": "/buyTicket", "status": 201}
+{"ts": "2026-12-10T13:24:50.565Z", "svc": "imdtravel", "cid": "cmp102225-0010", "event": "dependencia.resposta", "ms": 885.38, "alvo": "airlineshub", "path": "/sell", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:50.570Z", "svc": "imdtravel", "cid": "cmp102225-0015", "event": "dependencia.resposta", "ms": 847.01, "alvo": "airlineshub", "path": "/sell", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:50.570Z", "svc": "imdtravel", "cid": "cmp102225-0010", "event": "disjuntor.recusou", "ms": 0, "alvo": "bonus"}
+{"ts": "2026-12-10T13:24:50.573Z", "svc": "imdtravel", "cid": "cmp102225-0015", "event": "disjuntor.recusou", "ms": 0, "alvo": "bonus"}
+{"ts": "2026-12-10T13:24:50.576Z", "svc": "imdtravel", "cid": "cmp102225-0015", "event": "bonus.adiado", "ms": 0, "tentativas": 0, "motivo": "disjuntor_aberto"}
+{"ts": "2026-12-10T13:24:50.576Z", "svc": "imdtravel", "cid": "cmp102225-0015", "event": "compra.degradada", "ms": 0, "degradations": ["bonus-deferred"]}
+{"ts": "2026-12-10T13:24:50.576Z", "svc": "imdtravel", "cid": "cmp102225-0015", "event": "resposta.enviada", "ms": 1052.98, "path": "/buyTicket", "status": 201}
+{"ts": "2026-12-10T13:24:50.582Z", "svc": "imdtravel", "cid": "cmp102225-0010", "event": "bonus.adiado", "ms": 0, "tentativas": 0, "motivo": "disjuntor_aberto"}
+{"ts": "2026-12-10T13:24:50.582Z", "svc": "imdtravel", "cid": "cmp102225-0010", "event": "compra.degradada", "ms": 0, "degradations": ["bonus-deferred"]}
+{"ts": "2026-12-10T13:24:50.582Z", "svc": "imdtravel", "cid": "cmp102225-0010", "event": "resposta.enviada", "ms": 1070.97, "path": "/buyTicket", "status": 201}
+{"ts": "2026-12-10T13:24:50.612Z", "svc": "imdtravel", "cid": "cmp102225-0026", "event": "dependencia.resposta", "ms": 850.94, "alvo": "airlineshub", "path": "/sell", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:50.616Z", "svc": "imdtravel", "cid": "cmp102225-0026", "event": "disjuntor.recusou", "ms": 0, "alvo": "bonus"}
+{"ts": "2026-12-10T13:24:50.620Z", "svc": "imdtravel", "cid": "cmp102225-0026", "event": "bonus.adiado", "ms": 0, "tentativas": 0, "motivo": "disjuntor_aberto"}
+{"ts": "2026-12-10T13:24:50.621Z", "svc": "imdtravel", "cid": "cmp102225-0026", "event": "compra.degradada", "ms": 0, "degradations": ["rate-from-cache", "bonus-deferred"]}
+{"ts": "2026-12-10T13:24:50.621Z", "svc": "imdtravel", "cid": "cmp102225-0026", "event": "resposta.enviada", "ms": 1061.43, "path": "/buyTicket", "status": 201}
+{"ts": "2026-12-10T13:24:50.639Z", "svc": "imdtravel", "cid": "cmp102225-0032", "event": "dependencia.resposta", "ms": 861.52, "alvo": "airlineshub", "path": "/sell", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:50.644Z", "svc": "imdtravel", "cid": "cmp102225-0032", "event": "disjuntor.recusou", "ms": 0, "alvo": "bonus"}
+{"ts": "2026-12-10T13:24:50.648Z", "svc": "imdtravel", "cid": "cmp102225-0032", "event": "bonus.adiado", "ms": 0, "tentativas": 0, "motivo": "disjuntor_aberto"}
+{"ts": "2026-12-10T13:24:50.648Z", "svc": "imdtravel", "cid": "cmp102225-0032", "event": "compra.degradada", "ms": 0, "degradations": ["rate-from-cache", "bonus-deferred"]}
+{"ts": "2026-12-10T13:24:50.648Z", "svc": "imdtravel", "cid": "cmp102225-0032", "event": "resposta.enviada", "ms": 1033.31, "path": "/buyTicket", "status": 201}
+{"ts": "2026-12-10T13:24:50.838Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 1.53, "alvo": "fidelity", "path": "/points", "erro": "HTTPConnectionPool(host='fidelity', port=8080): Max retries exceeded with url: /points?user=u-cmp102225 (Caused by NewConnectionError(\"HTTPConnection(host='fidelity', port=8080): Failed to establish a new connection: [Errno 111] Connection refused\"))", "tipo": "falha_segura", "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:50.845Z", "svc": "imdtravel", "cid": "cmp102225-0001", "event": "bonus.adiado", "ms": 0, "tentativas": 2, "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:50.847Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 1.16, "alvo": "fidelity", "path": "/points", "erro": "HTTPConnectionPool(host='fidelity', port=8080): Max retries exceeded with url: /points?user=u-cmp102225 (Caused by NewConnectionError(\"HTTPConnection(host='fidelity', port=8080): Failed to establish a new connection: [Errno 111] Connection refused\"))", "tipo": "falha_segura", "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:50.852Z", "svc": "imdtravel", "cid": "cmp102225-0024", "event": "bonus.adiado", "ms": 0, "tentativas": 2, "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:50.854Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 1.24, "alvo": "fidelity", "path": "/points", "erro": "HTTPConnectionPool(host='fidelity', port=8080): Max retries exceeded with url: /points?user=u-cmp102225 (Caused by NewConnectionError(\"HTTPConnection(host='fidelity', port=8080): Failed to establish a new connection: [Errno 111] Connection refused\"))", "tipo": "falha_segura", "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:50.858Z", "svc": "imdtravel", "cid": "cmp102225-0005", "event": "bonus.adiado", "ms": 0, "tentativas": 2, "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:50.859Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 1.03, "alvo": "fidelity", "path": "/points", "erro": "HTTPConnectionPool(host='fidelity', port=8080): Max retries exceeded with url: /points?user=u-cmp102225 (Caused by NewConnectionError(\"HTTPConnection(host='fidelity', port=8080): Failed to establish a new connection: [Errno 111] Connection refused\"))", "tipo": "falha_segura", "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:50.863Z", "svc": "imdtravel", "cid": "cmp102225-0023", "event": "bonus.adiado", "ms": 0, "tentativas": 1, "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:51.067Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 1.61, "alvo": "fidelity", "path": "/points", "erro": "HTTPConnectionPool(host='fidelity', port=8080): Max retries exceeded with url: /points?user=u-cmp102225 (Caused by NewConnectionError(\"HTTPConnection(host='fidelity', port=8080): Failed to establish a new connection: [Errno 111] Connection refused\"))", "tipo": "falha_segura", "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:51.071Z", "svc": "imdtravel", "cid": "cmp102225-0021", "event": "bonus.adiado", "ms": 0, "tentativas": 1, "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:51.074Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 1.97, "alvo": "fidelity", "path": "/points", "erro": "HTTPConnectionPool(host='fidelity', port=8080): Max retries exceeded with url: /points?user=u-cmp102225 (Caused by NewConnectionError(\"HTTPConnection(host='fidelity', port=8080): Failed to establish a new connection: [Errno 111] Connection refused\"))", "tipo": "falha_segura", "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:51.078Z", "svc": "imdtravel", "cid": "cmp102225-0006", "event": "bonus.adiado", "ms": 0, "tentativas": 1, "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:51.079Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 1.01, "alvo": "fidelity", "path": "/points", "erro": "HTTPConnectionPool(host='fidelity', port=8080): Max retries exceeded with url: /points?user=u-cmp102225 (Caused by NewConnectionError(\"HTTPConnection(host='fidelity', port=8080): Failed to establish a new connection: [Errno 111] Connection refused\"))", "tipo": "falha_segura", "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:51.083Z", "svc": "imdtravel", "cid": "cmp102225-0013", "event": "bonus.adiado", "ms": 0, "tentativas": 1, "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:51.085Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 1.27, "alvo": "fidelity", "path": "/points", "erro": "HTTPConnectionPool(host='fidelity', port=8080): Max retries exceeded with url: /points?user=u-cmp102225 (Caused by NewConnectionError(\"HTTPConnection(host='fidelity', port=8080): Failed to establish a new connection: [Errno 111] Connection refused\"))", "tipo": "falha_segura", "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:51.089Z", "svc": "imdtravel", "cid": "cmp102225-0030", "event": "bonus.adiado", "ms": 0, "tentativas": 1, "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:51.091Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 0.99, "alvo": "fidelity", "path": "/points", "erro": "HTTPConnectionPool(host='fidelity', port=8080): Max retries exceeded with url: /points?user=u-cmp102225 (Caused by NewConnectionError(\"HTTPConnection(host='fidelity', port=8080): Failed to establish a new connection: [Errno 111] Connection refused\"))", "tipo": "falha_segura", "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:51.095Z", "svc": "imdtravel", "cid": "cmp102225-0010", "event": "bonus.adiado", "ms": 0, "tentativas": 1, "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:51.096Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 1.02, "alvo": "fidelity", "path": "/points", "erro": "HTTPConnectionPool(host='fidelity', port=8080): Max retries exceeded with url: /points?user=u-cmp102225 (Caused by NewConnectionError(\"HTTPConnection(host='fidelity', port=8080): Failed to establish a new connection: [Errno 111] Connection refused\"))", "tipo": "falha_segura", "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:51.100Z", "svc": "imdtravel", "cid": "cmp102225-0015", "event": "bonus.adiado", "ms": 0, "tentativas": 1, "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:51.303Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 1.49, "alvo": "fidelity", "path": "/points", "erro": "HTTPConnectionPool(host='fidelity', port=8080): Max retries exceeded with url: /points?user=u-cmp102225 (Caused by NewConnectionError(\"HTTPConnection(host='fidelity', port=8080): Failed to establish a new connection: [Errno 111] Connection refused\"))", "tipo": "falha_segura", "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:51.311Z", "svc": "imdtravel", "cid": "cmp102225-0026", "event": "bonus.adiado", "ms": 0, "tentativas": 1, "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:51.314Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 1.62, "alvo": "fidelity", "path": "/points", "erro": "HTTPConnectionPool(host='fidelity', port=8080): Max retries exceeded with url: /points?user=u-cmp102225 (Caused by NewConnectionError(\"HTTPConnection(host='fidelity', port=8080): Failed to establish a new connection: [Errno 111] Connection refused\"))", "tipo": "falha_segura", "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:51.318Z", "svc": "imdtravel", "cid": "cmp102225-0032", "event": "bonus.adiado", "ms": 0, "tentativas": 1, "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:51.500Z", "svc": "imdtravel", "cid": "15072c18-5bf2-4177-82f0-2b76bd67a768", "event": "requisicao.recebida", "ms": 0, "method": "GET", "path": "/status"}
+{"ts": "2026-12-10T13:24:51.500Z", "svc": "imdtravel", "cid": "15072c18-5bf2-4177-82f0-2b76bd67a768", "event": "resposta.enviada", "ms": 0.35, "path": "/status", "status": 404}
+{"ts": "2026-12-10T13:24:51.795Z", "svc": "imdtravel", "cid": "cmp102225-0046", "event": "dependencia.falha", "ms": 2005.35, "alvo": "airlineshub", "path": "/sell", "erro": "HTTPConnectionPool(host='airlineshub', port=8080): Read timed out. (read timeout=2.0)", "tipo": "incerto", "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.797Z", "svc": "imdtravel", "cid": "cmp102225-0003", "event": "dependencia.falha", "ms": 2004.65, "alvo": "airlineshub", "path": "/sell", "erro": "HTTPConnectionPool(host='airlineshub', port=8080): Read timed out. (read timeout=2.0)", "tipo": "incerto", "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.803Z", "svc": "imdtravel", "cid": "cmp102225-0046", "event": "venda.incerta", "ms": 0, "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.803Z", "svc": "imdtravel", "cid": "cmp102225-0046", "event": "resposta.enviada", "ms": 2155.8, "path": "/buyTicket", "status": 200}
+{"ts": "2026-12-10T13:24:51.803Z", "svc": "imdtravel", "cid": "cmp102225-0038", "event": "dependencia.falha", "ms": 2004.28, "alvo": "airlineshub", "path": "/sell", "erro": "HTTPConnectionPool(host='airlineshub', port=8080): Read timed out. (read timeout=2.0)", "tipo": "incerto", "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.804Z", "svc": "imdtravel", "cid": "cmp102225-0038", "event": "disjuntor.abriu", "ms": 0, "alvo": "sell", "nivel": 2.9991931853001006}
+{"ts": "2026-12-10T13:24:51.805Z", "svc": "imdtravel", "cid": "cmp102225-0038", "event": "venda.incerta", "ms": 0, "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.805Z", "svc": "imdtravel", "cid": "cmp102225-0038", "event": "resposta.enviada", "ms": 2229.27, "path": "/buyTicket", "status": 200}
+{"ts": "2026-12-10T13:24:51.806Z", "svc": "imdtravel", "cid": "cmp102225-0048", "event": "dependencia.falha", "ms": 2003.8, "alvo": "airlineshub", "path": "/sell", "erro": "HTTPConnectionPool(host='airlineshub', port=8080): Read timed out. (read timeout=2.0)", "tipo": "incerto", "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.809Z", "svc": "imdtravel", "cid": "cmp102225-0003", "event": "venda.incerta", "ms": 0, "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.809Z", "svc": "imdtravel", "cid": "cmp102225-0003", "event": "resposta.enviada", "ms": 2310.09, "path": "/buyTicket", "status": 200}
+{"ts": "2026-12-10T13:24:51.812Z", "svc": "imdtravel", "cid": "cmp102225-0040", "event": "dependencia.falha", "ms": 2003.95, "alvo": "airlineshub", "path": "/sell", "erro": "HTTPConnectionPool(host='airlineshub', port=8080): Read timed out. (read timeout=2.0)", "tipo": "incerto", "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.812Z", "svc": "imdtravel", "cid": "cmp102225-0048", "event": "venda.incerta", "ms": 0, "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.812Z", "svc": "imdtravel", "cid": "cmp102225-0048", "event": "resposta.enviada", "ms": 2172.15, "path": "/buyTicket", "status": 200}
+{"ts": "2026-12-10T13:24:51.817Z", "svc": "imdtravel", "cid": "cmp102225-0040", "event": "venda.incerta", "ms": 0, "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.817Z", "svc": "imdtravel", "cid": "cmp102225-0040", "event": "resposta.enviada", "ms": 2200.35, "path": "/buyTicket", "status": 200}
+{"ts": "2026-12-10T13:24:51.817Z", "svc": "imdtravel", "cid": "cmp102225-0029", "event": "dependencia.falha", "ms": 2005.48, "alvo": "airlineshub", "path": "/sell", "erro": "HTTPConnectionPool(host='airlineshub', port=8080): Read timed out. (read timeout=2.0)", "tipo": "incerto", "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.820Z", "svc": "imdtravel", "cid": "cmp102225-0036", "event": "dependencia.falha", "ms": 2004.06, "alvo": "airlineshub", "path": "/sell", "erro": "HTTPConnectionPool(host='airlineshub', port=8080): Read timed out. (read timeout=2.0)", "tipo": "incerto", "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.820Z", "svc": "imdtravel", "cid": "cmp102225-0029", "event": "venda.incerta", "ms": 0, "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.820Z", "svc": "imdtravel", "cid": "cmp102225-0029", "event": "resposta.enviada", "ms": 2250.87, "path": "/buyTicket", "status": 200}
+{"ts": "2026-12-10T13:24:51.824Z", "svc": "imdtravel", "cid": "cmp102225-0036", "event": "venda.incerta", "ms": 0, "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.824Z", "svc": "imdtravel", "cid": "cmp102225-0036", "event": "resposta.enviada", "ms": 2248.69, "path": "/buyTicket", "status": 200}
+{"ts": "2026-12-10T13:24:51.826Z", "svc": "imdtravel", "cid": "cmp102225-0039", "event": "dependencia.falha", "ms": 2004.34, "alvo": "airlineshub", "path": "/sell", "erro": "HTTPConnectionPool(host='airlineshub', port=8080): Read timed out. (read timeout=2.0)", "tipo": "incerto", "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.830Z", "svc": "imdtravel", "cid": "cmp102225-0039", "event": "venda.incerta", "ms": 0, "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.830Z", "svc": "imdtravel", "cid": "cmp102225-0039", "event": "resposta.enviada", "ms": 2249.26, "path": "/buyTicket", "status": 200}
+{"ts": "2026-12-10T13:24:51.832Z", "svc": "imdtravel", "cid": "cmp102225-0002", "event": "dependencia.falha", "ms": 2003.9, "alvo": "airlineshub", "path": "/sell", "erro": "HTTPConnectionPool(host='airlineshub', port=8080): Read timed out. (read timeout=2.0)", "tipo": "incerto", "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.836Z", "svc": "imdtravel", "cid": "cmp102225-0002", "event": "venda.incerta", "ms": 0, "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.836Z", "svc": "imdtravel", "cid": "cmp102225-0002", "event": "resposta.enviada", "ms": 2340.88, "path": "/buyTicket", "status": 200}
+{"ts": "2026-12-10T13:24:51.838Z", "svc": "imdtravel", "cid": "cmp102225-0028", "event": "dependencia.falha", "ms": 2003.22, "alvo": "airlineshub", "path": "/sell", "erro": "HTTPConnectionPool(host='airlineshub', port=8080): Read timed out. (read timeout=2.0)", "tipo": "incerto", "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.842Z", "svc": "imdtravel", "cid": "cmp102225-0028", "event": "venda.incerta", "ms": 0, "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.842Z", "svc": "imdtravel", "cid": "cmp102225-0028", "event": "resposta.enviada", "ms": 2279.75, "path": "/buyTicket", "status": 200}
+{"ts": "2026-12-10T13:24:51.843Z", "svc": "imdtravel", "cid": "cmp102225-0019", "event": "dependencia.falha", "ms": 2003.56, "alvo": "airlineshub", "path": "/sell", "erro": "HTTPConnectionPool(host='airlineshub', port=8080): Read timed out. (read timeout=2.0)", "tipo": "incerto", "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.847Z", "svc": "imdtravel", "cid": "cmp102225-0019", "event": "venda.incerta", "ms": 0, "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.847Z", "svc": "imdtravel", "cid": "cmp102225-0019", "event": "resposta.enviada", "ms": 2315.75, "path": "/buyTicket", "status": 200}
+{"ts": "2026-12-10T13:24:51.847Z", "svc": "imdtravel", "cid": "cmp102225-0027", "event": "dependencia.falha", "ms": 2003.14, "alvo": "airlineshub", "path": "/sell", "erro": "HTTPConnectionPool(host='airlineshub', port=8080): Read timed out. (read timeout=2.0)", "tipo": "incerto", "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.849Z", "svc": "imdtravel", "cid": "cmp102225-0031", "event": "dependencia.falha", "ms": 2002.81, "alvo": "airlineshub", "path": "/sell", "erro": "HTTPConnectionPool(host='airlineshub', port=8080): Read timed out. (read timeout=2.0)", "tipo": "incerto", "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.850Z", "svc": "imdtravel", "cid": "cmp102225-0027", "event": "venda.incerta", "ms": 0, "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.850Z", "svc": "imdtravel", "cid": "cmp102225-0027", "event": "resposta.enviada", "ms": 2278.04, "path": "/buyTicket", "status": 200}
+{"ts": "2026-12-10T13:24:51.852Z", "svc": "imdtravel", "cid": "cmp102225-0012", "event": "dependencia.falha", "ms": 2002.73, "alvo": "airlineshub", "path": "/sell", "erro": "HTTPConnectionPool(host='airlineshub', port=8080): Read timed out. (read timeout=2.0)", "tipo": "incerto", "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.853Z", "svc": "imdtravel", "cid": "cmp102225-0031", "event": "venda.incerta", "ms": 0, "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.854Z", "svc": "imdtravel", "cid": "cmp102225-0031", "event": "resposta.enviada", "ms": 2248.01, "path": "/buyTicket", "status": 200}
+{"ts": "2026-12-10T13:24:51.856Z", "svc": "imdtravel", "cid": "cmp102225-0018", "event": "dependencia.falha", "ms": 2002.71, "alvo": "airlineshub", "path": "/sell", "erro": "HTTPConnectionPool(host='airlineshub', port=8080): Read timed out. (read timeout=2.0)", "tipo": "incerto", "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.856Z", "svc": "imdtravel", "cid": "cmp102225-0012", "event": "venda.incerta", "ms": 0, "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.857Z", "svc": "imdtravel", "cid": "cmp102225-0012", "event": "resposta.enviada", "ms": 2341.01, "path": "/buyTicket", "status": 200}
+{"ts": "2026-12-10T13:24:51.860Z", "svc": "imdtravel", "cid": "cmp102225-0018", "event": "venda.incerta", "ms": 0, "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.860Z", "svc": "imdtravel", "cid": "cmp102225-0018", "event": "resposta.enviada", "ms": 2334.03, "path": "/buyTicket", "status": 200}
+{"ts": "2026-12-10T13:24:51.866Z", "svc": "imdtravel", "cid": "cmp102225-0051", "event": "dependencia.falha", "ms": 2002.97, "alvo": "airlineshub", "path": "/sell", "erro": "HTTPConnectionPool(host='airlineshub', port=8080): Read timed out. (read timeout=2.0)", "tipo": "incerto", "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.867Z", "svc": "imdtravel", "cid": "cmp102225-0022", "event": "dependencia.falha", "ms": 2002.16, "alvo": "airlineshub", "path": "/sell", "erro": "HTTPConnectionPool(host='airlineshub', port=8080): Read timed out. (read timeout=2.0)", "tipo": "incerto", "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.870Z", "svc": "imdtravel", "cid": "cmp102225-0051", "event": "venda.incerta", "ms": 0, "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.870Z", "svc": "imdtravel", "cid": "cmp102225-0051", "event": "resposta.enviada", "ms": 2224.41, "path": "/buyTicket", "status": 200}
+{"ts": "2026-12-10T13:24:51.872Z", "svc": "imdtravel", "cid": "cmp102225-0033", "event": "dependencia.falha", "ms": 2003.05, "alvo": "airlineshub", "path": "/sell", "erro": "HTTPConnectionPool(host='airlineshub', port=8080): Read timed out. (read timeout=2.0)", "tipo": "incerto", "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.873Z", "svc": "imdtravel", "cid": "cmp102225-0022", "event": "venda.incerta", "ms": 0, "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.873Z", "svc": "imdtravel", "cid": "cmp102225-0022", "event": "resposta.enviada", "ms": 2331.38, "path": "/buyTicket", "status": 200}
+{"ts": "2026-12-10T13:24:51.874Z", "svc": "imdtravel", "cid": "cmp102225-0052", "event": "dependencia.falha", "ms": 2002.95, "alvo": "airlineshub", "path": "/sell", "erro": "HTTPConnectionPool(host='airlineshub', port=8080): Read timed out. (read timeout=2.0)", "tipo": "incerto", "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.877Z", "svc": "imdtravel", "cid": "cmp102225-0033", "event": "venda.incerta", "ms": 0, "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.877Z", "svc": "imdtravel", "cid": "cmp102225-0033", "event": "resposta.enviada", "ms": 2281.33, "path": "/buyTicket", "status": 200}
+{"ts": "2026-12-10T13:24:51.878Z", "svc": "imdtravel", "cid": "cmp102225-0045", "event": "dependencia.falha", "ms": 2002.59, "alvo": "airlineshub", "path": "/sell", "erro": "HTTPConnectionPool(host='airlineshub', port=8080): Read timed out. (read timeout=2.0)", "tipo": "incerto", "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.880Z", "svc": "imdtravel", "cid": "cmp102225-0052", "event": "venda.incerta", "ms": 0, "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.880Z", "svc": "imdtravel", "cid": "cmp102225-0052", "event": "resposta.enviada", "ms": 2267.63, "path": "/buyTicket", "status": 200}
+{"ts": "2026-12-10T13:24:51.881Z", "svc": "imdtravel", "cid": "cmp102225-0049", "event": "dependencia.falha", "ms": 2002.62, "alvo": "airlineshub", "path": "/sell", "erro": "HTTPConnectionPool(host='airlineshub', port=8080): Read timed out. (read timeout=2.0)", "tipo": "incerto", "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.883Z", "svc": "imdtravel", "cid": "cmp102225-0045", "event": "venda.incerta", "ms": 0, "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.883Z", "svc": "imdtravel", "cid": "cmp102225-0045", "event": "resposta.enviada", "ms": 2249.35, "path": "/buyTicket", "status": 200}
+{"ts": "2026-12-10T13:24:51.887Z", "svc": "imdtravel", "cid": "cmp102225-0049", "event": "venda.incerta", "ms": 0, "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.888Z", "svc": "imdtravel", "cid": "cmp102225-0049", "event": "resposta.enviada", "ms": 2249.8, "path": "/buyTicket", "status": 200}
+{"ts": "2026-12-10T13:24:51.889Z", "svc": "imdtravel", "cid": "cmp102225-0017", "event": "dependencia.falha", "ms": 2003.0, "alvo": "airlineshub", "path": "/sell", "erro": "HTTPConnectionPool(host='airlineshub', port=8080): Read timed out. (read timeout=2.0)", "tipo": "incerto", "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.893Z", "svc": "imdtravel", "cid": "cmp102225-0017", "event": "venda.incerta", "ms": 0, "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.893Z", "svc": "imdtravel", "cid": "cmp102225-0017", "event": "resposta.enviada", "ms": 2364.54, "path": "/buyTicket", "status": 200}
+{"ts": "2026-12-10T13:24:51.897Z", "svc": "imdtravel", "cid": "cmp102225-0037", "event": "dependencia.falha", "ms": 2003.03, "alvo": "airlineshub", "path": "/sell", "erro": "HTTPConnectionPool(host='airlineshub', port=8080): Read timed out. (read timeout=2.0)", "tipo": "incerto", "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.902Z", "svc": "imdtravel", "cid": "cmp102225-0037", "event": "venda.incerta", "ms": 0, "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.902Z", "svc": "imdtravel", "cid": "cmp102225-0037", "event": "resposta.enviada", "ms": 2312.48, "path": "/buyTicket", "status": 200}
+{"ts": "2026-12-10T13:24:51.906Z", "svc": "imdtravel", "cid": "cmp102225-0041", "event": "dependencia.falha", "ms": 2002.86, "alvo": "airlineshub", "path": "/sell", "erro": "HTTPConnectionPool(host='airlineshub', port=8080): Read timed out. (read timeout=2.0)", "tipo": "incerto", "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.910Z", "svc": "imdtravel", "cid": "cmp102225-0041", "event": "venda.incerta", "ms": 0, "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.910Z", "svc": "imdtravel", "cid": "cmp102225-0041", "event": "resposta.enviada", "ms": 2280.7, "path": "/buyTicket", "status": 200}
+{"ts": "2026-12-10T13:24:51.916Z", "svc": "imdtravel", "cid": "cmp102225-0011", "event": "dependencia.falha", "ms": 2003.07, "alvo": "airlineshub", "path": "/sell", "erro": "HTTPConnectionPool(host='airlineshub', port=8080): Read timed out. (read timeout=2.0)", "tipo": "incerto", "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.918Z", "svc": "imdtravel", "cid": "cmp102225-0020", "event": "dependencia.falha", "ms": 2003.1, "alvo": "airlineshub", "path": "/sell", "erro": "HTTPConnectionPool(host='airlineshub', port=8080): Read timed out. (read timeout=2.0)", "tipo": "incerto", "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.919Z", "svc": "imdtravel", "cid": "cmp102225-0011", "event": "venda.incerta", "ms": 0, "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.919Z", "svc": "imdtravel", "cid": "cmp102225-0011", "event": "resposta.enviada", "ms": 2404.87, "path": "/buyTicket", "status": 200}
+{"ts": "2026-12-10T13:24:51.922Z", "svc": "imdtravel", "cid": "cmp102225-0020", "event": "venda.incerta", "ms": 0, "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.922Z", "svc": "imdtravel", "cid": "cmp102225-0020", "event": "resposta.enviada", "ms": 2389.62, "path": "/buyTicket", "status": 200}
+{"ts": "2026-12-10T13:24:51.949Z", "svc": "imdtravel", "cid": "cmp102225-0034", "event": "dependencia.falha", "ms": 2003.88, "alvo": "airlineshub", "path": "/sell", "erro": "HTTPConnectionPool(host='airlineshub', port=8080): Read timed out. (read timeout=2.0)", "tipo": "incerto", "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.953Z", "svc": "imdtravel", "cid": "cmp102225-0034", "event": "venda.incerta", "ms": 0, "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:51.954Z", "svc": "imdtravel", "cid": "cmp102225-0034", "event": "resposta.enviada", "ms": 2372.24, "path": "/buyTicket", "status": 200}
+{"ts": "2026-12-10T13:24:51.998Z", "svc": "imdtravel", "cid": "cmp102225-0043", "event": "dependencia.falha", "ms": 2003.44, "alvo": "airlineshub", "path": "/sell", "erro": "HTTPConnectionPool(host='airlineshub', port=8080): Read timed out. (read timeout=2.0)", "tipo": "incerto", "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:52.003Z", "svc": "imdtravel", "cid": "cmp102225-0043", "event": "venda.incerta", "ms": 0, "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:52.003Z", "svc": "imdtravel", "cid": "cmp102225-0043", "event": "resposta.enviada", "ms": 2404.35, "path": "/buyTicket", "status": 200}
+{"ts": "2026-12-10T13:24:52.100Z", "svc": "imdtravel", "cid": "cmp102225-0035", "event": "dependencia.falha", "ms": 2003.41, "alvo": "airlineshub", "path": "/sell", "erro": "HTTPConnectionPool(host='airlineshub', port=8080): Read timed out. (read timeout=2.0)", "tipo": "incerto", "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:52.106Z", "svc": "imdtravel", "cid": "cmp102225-0035", "event": "venda.incerta", "ms": 0, "motivo": "timeout"}
+{"ts": "2026-12-10T13:24:52.106Z", "svc": "imdtravel", "cid": "cmp102225-0035", "event": "resposta.enviada", "ms": 2521.23, "path": "/buyTicket", "status": 200}
+{"ts": "2026-12-10T13:24:52.128Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 2.5, "alvo": "fidelity", "path": "/points", "erro": "HTTPConnectionPool(host='fidelity', port=8080): Max retries exceeded with url: /points?user=u-cmp102225 (Caused by NewConnectionError(\"HTTPConnection(host='fidelity', port=8080): Failed to establish a new connection: [Errno 111] Connection refused\"))", "tipo": "falha_segura", "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:52.132Z", "svc": "imdtravel", "cid": "cmp102225-0023", "event": "bonus.adiado", "ms": 0, "tentativas": 2, "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:52.134Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 1.1, "alvo": "fidelity", "path": "/points", "erro": "HTTPConnectionPool(host='fidelity', port=8080): Max retries exceeded with url: /points?user=u-cmp102225 (Caused by NewConnectionError(\"HTTPConnection(host='fidelity', port=8080): Failed to establish a new connection: [Errno 111] Connection refused\"))", "tipo": "falha_segura", "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:52.138Z", "svc": "imdtravel", "cid": "cmp102225-0030", "event": "bonus.adiado", "ms": 0, "tentativas": 2, "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:52.140Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 1.3, "alvo": "fidelity", "path": "/points", "erro": "HTTPConnectionPool(host='fidelity', port=8080): Max retries exceeded with url: /points?user=u-cmp102225 (Caused by NewConnectionError(\"HTTPConnection(host='fidelity', port=8080): Failed to establish a new connection: [Errno 111] Connection refused\"))", "tipo": "falha_segura", "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:52.144Z", "svc": "imdtravel", "cid": "cmp102225-0010", "event": "bonus.adiado", "ms": 0, "tentativas": 2, "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:52.347Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 1.29, "alvo": "fidelity", "path": "/points", "erro": "HTTPConnectionPool(host='fidelity', port=8080): Max retries exceeded with url: /points?user=u-cmp102225 (Caused by NewConnectionError(\"HTTPConnection(host='fidelity', port=8080): Failed to establish a new connection: [Errno 111] Connection refused\"))", "tipo": "falha_segura", "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:52.355Z", "svc": "imdtravel", "cid": "cmp102225-0021", "event": "bonus.adiado", "ms": 0, "tentativas": 2, "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:52.558Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 1.41, "alvo": "fidelity", "path": "/points", "erro": "HTTPConnectionPool(host='fidelity', port=8080): Max retries exceeded with url: /points?user=u-cmp102225 (Caused by NewConnectionError(\"HTTPConnection(host='fidelity', port=8080): Failed to establish a new connection: [Errno 111] Connection refused\"))", "tipo": "falha_segura", "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:52.565Z", "svc": "imdtravel", "cid": "cmp102225-0015", "event": "bonus.adiado", "ms": 0, "tentativas": 2, "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:52.567Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 1.14, "alvo": "fidelity", "path": "/points", "erro": "HTTPConnectionPool(host='fidelity', port=8080): Max retries exceeded with url: /points?user=u-cmp102225 (Caused by NewConnectionError(\"HTTPConnection(host='fidelity', port=8080): Failed to establish a new connection: [Errno 111] Connection refused\"))", "tipo": "falha_segura", "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:52.571Z", "svc": "imdtravel", "cid": "cmp102225-0006", "event": "bonus.adiado", "ms": 0, "tentativas": 2, "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:52.574Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 1.45, "alvo": "fidelity", "path": "/points", "erro": "HTTPConnectionPool(host='fidelity', port=8080): Max retries exceeded with url: /points?user=u-cmp102225 (Caused by NewConnectionError(\"HTTPConnection(host='fidelity', port=8080): Failed to establish a new connection: [Errno 111] Connection refused\"))", "tipo": "falha_segura", "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:52.578Z", "svc": "imdtravel", "cid": "cmp102225-0013", "event": "bonus.adiado", "ms": 0, "tentativas": 2, "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:52.579Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 0.87, "alvo": "fidelity", "path": "/points", "erro": "HTTPConnectionPool(host='fidelity', port=8080): Max retries exceeded with url: /points?user=u-cmp102225 (Caused by NewConnectionError(\"HTTPConnection(host='fidelity', port=8080): Failed to establish a new connection: [Errno 111] Connection refused\"))", "tipo": "falha_segura", "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:52.583Z", "svc": "imdtravel", "cid": "cmp102225-0026", "event": "bonus.adiado", "ms": 0, "tentativas": 2, "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:52.786Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 1.46, "alvo": "fidelity", "path": "/points", "erro": "HTTPConnectionPool(host='fidelity', port=8080): Max retries exceeded with url: /points?user=u-cmp102225 (Caused by NewConnectionError(\"HTTPConnection(host='fidelity', port=8080): Failed to establish a new connection: [Errno 111] Connection refused\"))", "tipo": "falha_segura", "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:52.794Z", "svc": "imdtravel", "cid": "cmp102225-0032", "event": "bonus.adiado", "ms": 0, "tentativas": 2, "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:52.997Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 1.31, "alvo": "fidelity", "path": "/points", "erro": "HTTPConnectionPool(host='fidelity', port=8080): Max retries exceeded with url: /points?user=u-cmp102225 (Caused by NewConnectionError(\"HTTPConnection(host='fidelity', port=8080): Failed to establish a new connection: [Errno 111] Connection refused\"))", "tipo": "falha_segura", "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:53.005Z", "svc": "imdtravel", "cid": "cmp102225-0001", "event": "bonus.adiado", "ms": 0, "tentativas": 3, "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:53.007Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 1.4, "alvo": "fidelity", "path": "/points", "erro": "HTTPConnectionPool(host='fidelity', port=8080): Max retries exceeded with url: /points?user=u-cmp102225 (Caused by NewConnectionError(\"HTTPConnection(host='fidelity', port=8080): Failed to establish a new connection: [Errno 111] Connection refused\"))", "tipo": "falha_segura", "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:53.012Z", "svc": "imdtravel", "cid": "cmp102225-0024", "event": "bonus.adiado", "ms": 0, "tentativas": 3, "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:53.416Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 1.37, "alvo": "fidelity", "path": "/points", "erro": "HTTPConnectionPool(host='fidelity', port=8080): Max retries exceeded with url: /points?user=u-cmp102225 (Caused by NewConnectionError(\"HTTPConnection(host='fidelity', port=8080): Failed to establish a new connection: [Errno 111] Connection refused\"))", "tipo": "falha_segura", "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:53.424Z", "svc": "imdtravel", "cid": "cmp102225-0005", "event": "bonus.adiado", "ms": 0, "tentativas": 3, "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:54.230Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 1.76, "alvo": "fidelity", "path": "/points", "erro": "HTTPConnectionPool(host='fidelity', port=8080): Max retries exceeded with url: /points?user=u-cmp102225 (Caused by NewConnectionError(\"HTTPConnection(host='fidelity', port=8080): Failed to establish a new connection: [Errno 111] Connection refused\"))", "tipo": "falha_segura", "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:54.238Z", "svc": "imdtravel", "cid": "cmp102225-0030", "event": "bonus.adiado", "ms": 0, "tentativas": 3, "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:54.453Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 13.16, "alvo": "fidelity", "path": "/points", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:54.457Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 3.9, "alvo": "fidelity", "path": "/bonus", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:54.465Z", "svc": "imdtravel", "cid": "cmp102225-0021", "event": "bonus.creditado", "ms": 0, "tentativas": 3}
+{"ts": "2026-12-10T13:24:54.671Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 5.09, "alvo": "fidelity", "path": "/points", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:54.676Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 4.55, "alvo": "fidelity", "path": "/bonus", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:54.684Z", "svc": "imdtravel", "cid": "cmp102225-0010", "event": "bonus.creditado", "ms": 0, "tentativas": 3}
+{"ts": "2026-12-10T13:24:54.688Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 3.72, "alvo": "fidelity", "path": "/points", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:54.692Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 3.58, "alvo": "fidelity", "path": "/bonus", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:54.696Z", "svc": "imdtravel", "cid": "cmp102225-0023", "event": "bonus.creditado", "ms": 0, "tentativas": 3}
+{"ts": "2026-12-10T13:24:54.700Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 3.51, "alvo": "fidelity", "path": "/points", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:54.703Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 3.1, "alvo": "fidelity", "path": "/bonus", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:54.707Z", "svc": "imdtravel", "cid": "cmp102225-0006", "event": "bonus.creditado", "ms": 0, "tentativas": 3}
+{"ts": "2026-12-10T13:24:54.913Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 4.45, "alvo": "fidelity", "path": "/points", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:54.917Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 3.78, "alvo": "fidelity", "path": "/bonus", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:54.922Z", "svc": "imdtravel", "cid": "cmp102225-0026", "event": "bonus.creditado", "ms": 0, "tentativas": 3}
+{"ts": "2026-12-10T13:24:55.129Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 4.78, "alvo": "fidelity", "path": "/points", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:55.133Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 3.94, "alvo": "fidelity", "path": "/bonus", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:55.141Z", "svc": "imdtravel", "cid": "cmp102225-0015", "event": "bonus.creditado", "ms": 0, "tentativas": 3}
+{"ts": "2026-12-10T13:24:55.145Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 3.82, "alvo": "fidelity", "path": "/points", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:55.148Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 2.69, "alvo": "fidelity", "path": "/bonus", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:55.152Z", "svc": "imdtravel", "cid": "cmp102225-0013", "event": "bonus.creditado", "ms": 0, "tentativas": 3}
+{"ts": "2026-12-10T13:24:55.156Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 3.1, "alvo": "fidelity", "path": "/points", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:55.159Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 2.43, "alvo": "fidelity", "path": "/bonus", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:55.162Z", "svc": "imdtravel", "cid": "cmp102225-0032", "event": "bonus.creditado", "ms": 0, "tentativas": 3}
+{"ts": "2026-12-10T13:24:57.178Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 5.04, "alvo": "fidelity", "path": "/points", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:57.182Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 4.07, "alvo": "fidelity", "path": "/bonus", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:57.191Z", "svc": "imdtravel", "cid": "cmp102225-0001", "event": "bonus.creditado", "ms": 0, "tentativas": 4}
+{"ts": "2026-12-10T13:24:57.195Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 3.87, "alvo": "fidelity", "path": "/points", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:57.198Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 2.55, "alvo": "fidelity", "path": "/bonus", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:57.202Z", "svc": "imdtravel", "cid": "cmp102225-0024", "event": "bonus.creditado", "ms": 0, "tentativas": 4}
+{"ts": "2026-12-10T13:24:57.810Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 4.14, "alvo": "fidelity", "path": "/points", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:24:57.812Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 2.18, "alvo": "fidelity", "path": "/bonus", "erro": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))", "tipo": "incerto", "motivo": "conexao_interrompida"}
+{"ts": "2026-12-10T13:24:57.819Z", "svc": "imdtravel", "cid": "cmp102225-0005", "event": "bonus.adiado", "ms": 0, "tentativas": 4, "motivo": "conexao_interrompida"}
+{"ts": "2026-12-10T13:24:58.625Z", "svc": "imdtravel", "cid": null, "event": "dependencia.falha", "ms": 1.29, "alvo": "fidelity", "path": "/points", "erro": "HTTPConnectionPool(host='fidelity', port=8080): Max retries exceeded with url: /points?user=u-cmp102225 (Caused by NewConnectionError(\"HTTPConnection(host='fidelity', port=8080): Failed to establish a new connection: [Errno 111] Connection refused\"))", "tipo": "falha_segura", "motivo": "conexao"}
+{"ts": "2026-12-10T13:24:58.633Z", "svc": "imdtravel", "cid": "cmp102225-0030", "event": "bonus.adiado", "ms": 0, "tentativas": 4, "motivo": "conexao"}
+{"ts": "2026-12-10T13:25:06.281Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 4.77, "alvo": "fidelity", "path": "/points", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:25:06.285Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 3.94, "alvo": "fidelity", "path": "/bonus", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:25:06.289Z", "svc": "imdtravel", "cid": "cmp102225-0005", "event": "bonus.creditado", "ms": 0, "tentativas": 5}
+{"ts": "2026-12-10T13:25:07.099Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 4.71, "alvo": "fidelity", "path": "/points", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:25:07.104Z", "svc": "imdtravel", "cid": null, "event": "dependencia.resposta", "ms": 4.06, "alvo": "fidelity", "path": "/bonus", "status": 201, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:25:07.112Z", "svc": "imdtravel", "cid": "cmp102225-0030", "event": "bonus.creditado", "ms": 0, "tentativas": 5}
+{"ts": "2026-12-10T13:26:22.110Z", "svc": "imdtravel", "cid": "9828f7b2-581c-4a75-8830-b336aa8dc3dc", "event": "requisicao.recebida", "ms": 0, "method": "GET", "path": "/status"}
+{"ts": "2026-12-10T13:26:22.111Z", "svc": "imdtravel", "cid": "9828f7b2-581c-4a75-8830-b336aa8dc3dc", "event": "resposta.enviada", "ms": 0.37, "path": "/status", "status": 404}
+{"ts": "2026-12-10T13:26:22.112Z", "svc": "imdtravel", "cid": "a89f821c-22f9-41ac-b616-c9724249e23f", "event": "requisicao.recebida", "ms": 0, "method": "GET", "path": "/sales"}
+{"ts": "2026-12-10T13:26:22.112Z", "svc": "imdtravel", "cid": "a89f821c-22f9-41ac-b616-c9724249e23f", "event": "resposta.enviada", "ms": 0.5, "path": "/sales", "status": 200}

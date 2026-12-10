@@ -1,0 +1,62 @@
+
+[1m== Caso a: cache frio, AirlinesHub pausado[0m
+   recriando AirlinesHub, Exchange e Fidelity sem falha
+   pausado: airlineshub
+   despausado: airlineshub
+   caso a (cache frio, AirlinesHub pausado): maior tempo = 2017 ms; status: 503=3 
+  ok a: maior tempo < 5000 ms (foi 2017)
+  ok a: nenhuma resposta 500 nem 000 (500=0, 000=0)
+  ok a: todo status em {200,201,409,503} (0 fora)
+
+[1m== Caso b: cache quente, AirlinesHub pausado[0m
+   recriando AirlinesHub, Exchange e Fidelity sem falha
+   aquecimento: status 201, 970 ms
+   aquecimento: usd=469.50 rate=5.4997 rateAsOf="2026-12-10T18:44:08.362797307Z" (log ok)
+   pausado: airlineshub
+   despausado: airlineshub
+   caso b (cache quente, AirlinesHub pausado): maior tempo = 3047 ms; status: 200=3 
+  ok b: maior tempo < 5000 ms (foi 3047)
+  ok b: nenhuma resposta 500 nem 000 (500=0, 000=0)
+  ok b: todo status em {200,201,409,503} (0 fora)
+
+[1m== Caso c: cache frio, Exchange pausado[0m
+   recriando AirlinesHub, Exchange e Fidelity sem falha
+   pausado: exchange
+   despausado: exchange
+   caso c (cache frio, Exchange pausado): maior tempo = 1189 ms; status: 503=3 
+  ok c: maior tempo < 5000 ms (foi 1189)
+  ok c: nenhuma resposta 500 nem 000 (500=0, 000=0)
+  ok c: todo status em {200,201,409,503} (0 fora)
+
+[1m== Caso d: cache quente, Exchange pausado[0m
+   recriando AirlinesHub, Exchange e Fidelity sem falha
+   aquecimento: status 201, 939 ms
+   aquecimento: usd=469.50 rate=5.5094 rateAsOf="2026-12-10T18:45:02.789533187Z" (log ok)
+   pausado: exchange
+   despausado: exchange
+   caso d (cache quente, Exchange pausado): maior tempo = 1896 ms; status: 201=3 
+  ok d: maior tempo < 5000 ms (foi 1896)
+  ok d: nenhuma resposta 500 nem 000 (500=0, 000=0)
+  ok d: todo status em {200,201,409,503} (0 fora)
+
+[1m== Caso e: cache quente, Fidelity pausado[0m
+   recriando AirlinesHub, Exchange e Fidelity sem falha
+   aquecimento: status 201, 651 ms
+   aquecimento: usd=469.50 rate=5.5150 rateAsOf="2026-12-10T18:45:29.823457279Z" (log ok)
+   pausado: fidelity
+   despausado: fidelity
+   caso e (cache quente, Fidelity pausado): maior tempo = 1591 ms; status: 201=3 
+  ok e: maior tempo < 5000 ms (foi 1591)
+  ok e: nenhuma resposta 500 nem 000 (500=0, 000=0)
+  ok e: todo status em {200,201,409,503} (0 fora)
+
+[1m== Caso f: as quatro falhas ligadas ao mesmo tempo[0m
+   recriando AirlinesHub, Exchange e Fidelity com: FAULT_FLIGHT_P=1 FAULT_FLIGHT_TTL_SEC=3 FAULT_SELL_P=1 FAULT_SELL_TTL_SEC=5 FAULT_CONVERT_P=1 FAULT_CONVERT_TTL_SEC=0 FAULT_BONUS_P=1 FAULT_BONUS_TTL_SEC=10
+   caso f (quatro falhas): maior tempo = 2131 ms; status: 503=5 
+  ok f: maior tempo < 5000 ms (foi 2131)
+  ok f: nenhuma resposta 500 nem 000 (500=0, 000=0)
+  ok f: todo status em {200,201,409,503} (0 fora)
+
+== PASSOU
+
+   restaurando: serviços sem falha e IMDTravel reiniciado

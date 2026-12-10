@@ -1,0 +1,13 @@
+ * Serving Flask app 'app.rotas'
+ * Debug mode: off
+{"ts": "2026-12-10T13:35:15.617Z", "svc": "imdtravel", "cid": "orfa-1796909703", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:35:15.624Z", "svc": "imdtravel", "cid": "orfa-1796909703", "event": "dependencia.resposta", "ms": 5.78, "alvo": "airlineshub", "path": "/flight", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:35:15.660Z", "svc": "imdtravel", "cid": "orfa-1796909703", "event": "dependencia.resposta", "ms": 35.29, "alvo": "exchange", "path": "/convert", "status": 200, "tipo": "ok", "motivo": "ok"}
+{"ts": "2026-12-10T13:35:19.123Z", "svc": "imdtravel", "cid": "orfa-1796909703", "event": "venda.incerta.recuperada", "ms": 0}
+ * Serving Flask app 'app.rotas'
+ * Debug mode: off
+{"ts": "2026-12-10T13:35:20.047Z", "svc": "imdtravel", "cid": "orfa-1796909703", "event": "requisicao.recebida", "ms": 0, "method": "POST", "path": "/buyTicket"}
+{"ts": "2026-12-10T13:35:20.048Z", "svc": "imdtravel", "cid": "orfa-1796909703", "event": "compra.repetida", "ms": 0, "estado": "UNCERTAIN"}
+{"ts": "2026-12-10T13:35:20.048Z", "svc": "imdtravel", "cid": "orfa-1796909703", "event": "resposta.enviada", "ms": 0.95, "path": "/buyTicket", "status": 200}
+{"ts": "2026-12-10T13:35:20.217Z", "svc": "imdtravel", "cid": "e0724903-8a32-4aa6-95fc-18fec0c29456", "event": "requisicao.recebida", "ms": 0, "method": "GET", "path": "/sales"}
+{"ts": "2026-12-10T13:35:20.218Z", "svc": "imdtravel", "cid": "e0724903-8a32-4aa6-95fc-18fec0c29456", "event": "resposta.enviada", "ms": 0.22, "path": "/sales", "status": 200}

@@ -1,0 +1,14 @@
+1. compra orfa-1796909703 (o /sell vai ser omitido)
+2. matando o IMDTravel com a venda em voo
+  ok o cliente ficou sem resposta (000)
+3. religando o IMDTravel (mesmo volume)
+     {"ts": "2026-12-10T13:35:19.123Z", "svc": "imdtravel", "cid": "orfa-1796909703", "event": "venda.incerta.recuperada", "ms": 0}
+  ok log venda.incerta.recuperada com o cid
+4. o cliente repete a compra com o mesmo X-Correlation-Id
+     200 {"outcome":"unknown","message":"A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId.","correlationId":"orfa-1796909703","flight":"IMD200","day":"2026-12-05","user":"orfa-1796909703","degraded":true,"degradations":["sale-unconfirmed"]}
+
+  ok resposta 200 unknown
+  ok um unico /sell chegou ao AirlinesHub (1)
+  ok um assento consumido (20 -> 19)
+  ok compra nao aparece em /sales como concluida
+== PASSOU

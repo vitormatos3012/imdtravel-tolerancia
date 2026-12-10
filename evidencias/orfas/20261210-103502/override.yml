@@ -1,0 +1,9 @@
+services:
+  airlineshub:
+    environment:
+      FAULT_SELL_P: "1"
+      FAULT_SELL_TTL_SEC: "20"
+  imdtravel:
+    environment:
+      SELL_TIMEOUT_MS: "15000"
+      DEADLINE_MS: "20000"

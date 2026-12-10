@@ -1,0 +1,151 @@
+seq,cid,flight,day,user,inicio_s,status,tempo_ms,valueBRL,rate,erro
+1,cmp102225-0001,IMD100,2026-12-01,u-cmp102225,0.0,201,794,1927.75,5.5,
+2,cmp102225-0002,IMD200,2026-12-02,u-cmp102225,0.001,200,2343,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp102225-0002"",""flight"":""IMD200"","
+3,cmp102225-0003,IMD300,2026-12-03,u-cmp102225,0.001,200,2315,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp102225-0003"",""flight"":""IMD300"","
+4,cmp102225-0004,IMD100,2026-12-04,u-cmp102225,0.002,201,627,2129.88,5.5,
+5,cmp102225-0005,IMD200,2026-12-05,u-cmp102225,0.002,201,816,2582.25,5.5,
+6,cmp102225-0006,IMD300,2026-12-06,u-cmp102225,0.002,201,915,3144.63,5.5,
+7,cmp102225-0007,IMD100,2026-12-07,u-cmp102225,0.002,201,660,2332.0,5.5,
+8,cmp102225-0008,IMD200,2026-12-01,u-cmp102225,0.003,201,607,2312.75,5.5,
+9,cmp102225-0009,IMD300,2026-12-02,u-cmp102225,0.003,201,688,2875.13,5.5,
+10,cmp102225-0010,IMD100,2026-12-03,u-cmp102225,0.003,201,1086,2062.5,5.5,
+11,cmp102225-0011,IMD200,2026-12-04,u-cmp102225,0.004,200,2422,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp102225-0011"",""flight"":""IMD200"","
+12,cmp102225-0012,IMD300,2026-12-05,u-cmp102225,0.004,200,2360,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp102225-0012"",""flight"":""IMD300"","
+13,cmp102225-0013,IMD100,2026-12-06,u-cmp102225,0.005,201,1004,2264.63,5.5,
+14,cmp102225-0014,IMD200,2026-12-07,u-cmp102225,0.005,201,672,2717.0,5.5,
+15,cmp102225-0015,IMD300,2026-12-01,u-cmp102225,0.005,201,1078,2807.75,5.5,
+16,cmp102225-0016,IMD100,2026-12-02,u-cmp102225,0.006,201,683,1995.13,5.5,
+17,cmp102225-0017,IMD200,2026-12-03,u-cmp102225,0.006,200,2394,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp102225-0017"",""flight"":""IMD200"","
+18,cmp102225-0018,IMD300,2026-12-04,u-cmp102225,0.007,200,2360,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp102225-0018"",""flight"":""IMD300"","
+19,cmp102225-0019,IMD100,2026-12-05,u-cmp102225,0.007,200,2347,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp102225-0019"",""flight"":""IMD100"","
+20,cmp102225-0020,IMD200,2026-12-06,u-cmp102225,0.007,200,2422,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp102225-0020"",""flight"":""IMD200"","
+21,cmp102225-0021,IMD300,2026-12-07,u-cmp102225,0.008,201,899,3212.0,5.5,
+22,cmp102225-0022,IMD100,2026-12-01,u-cmp102225,0.008,200,2373,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp102225-0022"",""flight"":""IMD100"","
+23,cmp102225-0023,IMD200,2026-12-02,u-cmp102225,0.008,201,826,2380.13,5.5,
+24,cmp102225-0024,IMD300,2026-12-03,u-cmp102225,0.008,201,807,2942.5,5.5,
+25,cmp102225-0025,IMD100,2026-12-04,u-cmp102225,0.009,201,769,2129.88,5.5,
+26,cmp102225-0026,IMD200,2026-12-05,u-cmp102225,0.009,201,1119,2582.25,5.5,
+27,cmp102225-0027,IMD300,2026-12-06,u-cmp102225,0.009,200,2348,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp102225-0027"",""flight"":""IMD300"","
+28,cmp102225-0028,IMD100,2026-12-07,u-cmp102225,0.009,200,2340,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp102225-0028"",""flight"":""IMD100"","
+29,cmp102225-0029,IMD200,2026-12-01,u-cmp102225,0.01,200,2318,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp102225-0029"",""flight"":""IMD200"","
+30,cmp102225-0030,IMD300,2026-12-02,u-cmp102225,0.01,201,1055,2875.13,5.5,
+31,cmp102225-0031,IMD100,2026-12-03,u-cmp102225,0.01,200,2351,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp102225-0031"",""flight"":""IMD100"","
+32,cmp102225-0032,IMD200,2026-12-04,u-cmp102225,0.01,201,1145,2514.88,5.5,
+33,cmp102225-0033,IMD300,2026-12-05,u-cmp102225,0.011,200,2374,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp102225-0033"",""flight"":""IMD300"","
+34,cmp102225-0034,IMD100,2026-12-06,u-cmp102225,0.011,200,2450,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp102225-0034"",""flight"":""IMD100"","
+35,cmp102225-0035,IMD200,2026-12-07,u-cmp102225,0.011,200,2603,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp102225-0035"",""flight"":""IMD200"","
+36,cmp102225-0036,IMD300,2026-12-01,u-cmp102225,0.011,200,2320,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp102225-0036"",""flight"":""IMD300"","
+37,cmp102225-0037,IMD100,2026-12-02,u-cmp102225,0.011,200,2398,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp102225-0037"",""flight"":""IMD100"","
+38,cmp102225-0038,IMD200,2026-12-03,u-cmp102225,0.012,200,2301,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp102225-0038"",""flight"":""IMD200"","
+39,cmp102225-0039,IMD300,2026-12-04,u-cmp102225,0.012,200,2326,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp102225-0039"",""flight"":""IMD300"","
+40,cmp102225-0040,IMD100,2026-12-05,u-cmp102225,0.012,200,2313,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp102225-0040"",""flight"":""IMD100"","
+41,cmp102225-0041,IMD200,2026-12-06,u-cmp102225,0.012,200,2405,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp102225-0041"",""flight"":""IMD200"","
+42,cmp102225-0042,IMD300,2026-12-07,u-cmp102225,0.012,201,727,3212.0,5.5,
+43,cmp102225-0043,IMD100,2026-12-01,u-cmp102225,0.013,200,2498,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp102225-0043"",""flight"":""IMD100"","
+44,cmp102225-0044,IMD200,2026-12-02,u-cmp102225,0.013,201,694,2380.13,5.5,
+45,cmp102225-0045,IMD300,2026-12-03,u-cmp102225,0.013,200,2377,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp102225-0045"",""flight"":""IMD300"","
+46,cmp102225-0046,IMD100,2026-12-04,u-cmp102225,0.013,200,2297,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp102225-0046"",""flight"":""IMD100"","
+47,cmp102225-0047,IMD200,2026-12-05,u-cmp102225,0.013,503,253,,,overloaded
+48,cmp102225-0048,IMD300,2026-12-06,u-cmp102225,0.014,200,2306,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp102225-0048"",""flight"":""IMD300"","
+49,cmp102225-0049,IMD100,2026-12-07,u-cmp102225,0.014,200,2381,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp102225-0049"",""flight"":""IMD100"","
+50,cmp102225-0050,IMD200,2026-12-01,u-cmp102225,0.014,503,245,,,overloaded
+51,cmp102225-0051,IMD300,2026-12-02,u-cmp102225,0.014,200,2363,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp102225-0051"",""flight"":""IMD300"","
+52,cmp102225-0052,IMD100,2026-12-03,u-cmp102225,0.014,200,2373,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp102225-0052"",""flight"":""IMD100"","
+53,cmp102225-0053,IMD200,2026-12-04,u-cmp102225,0.016,503,258,,,overloaded
+54,cmp102225-0054,IMD300,2026-12-05,u-cmp102225,0.016,503,260,,,overloaded
+55,cmp102225-0055,IMD100,2026-12-06,u-cmp102225,0.017,503,266,,,overloaded
+56,cmp102225-0056,IMD200,2026-12-07,u-cmp102225,0.018,503,270,,,overloaded
+57,cmp102225-0057,IMD300,2026-12-01,u-cmp102225,0.018,503,259,,,overloaded
+58,cmp102225-0058,IMD100,2026-12-02,u-cmp102225,0.018,503,268,,,overloaded
+59,cmp102225-0059,IMD200,2026-12-03,u-cmp102225,0.019,503,282,,,overloaded
+60,cmp102225-0060,IMD300,2026-12-04,u-cmp102225,0.02,503,275,,,overloaded
+61,cmp102225-0061,IMD100,2026-12-05,u-cmp102225,0.02,503,270,,,overloaded
+62,cmp102225-0062,IMD200,2026-12-06,u-cmp102225,0.02,503,269,,,overloaded
+63,cmp102225-0063,IMD300,2026-12-07,u-cmp102225,0.021,503,271,,,overloaded
+64,cmp102225-0064,IMD100,2026-12-01,u-cmp102225,0.021,503,274,,,overloaded
+65,cmp102225-0065,IMD200,2026-12-02,u-cmp102225,0.022,503,272,,,overloaded
+66,cmp102225-0066,IMD300,2026-12-03,u-cmp102225,0.022,503,276,,,overloaded
+67,cmp102225-0067,IMD100,2026-12-04,u-cmp102225,0.023,503,275,,,overloaded
+68,cmp102225-0068,IMD200,2026-12-05,u-cmp102225,0.023,503,273,,,overloaded
+69,cmp102225-0069,IMD300,2026-12-06,u-cmp102225,0.024,503,272,,,overloaded
+70,cmp102225-0070,IMD100,2026-12-07,u-cmp102225,0.024,503,276,,,overloaded
+71,cmp102225-0071,IMD200,2026-12-01,u-cmp102225,0.024,503,276,,,overloaded
+72,cmp102225-0072,IMD300,2026-12-02,u-cmp102225,0.025,503,272,,,overloaded
+73,cmp102225-0073,IMD100,2026-12-03,u-cmp102225,0.025,503,277,,,overloaded
+74,cmp102225-0074,IMD200,2026-12-04,u-cmp102225,0.026,503,278,,,overloaded
+75,cmp102225-0075,IMD300,2026-12-05,u-cmp102225,0.026,503,279,,,overloaded
+76,cmp102225-0076,IMD100,2026-12-06,u-cmp102225,0.027,503,281,,,overloaded
+77,cmp102225-0077,IMD200,2026-12-07,u-cmp102225,0.027,503,281,,,overloaded
+78,cmp102225-0078,IMD300,2026-12-01,u-cmp102225,0.028,503,284,,,overloaded
+79,cmp102225-0079,IMD100,2026-12-02,u-cmp102225,0.028,503,282,,,overloaded
+80,cmp102225-0080,IMD200,2026-12-03,u-cmp102225,0.029,503,286,,,overloaded
+81,cmp102225-0081,IMD300,2026-12-04,u-cmp102225,0.03,503,284,,,overloaded
+82,cmp102225-0082,IMD100,2026-12-05,u-cmp102225,0.03,503,286,,,overloaded
+83,cmp102225-0083,IMD200,2026-12-06,u-cmp102225,0.031,503,287,,,overloaded
+84,cmp102225-0084,IMD300,2026-12-07,u-cmp102225,0.031,503,286,,,overloaded
+85,cmp102225-0085,IMD100,2026-12-01,u-cmp102225,0.032,503,286,,,overloaded
+86,cmp102225-0086,IMD200,2026-12-02,u-cmp102225,0.032,503,287,,,overloaded
+87,cmp102225-0087,IMD300,2026-12-03,u-cmp102225,0.033,503,290,,,overloaded
+88,cmp102225-0088,IMD100,2026-12-04,u-cmp102225,0.034,503,291,,,overloaded
+89,cmp102225-0089,IMD200,2026-12-05,u-cmp102225,0.035,503,292,,,overloaded
+90,cmp102225-0090,IMD300,2026-12-06,u-cmp102225,0.037,503,284,,,overloaded
+91,cmp102225-0091,IMD100,2026-12-07,u-cmp102225,0.037,503,285,,,overloaded
+92,cmp102225-0092,IMD200,2026-12-01,u-cmp102225,0.037,503,287,,,overloaded
+93,cmp102225-0093,IMD300,2026-12-02,u-cmp102225,0.038,503,283,,,overloaded
+94,cmp102225-0094,IMD100,2026-12-03,u-cmp102225,0.038,503,284,,,overloaded
+95,cmp102225-0095,IMD200,2026-12-04,u-cmp102225,0.039,503,285,,,overloaded
+96,cmp102225-0096,IMD300,2026-12-05,u-cmp102225,0.039,503,287,,,overloaded
+97,cmp102225-0097,IMD100,2026-12-06,u-cmp102225,0.04,503,281,,,overloaded
+98,cmp102225-0098,IMD200,2026-12-07,u-cmp102225,0.04,503,287,,,overloaded
+99,cmp102225-0099,IMD300,2026-12-01,u-cmp102225,0.042,503,286,,,overloaded
+100,cmp102225-0100,IMD100,2026-12-02,u-cmp102225,0.042,503,288,,,overloaded
+101,cmp102225-0101,IMD200,2026-12-03,u-cmp102225,0.043,503,287,,,overloaded
+102,cmp102225-0102,IMD300,2026-12-04,u-cmp102225,0.043,503,287,,,overloaded
+103,cmp102225-0103,IMD100,2026-12-05,u-cmp102225,0.044,503,288,,,overloaded
+104,cmp102225-0104,IMD200,2026-12-06,u-cmp102225,0.044,503,288,,,overloaded
+105,cmp102225-0105,IMD300,2026-12-07,u-cmp102225,0.045,503,288,,,overloaded
+106,cmp102225-0106,IMD100,2026-12-01,u-cmp102225,0.047,503,287,,,overloaded
+107,cmp102225-0107,IMD200,2026-12-02,u-cmp102225,0.047,503,286,,,overloaded
+108,cmp102225-0108,IMD300,2026-12-03,u-cmp102225,0.049,503,285,,,overloaded
+109,cmp102225-0109,IMD100,2026-12-04,u-cmp102225,0.051,503,283,,,overloaded
+110,cmp102225-0110,IMD200,2026-12-05,u-cmp102225,0.052,503,283,,,overloaded
+111,cmp102225-0111,IMD300,2026-12-06,u-cmp102225,0.052,503,283,,,overloaded
+112,cmp102225-0112,IMD100,2026-12-07,u-cmp102225,0.053,503,283,,,overloaded
+113,cmp102225-0113,IMD200,2026-12-01,u-cmp102225,0.053,503,282,,,overloaded
+114,cmp102225-0114,IMD300,2026-12-02,u-cmp102225,0.054,503,248,,,overloaded
+115,cmp102225-0115,IMD100,2026-12-03,u-cmp102225,0.054,503,296,,,overloaded
+116,cmp102225-0116,IMD200,2026-12-04,u-cmp102225,0.055,503,283,,,overloaded
+117,cmp102225-0117,IMD300,2026-12-05,u-cmp102225,0.055,503,295,,,overloaded
+118,cmp102225-0118,IMD100,2026-12-06,u-cmp102225,0.056,503,281,,,overloaded
+119,cmp102225-0119,IMD200,2026-12-07,u-cmp102225,0.056,503,281,,,overloaded
+120,cmp102225-0120,IMD300,2026-12-01,u-cmp102225,0.057,503,281,,,overloaded
+121,cmp102225-0121,IMD100,2026-12-02,u-cmp102225,0.057,503,281,,,overloaded
+122,cmp102225-0122,IMD200,2026-12-03,u-cmp102225,0.058,503,281,,,overloaded
+123,cmp102225-0123,IMD300,2026-12-04,u-cmp102225,0.058,503,281,,,overloaded
+124,cmp102225-0124,IMD100,2026-12-05,u-cmp102225,0.059,503,281,,,overloaded
+125,cmp102225-0125,IMD200,2026-12-06,u-cmp102225,0.059,503,280,,,overloaded
+126,cmp102225-0126,IMD300,2026-12-07,u-cmp102225,0.06,503,281,,,overloaded
+127,cmp102225-0127,IMD100,2026-12-01,u-cmp102225,0.06,503,280,,,overloaded
+128,cmp102225-0128,IMD200,2026-12-02,u-cmp102225,0.061,503,280,,,overloaded
+129,cmp102225-0129,IMD300,2026-12-03,u-cmp102225,0.062,503,280,,,overloaded
+130,cmp102225-0130,IMD100,2026-12-04,u-cmp102225,0.062,503,279,,,overloaded
+131,cmp102225-0131,IMD200,2026-12-05,u-cmp102225,0.062,503,279,,,overloaded
+132,cmp102225-0132,IMD300,2026-12-06,u-cmp102225,0.063,503,280,,,overloaded
+133,cmp102225-0133,IMD100,2026-12-07,u-cmp102225,0.065,503,278,,,overloaded
+134,cmp102225-0134,IMD200,2026-12-01,u-cmp102225,0.066,503,278,,,overloaded
+135,cmp102225-0135,IMD300,2026-12-02,u-cmp102225,0.066,503,278,,,overloaded
+136,cmp102225-0136,IMD100,2026-12-03,u-cmp102225,0.066,503,278,,,overloaded
+137,cmp102225-0137,IMD200,2026-12-04,u-cmp102225,0.067,503,278,,,overloaded
+138,cmp102225-0138,IMD300,2026-12-05,u-cmp102225,0.067,503,278,,,overloaded
+139,cmp102225-0139,IMD100,2026-12-06,u-cmp102225,0.068,503,277,,,overloaded
+140,cmp102225-0140,IMD200,2026-12-07,u-cmp102225,0.068,503,278,,,overloaded
+141,cmp102225-0141,IMD300,2026-12-01,u-cmp102225,0.068,503,278,,,overloaded
+142,cmp102225-0142,IMD100,2026-12-02,u-cmp102225,0.069,503,279,,,overloaded
+143,cmp102225-0143,IMD200,2026-12-03,u-cmp102225,0.069,503,279,,,overloaded
+144,cmp102225-0144,IMD300,2026-12-04,u-cmp102225,0.07,503,278,,,overloaded
+145,cmp102225-0145,IMD100,2026-12-05,u-cmp102225,0.07,503,278,,,overloaded
+146,cmp102225-0146,IMD200,2026-12-06,u-cmp102225,0.07,503,278,,,overloaded
+147,cmp102225-0147,IMD300,2026-12-07,u-cmp102225,0.071,503,278,,,overloaded
+148,cmp102225-0148,IMD100,2026-12-01,u-cmp102225,0.071,503,278,,,overloaded
+149,cmp102225-0149,IMD200,2026-12-02,u-cmp102225,0.072,503,278,,,overloaded
+150,cmp102225-0150,IMD300,2026-12-03,u-cmp102225,0.072,503,278,,,overloaded

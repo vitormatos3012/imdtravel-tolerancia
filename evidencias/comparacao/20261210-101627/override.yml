@@ -1,0 +1,16 @@
+services:
+  airlineshub:
+    environment:
+      FAULT_FLIGHT_P: "0.02"
+      FAULT_FLIGHT_TTL_SEC: "6"
+      FAULT_SELL_P: "0.02"
+      FAULT_SELL_TTL_SEC: "4"
+      CATALOG_SEATS: "100"
+  exchange:
+    environment:
+      FAULT_CONVERT_P: "0.1"
+      FAULT_CONVERT_TTL_SEC: "0"
+  fidelity:
+    environment:
+      FAULT_BONUS_P: "0.04"
+      FAULT_BONUS_TTL_SEC: "4"

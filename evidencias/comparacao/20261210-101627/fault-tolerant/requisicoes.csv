@@ -1,0 +1,301 @@
+seq,cid,flight,day,user,inicio_s,status,tempo_ms,valueBRL,rate,erro
+1,cmp101627-0001,IMD100,2026-12-01,u-cmp101627,0.0,201,890,1927.75,5.5,
+2,cmp101627-0002,IMD200,2026-12-02,u-cmp101627,0.2,201,810,2380.13,5.5,
+3,cmp101627-0003,IMD300,2026-12-03,u-cmp101627,0.4,201,434,2942.5,5.5,
+4,cmp101627-0004,IMD100,2026-12-04,u-cmp101627,0.601,201,473,2129.88,5.5,
+5,cmp101627-0005,IMD200,2026-12-05,u-cmp101627,0.8,201,415,2582.25,5.5,
+6,cmp101627-0006,IMD300,2026-12-06,u-cmp101627,1.0,201,511,3144.63,5.5,
+7,cmp101627-0007,IMD100,2026-12-07,u-cmp101627,1.2,201,828,2332.0,5.5,
+8,cmp101627-0008,IMD200,2026-12-01,u-cmp101627,1.4,201,836,2312.75,5.5,
+9,cmp101627-0009,IMD300,2026-12-02,u-cmp101627,1.6,201,340,2874.92,5.4996,
+10,cmp101627-0010,IMD100,2026-12-03,u-cmp101627,1.8,201,555,2062.35,5.4996,
+11,cmp101627-0011,IMD200,2026-12-04,u-cmp101627,2.001,201,508,2514.69,5.4996,
+12,cmp101627-0012,IMD300,2026-12-05,u-cmp101627,2.2,201,1043,3077.03,5.4996,
+13,cmp101627-0013,IMD100,2026-12-06,u-cmp101627,2.401,201,896,2264.46,5.4996,
+14,cmp101627-0014,IMD200,2026-12-07,u-cmp101627,2.6,201,700,2716.8,5.4996,
+15,cmp101627-0015,IMD300,2026-12-01,u-cmp101627,2.8,201,391,2807.55,5.4996,
+16,cmp101627-0016,IMD100,2026-12-02,u-cmp101627,3.001,201,909,1994.98,5.4996,
+17,cmp101627-0017,IMD200,2026-12-03,u-cmp101627,3.2,201,741,2447.32,5.4996,
+18,cmp101627-0018,IMD300,2026-12-04,u-cmp101627,3.4,201,904,3009.66,5.4996,
+19,cmp101627-0019,IMD100,2026-12-05,u-cmp101627,3.6,201,501,2197.09,5.4996,
+20,cmp101627-0020,IMD200,2026-12-06,u-cmp101627,3.801,201,811,2649.43,5.4996,
+21,cmp101627-0021,IMD300,2026-12-07,u-cmp101627,4.0,201,654,3211.77,5.4996,
+22,cmp101627-0022,IMD100,2026-12-01,u-cmp101627,4.201,201,928,1927.61,5.4996,
+23,cmp101627-0023,IMD200,2026-12-02,u-cmp101627,4.401,200,2024,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0023"",""flight"":""IMD200"","
+24,cmp101627-0024,IMD300,2026-12-03,u-cmp101627,4.6,200,2024,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0024"",""flight"":""IMD300"","
+25,cmp101627-0025,IMD100,2026-12-04,u-cmp101627,4.801,200,2019,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0025"",""flight"":""IMD100"","
+26,cmp101627-0026,IMD200,2026-12-05,u-cmp101627,5.0,200,2032,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0026"",""flight"":""IMD200"","
+27,cmp101627-0027,IMD300,2026-12-06,u-cmp101627,5.2,200,2024,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0027"",""flight"":""IMD300"","
+28,cmp101627-0028,IMD100,2026-12-07,u-cmp101627,5.4,200,2028,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0028"",""flight"":""IMD100"","
+29,cmp101627-0029,IMD200,2026-12-01,u-cmp101627,5.601,200,2029,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0029"",""flight"":""IMD200"","
+30,cmp101627-0030,IMD300,2026-12-02,u-cmp101627,5.8,200,2021,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0030"",""flight"":""IMD300"","
+31,cmp101627-0031,IMD100,2026-12-03,u-cmp101627,6.001,200,2257,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0031"",""flight"":""IMD100"","
+32,cmp101627-0032,IMD200,2026-12-04,u-cmp101627,6.201,200,2072,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0032"",""flight"":""IMD200"","
+33,cmp101627-0033,IMD300,2026-12-05,u-cmp101627,6.401,200,2024,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0033"",""flight"":""IMD300"","
+34,cmp101627-0034,IMD100,2026-12-06,u-cmp101627,6.6,200,1821,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0034"",""flight"":""IMD100"","
+35,cmp101627-0035,IMD200,2026-12-07,u-cmp101627,6.801,503,22,,,sell-unavailable
+36,cmp101627-0036,IMD300,2026-12-01,u-cmp101627,7.001,503,8,,,sell-unavailable
+37,cmp101627-0037,IMD100,2026-12-02,u-cmp101627,7.2,503,7,,,sell-unavailable
+38,cmp101627-0038,IMD200,2026-12-03,u-cmp101627,7.4,503,8,,,sell-unavailable
+39,cmp101627-0039,IMD300,2026-12-04,u-cmp101627,7.601,503,8,,,sell-unavailable
+40,cmp101627-0040,IMD100,2026-12-05,u-cmp101627,7.801,503,8,,,sell-unavailable
+41,cmp101627-0041,IMD200,2026-12-06,u-cmp101627,8.0,503,8,,,sell-unavailable
+42,cmp101627-0042,IMD300,2026-12-07,u-cmp101627,8.2,503,9,,,sell-unavailable
+43,cmp101627-0043,IMD100,2026-12-01,u-cmp101627,8.4,503,8,,,sell-unavailable
+44,cmp101627-0044,IMD200,2026-12-02,u-cmp101627,8.6,503,1005,,,sell-unavailable
+45,cmp101627-0045,IMD300,2026-12-03,u-cmp101627,8.801,503,1006,,,sell-unavailable
+46,cmp101627-0046,IMD100,2026-12-04,u-cmp101627,9.0,503,1006,,,sell-unavailable
+47,cmp101627-0047,IMD200,2026-12-05,u-cmp101627,9.2,503,1005,,,sell-unavailable
+48,cmp101627-0048,IMD300,2026-12-06,u-cmp101627,9.4,503,1006,,,sell-unavailable
+49,cmp101627-0049,IMD100,2026-12-07,u-cmp101627,9.6,503,1005,,,sell-unavailable
+50,cmp101627-0050,IMD200,2026-12-01,u-cmp101627,9.801,503,1008,,,sell-unavailable
+51,cmp101627-0051,IMD300,2026-12-02,u-cmp101627,10.0,503,1006,,,sell-unavailable
+52,cmp101627-0052,IMD100,2026-12-03,u-cmp101627,10.201,503,4,,,sell-unavailable
+53,cmp101627-0053,IMD200,2026-12-04,u-cmp101627,10.401,503,4,,,sell-unavailable
+54,cmp101627-0054,IMD300,2026-12-05,u-cmp101627,10.601,503,4,,,sell-unavailable
+55,cmp101627-0055,IMD100,2026-12-06,u-cmp101627,10.8,503,4,,,sell-unavailable
+56,cmp101627-0056,IMD200,2026-12-07,u-cmp101627,11.001,503,4,,,sell-unavailable
+57,cmp101627-0057,IMD300,2026-12-01,u-cmp101627,11.2,503,4,,,sell-unavailable
+58,cmp101627-0058,IMD100,2026-12-02,u-cmp101627,11.4,503,3,,,sell-unavailable
+59,cmp101627-0059,IMD200,2026-12-03,u-cmp101627,11.601,503,4,,,sell-unavailable
+60,cmp101627-0060,IMD300,2026-12-04,u-cmp101627,11.801,503,4,,,sell-unavailable
+61,cmp101627-0061,IMD100,2026-12-05,u-cmp101627,12.0,503,4,,,sell-unavailable
+62,cmp101627-0062,IMD200,2026-12-06,u-cmp101627,12.2,503,4,,,sell-unavailable
+63,cmp101627-0063,IMD300,2026-12-07,u-cmp101627,12.401,503,4,,,sell-unavailable
+64,cmp101627-0064,IMD100,2026-12-01,u-cmp101627,12.601,503,4,,,sell-unavailable
+65,cmp101627-0065,IMD200,2026-12-02,u-cmp101627,12.8,503,3,,,sell-unavailable
+66,cmp101627-0066,IMD300,2026-12-03,u-cmp101627,13.001,503,4,,,sell-unavailable
+67,cmp101627-0067,IMD100,2026-12-04,u-cmp101627,13.201,503,4,,,sell-unavailable
+68,cmp101627-0068,IMD200,2026-12-05,u-cmp101627,13.401,503,4,,,sell-unavailable
+69,cmp101627-0069,IMD300,2026-12-06,u-cmp101627,13.6,503,3,,,sell-unavailable
+70,cmp101627-0070,IMD100,2026-12-07,u-cmp101627,13.8,503,4,,,sell-unavailable
+71,cmp101627-0071,IMD200,2026-12-01,u-cmp101627,14.001,503,4,,,sell-unavailable
+72,cmp101627-0072,IMD300,2026-12-02,u-cmp101627,14.2,503,6,,,sell-unavailable
+73,cmp101627-0073,IMD100,2026-12-03,u-cmp101627,14.4,503,8,,,sell-unavailable
+74,cmp101627-0074,IMD200,2026-12-04,u-cmp101627,14.601,503,126,,,sell-unavailable
+75,cmp101627-0075,IMD300,2026-12-05,u-cmp101627,14.8,503,8,,,sell-unavailable
+76,cmp101627-0076,IMD100,2026-12-06,u-cmp101627,15.001,503,9,,,sell-unavailable
+77,cmp101627-0077,IMD200,2026-12-07,u-cmp101627,15.2,503,134,,,sell-unavailable
+78,cmp101627-0078,IMD300,2026-12-01,u-cmp101627,15.4,503,127,,,sell-unavailable
+79,cmp101627-0079,IMD100,2026-12-02,u-cmp101627,15.601,503,4,,,sell-unavailable
+80,cmp101627-0080,IMD200,2026-12-03,u-cmp101627,15.801,503,5,,,sell-unavailable
+81,cmp101627-0081,IMD300,2026-12-04,u-cmp101627,16.0,503,4,,,sell-unavailable
+82,cmp101627-0082,IMD100,2026-12-05,u-cmp101627,16.2,503,4,,,sell-unavailable
+83,cmp101627-0083,IMD200,2026-12-06,u-cmp101627,16.4,503,3,,,sell-unavailable
+84,cmp101627-0084,IMD300,2026-12-07,u-cmp101627,16.6,503,4,,,sell-unavailable
+85,cmp101627-0085,IMD100,2026-12-01,u-cmp101627,16.801,503,4,,,sell-unavailable
+86,cmp101627-0086,IMD200,2026-12-02,u-cmp101627,17.0,201,753,2377.96,5.495,
+87,cmp101627-0087,IMD300,2026-12-03,u-cmp101627,17.2,503,16,,,sell-unavailable
+88,cmp101627-0088,IMD100,2026-12-04,u-cmp101627,17.401,503,16,,,sell-unavailable
+89,cmp101627-0089,IMD200,2026-12-05,u-cmp101627,17.6,503,16,,,sell-unavailable
+90,cmp101627-0090,IMD300,2026-12-06,u-cmp101627,17.801,201,931,3141.77,5.495,
+91,cmp101627-0091,IMD100,2026-12-07,u-cmp101627,18.0,201,802,2329.88,5.495,
+92,cmp101627-0092,IMD200,2026-12-01,u-cmp101627,18.2,201,360,2310.65,5.495,
+93,cmp101627-0093,IMD300,2026-12-02,u-cmp101627,18.401,201,359,2872.51,5.495,
+94,cmp101627-0094,IMD100,2026-12-03,u-cmp101627,18.601,201,561,2060.63,5.495,
+95,cmp101627-0095,IMD200,2026-12-04,u-cmp101627,18.8,201,872,2512.59,5.495,
+96,cmp101627-0096,IMD300,2026-12-05,u-cmp101627,19.001,201,872,3074.45,5.495,
+97,cmp101627-0097,IMD100,2026-12-06,u-cmp101627,19.2,201,613,2262.57,5.495,
+98,cmp101627-0098,IMD200,2026-12-07,u-cmp101627,19.4,201,685,2714.53,5.495,
+99,cmp101627-0099,IMD300,2026-12-01,u-cmp101627,19.601,201,652,2805.2,5.495,
+100,cmp101627-0100,IMD100,2026-12-02,u-cmp101627,19.8,200,2019,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0100"",""flight"":""IMD100"","
+101,cmp101627-0101,IMD200,2026-12-03,u-cmp101627,20.0,200,2020,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0101"",""flight"":""IMD200"","
+102,cmp101627-0102,IMD300,2026-12-04,u-cmp101627,20.2,200,2023,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0102"",""flight"":""IMD300"","
+103,cmp101627-0103,IMD100,2026-12-05,u-cmp101627,20.401,200,2033,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0103"",""flight"":""IMD100"","
+104,cmp101627-0104,IMD200,2026-12-06,u-cmp101627,20.6,200,2027,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0104"",""flight"":""IMD200"","
+105,cmp101627-0105,IMD300,2026-12-07,u-cmp101627,20.8,200,2027,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0105"",""flight"":""IMD300"","
+106,cmp101627-0106,IMD100,2026-12-01,u-cmp101627,21.0,200,2027,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0106"",""flight"":""IMD100"","
+107,cmp101627-0107,IMD200,2026-12-02,u-cmp101627,21.2,200,2028,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0107"",""flight"":""IMD200"","
+108,cmp101627-0108,IMD300,2026-12-03,u-cmp101627,21.401,200,2028,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0108"",""flight"":""IMD300"","
+109,cmp101627-0109,IMD100,2026-12-04,u-cmp101627,21.601,200,2028,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0109"",""flight"":""IMD100"","
+110,cmp101627-0110,IMD200,2026-12-05,u-cmp101627,21.8,200,2022,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0110"",""flight"":""IMD200"","
+111,cmp101627-0111,IMD300,2026-12-06,u-cmp101627,22.0,200,1818,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0111"",""flight"":""IMD300"","
+112,cmp101627-0112,IMD100,2026-12-07,u-cmp101627,22.201,200,1633,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0112"",""flight"":""IMD100"","
+113,cmp101627-0113,IMD200,2026-12-01,u-cmp101627,22.4,503,9,,,sell-unavailable
+114,cmp101627-0114,IMD300,2026-12-02,u-cmp101627,22.6,503,9,,,sell-unavailable
+115,cmp101627-0115,IMD100,2026-12-03,u-cmp101627,22.8,503,8,,,sell-unavailable
+116,cmp101627-0116,IMD200,2026-12-04,u-cmp101627,23.0,503,9,,,sell-unavailable
+117,cmp101627-0117,IMD300,2026-12-05,u-cmp101627,23.2,503,8,,,sell-unavailable
+118,cmp101627-0118,IMD100,2026-12-06,u-cmp101627,23.401,503,8,,,sell-unavailable
+119,cmp101627-0119,IMD200,2026-12-07,u-cmp101627,23.601,503,8,,,sell-unavailable
+120,cmp101627-0120,IMD300,2026-12-01,u-cmp101627,23.801,503,8,,,sell-unavailable
+121,cmp101627-0121,IMD100,2026-12-02,u-cmp101627,24.001,503,8,,,sell-unavailable
+122,cmp101627-0122,IMD200,2026-12-03,u-cmp101627,24.201,503,9,,,sell-unavailable
+123,cmp101627-0123,IMD300,2026-12-04,u-cmp101627,24.401,503,8,,,sell-unavailable
+124,cmp101627-0124,IMD100,2026-12-05,u-cmp101627,24.6,503,8,,,sell-unavailable
+125,cmp101627-0125,IMD200,2026-12-06,u-cmp101627,24.8,503,6,,,sell-unavailable
+126,cmp101627-0126,IMD300,2026-12-07,u-cmp101627,25.0,503,8,,,sell-unavailable
+127,cmp101627-0127,IMD100,2026-12-01,u-cmp101627,25.2,503,8,,,sell-unavailable
+128,cmp101627-0128,IMD200,2026-12-02,u-cmp101627,25.4,503,7,,,sell-unavailable
+129,cmp101627-0129,IMD300,2026-12-03,u-cmp101627,25.6,503,12,,,sell-unavailable
+130,cmp101627-0130,IMD100,2026-12-04,u-cmp101627,25.8,503,11,,,sell-unavailable
+131,cmp101627-0131,IMD200,2026-12-05,u-cmp101627,26.001,503,12,,,sell-unavailable
+132,cmp101627-0132,IMD300,2026-12-06,u-cmp101627,26.201,503,12,,,sell-unavailable
+133,cmp101627-0133,IMD100,2026-12-07,u-cmp101627,26.401,503,12,,,sell-unavailable
+134,cmp101627-0134,IMD200,2026-12-01,u-cmp101627,26.6,503,11,,,sell-unavailable
+135,cmp101627-0135,IMD300,2026-12-02,u-cmp101627,26.8,503,11,,,sell-unavailable
+136,cmp101627-0136,IMD100,2026-12-03,u-cmp101627,27.0,503,11,,,sell-unavailable
+137,cmp101627-0137,IMD200,2026-12-04,u-cmp101627,27.2,503,11,,,sell-unavailable
+138,cmp101627-0138,IMD300,2026-12-05,u-cmp101627,27.4,503,11,,,sell-unavailable
+139,cmp101627-0139,IMD100,2026-12-06,u-cmp101627,27.6,503,11,,,sell-unavailable
+140,cmp101627-0140,IMD200,2026-12-07,u-cmp101627,27.801,503,11,,,sell-unavailable
+141,cmp101627-0141,IMD300,2026-12-01,u-cmp101627,28.0,503,11,,,sell-unavailable
+142,cmp101627-0142,IMD100,2026-12-02,u-cmp101627,28.2,503,11,,,sell-unavailable
+143,cmp101627-0143,IMD200,2026-12-03,u-cmp101627,28.401,503,12,,,sell-unavailable
+144,cmp101627-0144,IMD300,2026-12-04,u-cmp101627,28.601,503,12,,,sell-unavailable
+145,cmp101627-0145,IMD100,2026-12-05,u-cmp101627,28.801,503,12,,,sell-unavailable
+146,cmp101627-0146,IMD200,2026-12-06,u-cmp101627,29.0,503,11,,,sell-unavailable
+147,cmp101627-0147,IMD300,2026-12-07,u-cmp101627,29.201,503,12,,,sell-unavailable
+148,cmp101627-0148,IMD100,2026-12-01,u-cmp101627,29.4,503,11,,,sell-unavailable
+149,cmp101627-0149,IMD200,2026-12-02,u-cmp101627,29.6,503,11,,,sell-unavailable
+150,cmp101627-0150,IMD300,2026-12-03,u-cmp101627,29.8,503,8,,,sell-unavailable
+151,cmp101627-0151,IMD100,2026-12-04,u-cmp101627,30.0,503,11,,,sell-unavailable
+152,cmp101627-0152,IMD200,2026-12-05,u-cmp101627,30.201,503,12,,,sell-unavailable
+153,cmp101627-0153,IMD300,2026-12-06,u-cmp101627,30.4,503,11,,,sell-unavailable
+154,cmp101627-0154,IMD100,2026-12-07,u-cmp101627,30.6,503,11,,,sell-unavailable
+155,cmp101627-0155,IMD200,2026-12-01,u-cmp101627,30.801,503,12,,,sell-unavailable
+156,cmp101627-0156,IMD300,2026-12-02,u-cmp101627,31.0,503,9,,,sell-unavailable
+157,cmp101627-0157,IMD100,2026-12-03,u-cmp101627,31.2,503,11,,,sell-unavailable
+158,cmp101627-0158,IMD200,2026-12-04,u-cmp101627,31.4,503,11,,,sell-unavailable
+159,cmp101627-0159,IMD300,2026-12-05,u-cmp101627,31.6,503,12,,,sell-unavailable
+160,cmp101627-0160,IMD100,2026-12-06,u-cmp101627,31.801,503,11,,,sell-unavailable
+161,cmp101627-0161,IMD200,2026-12-07,u-cmp101627,32.0,503,10,,,sell-unavailable
+162,cmp101627-0162,IMD300,2026-12-01,u-cmp101627,32.2,503,11,,,sell-unavailable
+163,cmp101627-0163,IMD100,2026-12-02,u-cmp101627,32.4,201,924,1991.64,5.4904,
+164,cmp101627-0164,IMD200,2026-12-03,u-cmp101627,32.6,503,150,,,sell-unavailable
+165,cmp101627-0165,IMD300,2026-12-04,u-cmp101627,32.8,503,20,,,sell-unavailable
+166,cmp101627-0166,IMD100,2026-12-05,u-cmp101627,33.0,503,154,,,sell-unavailable
+167,cmp101627-0167,IMD200,2026-12-06,u-cmp101627,33.2,503,20,,,sell-unavailable
+168,cmp101627-0168,IMD300,2026-12-07,u-cmp101627,33.4,201,633,3206.39,5.4904,
+169,cmp101627-0169,IMD100,2026-12-01,u-cmp101627,33.6,201,375,1924.39,5.4904,
+170,cmp101627-0170,IMD200,2026-12-02,u-cmp101627,33.8,201,449,2375.97,5.4904,
+171,cmp101627-0171,IMD300,2026-12-03,u-cmp101627,34.0,201,329,2937.36,5.4904,
+172,cmp101627-0172,IMD100,2026-12-04,u-cmp101627,34.2,201,701,2126.16,5.4904,
+173,cmp101627-0173,IMD200,2026-12-05,u-cmp101627,34.4,201,351,2577.74,5.4904,
+174,cmp101627-0174,IMD300,2026-12-06,u-cmp101627,34.6,201,587,3139.14,5.4904,
+175,cmp101627-0175,IMD100,2026-12-07,u-cmp101627,34.801,201,542,2327.93,5.4904,
+176,cmp101627-0176,IMD200,2026-12-01,u-cmp101627,35.0,201,545,2308.71,5.4904,
+177,cmp101627-0177,IMD300,2026-12-02,u-cmp101627,35.2,201,772,2870.11,5.4904,
+178,cmp101627-0178,IMD100,2026-12-03,u-cmp101627,35.4,201,918,2058.9,5.4904,
+179,cmp101627-0179,IMD200,2026-12-04,u-cmp101627,35.6,201,561,2510.49,5.4904,
+180,cmp101627-0180,IMD300,2026-12-05,u-cmp101627,35.801,201,846,3071.88,5.4904,
+181,cmp101627-0181,IMD100,2026-12-06,u-cmp101627,36.0,201,589,2260.67,5.4904,
+182,cmp101627-0182,IMD200,2026-12-07,u-cmp101627,36.2,201,811,2712.26,5.4904,
+183,cmp101627-0183,IMD300,2026-12-01,u-cmp101627,36.4,201,916,2802.85,5.4904,
+184,cmp101627-0184,IMD100,2026-12-02,u-cmp101627,36.6,201,460,1991.64,5.4904,
+185,cmp101627-0185,IMD200,2026-12-03,u-cmp101627,36.801,201,694,2443.23,5.4904,
+186,cmp101627-0186,IMD300,2026-12-04,u-cmp101627,37.0,201,663,3004.62,5.4904,
+187,cmp101627-0187,IMD100,2026-12-05,u-cmp101627,37.2,201,775,2193.41,5.4904,
+188,cmp101627-0188,IMD200,2026-12-06,u-cmp101627,37.4,201,676,2645.0,5.4904,
+189,cmp101627-0189,IMD300,2026-12-07,u-cmp101627,37.601,201,842,3206.39,5.4904,
+190,cmp101627-0190,IMD100,2026-12-01,u-cmp101627,37.8,201,360,1924.39,5.4904,
+191,cmp101627-0191,IMD200,2026-12-02,u-cmp101627,38.0,201,391,2375.97,5.4904,
+192,cmp101627-0192,IMD300,2026-12-03,u-cmp101627,38.2,201,617,2937.36,5.4904,
+193,cmp101627-0193,IMD100,2026-12-04,u-cmp101627,38.4,201,431,2126.16,5.4904,
+194,cmp101627-0194,IMD200,2026-12-05,u-cmp101627,38.6,201,503,2577.74,5.4904,
+195,cmp101627-0195,IMD300,2026-12-06,u-cmp101627,38.8,201,577,3139.14,5.4904,
+196,cmp101627-0196,IMD100,2026-12-07,u-cmp101627,39.0,201,787,2327.93,5.4904,
+197,cmp101627-0197,IMD200,2026-12-01,u-cmp101627,39.2,201,358,2308.71,5.4904,
+198,cmp101627-0198,IMD300,2026-12-02,u-cmp101627,39.4,201,890,2870.11,5.4904,
+199,cmp101627-0199,IMD100,2026-12-03,u-cmp101627,39.6,201,654,2058.9,5.4904,
+200,cmp101627-0200,IMD200,2026-12-04,u-cmp101627,39.8,201,443,2510.49,5.4904,
+201,cmp101627-0201,IMD300,2026-12-05,u-cmp101627,40.0,201,369,3071.88,5.4904,
+202,cmp101627-0202,IMD100,2026-12-06,u-cmp101627,40.201,201,632,2260.67,5.4904,
+203,cmp101627-0203,IMD200,2026-12-07,u-cmp101627,40.4,201,461,2712.26,5.4904,
+204,cmp101627-0204,IMD300,2026-12-01,u-cmp101627,40.601,201,368,2802.85,5.4904,
+205,cmp101627-0205,IMD100,2026-12-02,u-cmp101627,40.8,201,1457,1991.64,5.4904,
+206,cmp101627-0206,IMD200,2026-12-03,u-cmp101627,41.001,201,1376,2443.23,5.4904,
+207,cmp101627-0207,IMD300,2026-12-04,u-cmp101627,41.201,201,1345,3004.62,5.4904,
+208,cmp101627-0208,IMD100,2026-12-05,u-cmp101627,41.401,201,1905,2193.41,5.4904,
+209,cmp101627-0209,IMD200,2026-12-06,u-cmp101627,41.6,201,1481,2645.0,5.4904,
+210,cmp101627-0210,IMD300,2026-12-07,u-cmp101627,41.8,201,1806,3206.39,5.4904,
+211,cmp101627-0211,IMD100,2026-12-01,u-cmp101627,42.0,201,1828,1924.39,5.4904,
+212,cmp101627-0212,IMD200,2026-12-02,u-cmp101627,42.2,201,1610,2375.97,5.4904,
+213,cmp101627-0213,IMD300,2026-12-03,u-cmp101627,42.4,201,876,2937.36,5.4904,
+214,cmp101627-0214,IMD100,2026-12-04,u-cmp101627,42.6,201,668,2126.16,5.4904,
+215,cmp101627-0215,IMD200,2026-12-05,u-cmp101627,42.8,201,642,2577.74,5.4904,
+216,cmp101627-0216,IMD300,2026-12-06,u-cmp101627,43.0,201,347,3139.14,5.4904,
+217,cmp101627-0217,IMD100,2026-12-07,u-cmp101627,43.2,201,392,2327.93,5.4904,
+218,cmp101627-0218,IMD200,2026-12-01,u-cmp101627,43.4,201,756,2308.71,5.4904,
+219,cmp101627-0219,IMD300,2026-12-02,u-cmp101627,43.6,201,377,2870.11,5.4904,
+220,cmp101627-0220,IMD100,2026-12-03,u-cmp101627,43.8,201,750,2058.9,5.4904,
+221,cmp101627-0221,IMD200,2026-12-04,u-cmp101627,44.0,201,358,2510.49,5.4904,
+222,cmp101627-0222,IMD300,2026-12-05,u-cmp101627,44.2,201,420,3071.88,5.4904,
+223,cmp101627-0223,IMD100,2026-12-06,u-cmp101627,44.4,201,616,2260.67,5.4904,
+224,cmp101627-0224,IMD200,2026-12-07,u-cmp101627,44.6,201,607,2712.26,5.4904,
+225,cmp101627-0225,IMD300,2026-12-01,u-cmp101627,44.8,201,474,2802.85,5.4904,
+226,cmp101627-0226,IMD100,2026-12-02,u-cmp101627,45.0,201,652,1991.64,5.4904,
+227,cmp101627-0227,IMD200,2026-12-03,u-cmp101627,45.2,201,773,2443.23,5.4904,
+228,cmp101627-0228,IMD300,2026-12-04,u-cmp101627,45.4,201,848,3004.62,5.4904,
+229,cmp101627-0229,IMD100,2026-12-05,u-cmp101627,45.6,201,583,2193.41,5.4904,
+230,cmp101627-0230,IMD200,2026-12-06,u-cmp101627,45.801,201,425,2645.0,5.4904,
+231,cmp101627-0231,IMD300,2026-12-07,u-cmp101627,46.0,201,678,3206.39,5.4904,
+232,cmp101627-0232,IMD100,2026-12-01,u-cmp101627,46.2,201,745,1924.39,5.4904,
+233,cmp101627-0233,IMD200,2026-12-02,u-cmp101627,46.401,201,623,2375.97,5.4904,
+234,cmp101627-0234,IMD300,2026-12-03,u-cmp101627,46.6,201,878,2937.36,5.4904,
+235,cmp101627-0235,IMD100,2026-12-04,u-cmp101627,46.8,201,368,2126.16,5.4904,
+236,cmp101627-0236,IMD200,2026-12-05,u-cmp101627,47.001,201,566,2577.74,5.4904,
+237,cmp101627-0237,IMD300,2026-12-06,u-cmp101627,47.2,201,794,3139.14,5.4904,
+238,cmp101627-0238,IMD100,2026-12-07,u-cmp101627,47.4,200,2019,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0238"",""flight"":""IMD100"","
+239,cmp101627-0239,IMD200,2026-12-01,u-cmp101627,47.6,200,2018,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0239"",""flight"":""IMD200"","
+240,cmp101627-0240,IMD300,2026-12-02,u-cmp101627,47.801,200,2019,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0240"",""flight"":""IMD300"","
+241,cmp101627-0241,IMD100,2026-12-03,u-cmp101627,48.0,200,2019,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0241"",""flight"":""IMD100"","
+242,cmp101627-0242,IMD200,2026-12-04,u-cmp101627,48.2,200,2021,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0242"",""flight"":""IMD200"","
+243,cmp101627-0243,IMD300,2026-12-05,u-cmp101627,48.401,200,2021,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0243"",""flight"":""IMD300"","
+244,cmp101627-0244,IMD100,2026-12-06,u-cmp101627,48.601,200,2028,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0244"",""flight"":""IMD100"","
+245,cmp101627-0245,IMD200,2026-12-07,u-cmp101627,48.801,200,2023,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0245"",""flight"":""IMD200"","
+246,cmp101627-0246,IMD300,2026-12-01,u-cmp101627,49.0,200,2019,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0246"",""flight"":""IMD300"","
+247,cmp101627-0247,IMD100,2026-12-02,u-cmp101627,49.201,200,2026,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0247"",""flight"":""IMD100"","
+248,cmp101627-0248,IMD200,2026-12-03,u-cmp101627,49.4,200,2023,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0248"",""flight"":""IMD200"","
+249,cmp101627-0249,IMD300,2026-12-04,u-cmp101627,49.601,200,1819,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0249"",""flight"":""IMD300"","
+250,cmp101627-0250,IMD100,2026-12-05,u-cmp101627,49.801,200,1634,,,"{""outcome"":""unknown"",""message"":""A venda pode ou n\u00e3o ter sido conclu\u00edda. N\u00e3o repita a compra; consulte o suporte com o correlationId."",""correlationId"":""cmp101627-0250"",""flight"":""IMD100"","
+251,cmp101627-0251,IMD200,2026-12-06,u-cmp101627,50.0,503,5,,,sell-unavailable
+252,cmp101627-0252,IMD300,2026-12-07,u-cmp101627,50.201,503,7,,,sell-unavailable
+253,cmp101627-0253,IMD100,2026-12-01,u-cmp101627,50.401,503,7,,,sell-unavailable
+254,cmp101627-0254,IMD200,2026-12-02,u-cmp101627,50.6,503,7,,,sell-unavailable
+255,cmp101627-0255,IMD300,2026-12-03,u-cmp101627,50.8,503,8,,,sell-unavailable
+256,cmp101627-0256,IMD100,2026-12-04,u-cmp101627,51.001,503,8,,,sell-unavailable
+257,cmp101627-0257,IMD200,2026-12-05,u-cmp101627,51.2,503,7,,,sell-unavailable
+258,cmp101627-0258,IMD300,2026-12-06,u-cmp101627,51.4,503,7,,,sell-unavailable
+259,cmp101627-0259,IMD100,2026-12-07,u-cmp101627,51.601,503,9,,,sell-unavailable
+260,cmp101627-0260,IMD200,2026-12-01,u-cmp101627,51.8,503,8,,,sell-unavailable
+261,cmp101627-0261,IMD300,2026-12-02,u-cmp101627,52.001,503,8,,,sell-unavailable
+262,cmp101627-0262,IMD100,2026-12-03,u-cmp101627,52.2,503,6,,,sell-unavailable
+263,cmp101627-0263,IMD200,2026-12-04,u-cmp101627,52.401,503,11,,,sell-unavailable
+264,cmp101627-0264,IMD300,2026-12-05,u-cmp101627,52.6,503,9,,,sell-unavailable
+265,cmp101627-0265,IMD100,2026-12-06,u-cmp101627,52.8,503,9,,,sell-unavailable
+266,cmp101627-0266,IMD200,2026-12-07,u-cmp101627,53.001,503,10,,,sell-unavailable
+267,cmp101627-0267,IMD300,2026-12-01,u-cmp101627,53.201,503,11,,,sell-unavailable
+268,cmp101627-0268,IMD100,2026-12-02,u-cmp101627,53.401,503,120,,,sell-unavailable
+269,cmp101627-0269,IMD200,2026-12-03,u-cmp101627,53.6,503,10,,,sell-unavailable
+270,cmp101627-0270,IMD300,2026-12-04,u-cmp101627,53.8,503,10,,,sell-unavailable
+271,cmp101627-0271,IMD100,2026-12-05,u-cmp101627,54.001,503,12,,,sell-unavailable
+272,cmp101627-0272,IMD200,2026-12-06,u-cmp101627,54.2,503,7,,,sell-unavailable
+273,cmp101627-0273,IMD300,2026-12-07,u-cmp101627,54.401,503,11,,,sell-unavailable
+274,cmp101627-0274,IMD100,2026-12-01,u-cmp101627,54.6,503,9,,,sell-unavailable
+275,cmp101627-0275,IMD200,2026-12-02,u-cmp101627,54.8,503,9,,,sell-unavailable
+276,cmp101627-0276,IMD300,2026-12-03,u-cmp101627,55.0,503,9,,,sell-unavailable
+277,cmp101627-0277,IMD100,2026-12-04,u-cmp101627,55.2,503,8,,,sell-unavailable
+278,cmp101627-0278,IMD200,2026-12-05,u-cmp101627,55.4,503,8,,,sell-unavailable
+279,cmp101627-0279,IMD300,2026-12-06,u-cmp101627,55.6,503,9,,,sell-unavailable
+280,cmp101627-0280,IMD100,2026-12-07,u-cmp101627,55.801,503,11,,,sell-unavailable
+281,cmp101627-0281,IMD200,2026-12-01,u-cmp101627,56.0,503,11,,,sell-unavailable
+282,cmp101627-0282,IMD300,2026-12-02,u-cmp101627,56.2,503,10,,,sell-unavailable
+283,cmp101627-0283,IMD100,2026-12-03,u-cmp101627,56.4,503,11,,,sell-unavailable
+284,cmp101627-0284,IMD200,2026-12-04,u-cmp101627,56.601,503,11,,,sell-unavailable
+285,cmp101627-0285,IMD300,2026-12-05,u-cmp101627,56.801,503,10,,,sell-unavailable
+286,cmp101627-0286,IMD100,2026-12-06,u-cmp101627,57.001,503,10,,,sell-unavailable
+287,cmp101627-0287,IMD200,2026-12-07,u-cmp101627,57.2,503,10,,,sell-unavailable
+288,cmp101627-0288,IMD300,2026-12-01,u-cmp101627,57.401,503,152,,,sell-unavailable
+289,cmp101627-0289,IMD100,2026-12-02,u-cmp101627,57.601,503,10,,,sell-unavailable
+290,cmp101627-0290,IMD200,2026-12-03,u-cmp101627,57.801,503,11,,,sell-unavailable
+291,cmp101627-0291,IMD300,2026-12-04,u-cmp101627,58.0,503,10,,,sell-unavailable
+292,cmp101627-0292,IMD100,2026-12-05,u-cmp101627,58.2,503,149,,,sell-unavailable
+293,cmp101627-0293,IMD200,2026-12-06,u-cmp101627,58.401,503,7,,,sell-unavailable
+294,cmp101627-0294,IMD300,2026-12-07,u-cmp101627,58.601,503,8,,,sell-unavailable
+295,cmp101627-0295,IMD100,2026-12-01,u-cmp101627,58.801,503,7,,,sell-unavailable
+296,cmp101627-0296,IMD200,2026-12-02,u-cmp101627,59.001,503,7,,,sell-unavailable
+297,cmp101627-0297,IMD300,2026-12-03,u-cmp101627,59.201,503,7,,,sell-unavailable
+298,cmp101627-0298,IMD100,2026-12-04,u-cmp101627,59.401,503,7,,,sell-unavailable
+299,cmp101627-0299,IMD200,2026-12-05,u-cmp101627,59.6,503,4,,,sell-unavailable
+300,cmp101627-0300,IMD300,2026-12-06,u-cmp101627,59.801,503,9,,,sell-unavailable
