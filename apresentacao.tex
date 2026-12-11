@@ -1,0 +1,963 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{lmodern}
+\usepackage{booktabs}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,calc}
+
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+\setbeamercolor{structure}{fg=blue!55!black}
+\setbeamerfont{frametitle}{size=\large}
+
+\newcommand{\pend}[1]{{\color{red}\textbf{[PENDENTE: #1]}}}
+\newcommand{\cd}[1]{\texttt{#1}}
+\newcommand{\ft}{\textbf{FT}}
+\newcommand{\bs}{\textbf{BASE}}
+
+\lstset{
+  language=Python, basicstyle=\ttfamily\tiny, numbers=left,
+  numberstyle=\tiny\color{gray}, frame=single, columns=fullflexible,
+  keepspaces=true, showstringspaces=false, breaklines=true,
+  keywordstyle=\color{blue!70!black}\bfseries, commentstyle=\color{gray},
+  stringstyle=\color{green!40!black}, extendedchars=true,
+  literate={á}{{\'a}}1 {à}{{\`a}}1 {ã}{{\~a}}1 {â}{{\^a}}1
+           {é}{{\'e}}1 {ê}{{\^e}}1 {í}{{\'{\i}}}1 {ó}{{\'o}}1
+           {ô}{{\^o}}1 {õ}{{\~o}}1 {ú}{{\'u}}1 {ç}{{\c c}}1
+           {Á}{{\'A}}1 {É}{{\'E}}1 {Ç}{{\c C}}1 {Ã}{{\~A}}1
+}
+
+\title{IMDTravel · Parte 3}
+\subtitle{Mecanismos de tolerância a falhas e evidências: BASELINE $\times$ FAULT-TOLERANT}
+\author{João Vitor Matos de Souza \and Tanhleno Teixeira de Sousa}
+\institute{DIM0534 · UFRN · 2026.2}
+\date{Dezembro de 2026}
+
+\begin{document}
+
+% ===================================================== 1
+\begin{frame}
+\titlepage
+\end{frame}
+
+% ===================================================== 2
+\begin{frame}{Os mecanismos e o que cada um garante}
+\scriptsize
+\begin{tabular}{@{}l p{4.6cm} p{4.3cm} l@{}}
+\toprule
+& \textbf{Mecanismo} & \textbf{Padrões (HANMER)} & \textbf{Prop.} \\
+\midrule
+M1 & Orçamento de prazo e descarte na borda & Acknowledgement (17), Shed Work at Periphery (52) & P1 \\
+M2 & Validação na fronteira & Error Containment Barrier (13), Complete Parameter Checking (14) & P2, P4 \\
+M3 & Caches de preço e taxa com idade máxima & Data Reset (41), Marked Data (56) & P6, P2 \\
+M4 & Retentativa limitada (2 / 0 / recuo) & Limit Retries (35) & P3, P5, P6 \\
+M5 & Idempotência e estado em SQLite & Checkpoint (37), What to Save (38), Remote Storage (39) & P3, P4 \\
+M6 & Resposta honesta e tratamento uniforme & Marked Data (56), Final Handling (50), Error Handler (30) & P4 \\
+M7 & Bônus assíncrono com fila e vigilância & 13, Deferrable Work (43), Queue for Resources (46), 37--39, Protective Automatic Controls (48), Watchdog (18), Restart (31) & P5 \\
+M8 & Disjuntor por dependência & Leaky Bucket Counter (27), Riding Over Transients (26), Realistic Threshold (19), Quarantine (28), Reassess Overload Decision (44) & P7, P1, P6 \\
+M9 & Controle de admissão & Protective Automatic Controls (48), Shed Load (49), Queue for Resources (46) com fila zero & P7, P1 \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+% ===================================================== 3
+\begin{frame}{Visão de conjunto: o caminho de uma compra}
+\centering
+\begin{tikzpicture}[
+  st/.style={draw, rounded corners, fill=blue!6, align=center, font=\tiny,
+             text width=1.32cm, minimum height=1.3cm},
+  ar/.style={-{Stealth}, thick}]
+\node[st] (a) {\textbf{Admissão}\\M9};
+\node[st, right=2mm of a] (b) {\textbf{Idempotência}\\M5};
+\node[st, right=2mm of b] (c) {\textbf{GET /flight}\\M8 M1 M2 M3};
+\node[st, right=2mm of c] (d) {\textbf{GET /convert}\\M8 M4 M1 M2 M3};
+\node[st, right=2mm of d] (e) {\textbf{Portão}\\M1 M8 M7 M5};
+\node[st, right=2mm of e] (f) {\textbf{POST /sell}\\M8 M4(0) M1 M5 M6};
+\node[st, right=2mm of f] (g) {\textbf{POST /bonus}\\M8 M1 M7};
+\node[st, right=2mm of g, fill=green!8] (h) {\textbf{Resposta}\\M6};
+\foreach \x/\y in {a/b,b/c,c/d,d/e,e/f,f/g,g/h} \draw[ar] (\x) -- (\y);
+\draw[ar, red!60!black] ([yshift=-4mm]b.south west) -- node[below, font=\tiny]
+  {M1: prazo interno de 4500 ms, criado em \cd{comprar()}} ([yshift=-4mm]h.south east);
+\node[st, below=9mm of g, fill=orange!10] (w) {\textbf{BonusWorker}\\M7 (fila SQLite)};
+\draw[ar, dashed] (g) -- (w);
+\end{tikzpicture}
+
+\vspace{2mm}
+\footnotesize
+\begin{itemize}
+\item M8 envolve as 4 chamadas externas; aberto, a chamada nem sai.
+\item M2 barra o dado antes do cache (M3), da venda e de \cd{/sales}.
+\item M6 transforma qualquer desfecho em 201, 200 \cd{unknown} ou 503 \cd{not-sold}.
+\end{itemize}
+\end{frame}
+
+% ===================================================== M1
+\begin{frame}{M1 · Orçamento de prazo e descarte na borda}
+\footnotesize
+\textbf{Padrão:} Acknowledgement (17) e Shed Work at Periphery (52, por aproximação: descarta por falta de tempo).
+\textbf{Falha:} Tempo (\cd{/flight}), Omissão (\cd{/sell}), dependência pausada. \textbf{Garante:} P1.
+\begin{columns}[T]
+\column{.45\textwidth}
+\begin{itemize}
+\item \textbf{Detecta:} \cd{Prazo} nasce na 1ª instrução de \cd{comprar()} (\cd{compra.py:91}); cada chamada recebe $\min(\text{nominal}, \text{restante} - \text{reserva})$; antes do \cd{/sell}, \cd{cabe(SELL\_MIN\_START\_MS)}.
+\item \textbf{Age:} sem orçamento a chamada não sai: cache, 503 \cd{no-time} ou bônus na fila (\cd{sem\_tempo}). Timeout de rede: falha segura (\cd{/flight}, \cd{/convert}) ou incerto (\cd{/sell}, \cd{/bonus}).
+\item \textbf{Volta:} cada compra cria o seu \cd{Prazo}; nada a restaurar.
+\end{itemize}
+\column{.53\textwidth}
+\scriptsize
+\begin{tabular}{@{}l r p{2.9cm}@{}}
+\toprule
+Variável & Valor & Justificativa \\
+\midrule
+\cd{DEADLINE\_MS} & 5000 & P1 \\
+\cd{DEADLINE\_MARGIN\_MS} & 500 & folga fora das chamadas: 4500 internos \\
+\cd{FLIGHT\_TIMEOUT\_MS} & 1000 & máx. medido 105 ms; cache frio $\approx$ 2000 (4500 $-$ 2500) \\
+\cd{CONVERT\_TIMEOUT\_MS} & 500 & máx. medido 83 ms \\
+\cd{SELL\_TIMEOUT\_MS} & 2000 & máx. medido 951 ms (2,1$\times$) \\
+\cd{SELL\_MIN\_START\_MS} & 1000 & teto observado do \cd{/sell} \\
+\cd{BONUS\_INLINE\_TIMEOUT\_MS} & 800 & máx. medido 62 ms \\
+\bottomrule
+\end{tabular}
+\end{columns}
+\end{frame}
+
+\begin{frame}[fragile]{M1 · Código e limitações}
+\begin{columns}[T]
+\column{.5\textwidth}
+\scriptsize \cd{imdtravel/app/prazo.py:33--45}
+\begin{lstlisting}[firstnumber=33]
+    def cabe(self, minimo_ms: float) -> bool:
+        return self.restante_ms() >= minimo_ms
+
+    def timeout_ms(
+        self,
+        nominal_ms: float,
+        reserva_ms: float = 0,
+        minimo_ms: float = 1,
+    ) -> float | None:
+        candidato = min(nominal_ms, self.restante_ms() - reserva_ms)
+        if candidato < minimo_ms:
+            return None
+        return float(candidato)
+\end{lstlisting}
+\scriptsize Uso: \cd{compra.py:90--116, 142--151, 190--194, 214--217, 322--326}.
+\column{.48\textwidth}
+\footnotesize \textbf{Limitações}
+\begin{itemize}
+\item O \cd{Prazo} começa em \cd{comprar()}, \textbf{não} na chegada da requisição: o tempo desde \cd{g.inicio\_s} (\cd{instrumentacao.py:68}) só é coberto pela margem de 500 ms.
+\item Timeout do \cd{requests} é por fase, não total: bytes gotejando devagar escapam.
+\item Espera por bloqueio do SQLite (\cd{timeout=5.0}, \cd{estado.py:143, 151}) fica fora do \cd{Prazo}.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+% ===================================================== M2
+\begin{frame}{M2 · Validação na fronteira e classificação tipada}
+\footnotesize
+\textbf{Padrão:} Error Containment Barrier (13) e Complete Parameter Checking (14).
+\textbf{Falha:} Resposta (\cd{/convert}) e JSON/HTTP malformado em qualquer dependência. \textbf{Garante:} P2; apoia P4.
+\begin{columns}[T]
+\column{.55\textwidth}
+\begin{itemize}
+\item \textbf{Detecta:} status HTTP; JSON com \cd{parse\_float=Decimal} e rejeição de \cd{NaN}/\cd{Infinity}; recusa booleanos; faixa \cd{[RATE\_MIN, RATE\_MAX]}; preço $> 0$; \cd{InvalidOperation} no valor em BRL.
+\item \textbf{Age:} converte em \cd{Resultado} \cd{falha\_segura} (\cd{taxa\_invalida}, \cd{resposta\_invalida}, \cd{status\_N}); \cd{/sell} 201 sem \cd{transactionId} vira \cd{incerto}. O dado é barrado antes do cache, da venda e de \cd{/sales}.
+\item \textbf{Volta:} sem estado; a próxima resposta válida é \cd{ok}.
+\end{itemize}
+\column{.43\textwidth}
+\scriptsize
+\begin{tabular}{@{}l r p{2.2cm}@{}}
+\toprule
+Variável & Valor & Justificativa \\
+\midrule
+\cd{RATE\_MIN} & 5.0 & \cd{EXCHANGE\_MIN} do contrato \\
+\cd{RATE\_MAX} & 6.0 & \cd{EXCHANGE\_MAX} do contrato \\
+\bottomrule
+\end{tabular}
+\end{columns}
+\end{frame}
+
+\begin{frame}[fragile]{M2 · Código e limitações}
+\begin{columns}[T]
+\column{.52\textwidth}
+\scriptsize \cd{imdtravel/app/clientes.py:47--61} (\cd{interpretar\_taxa})
+\begin{lstlisting}[firstnumber=47]
+        rate_bruto = dados["rate"]
+        if isinstance(rate_bruto, bool) or not isinstance(rate_bruto, (int, Decimal)):
+            return None
+
+        rate = Decimal(rate_bruto) if isinstance(rate_bruto, int) else rate_bruto
+        if not rate.is_finite():
+            return None
+        if rate < rate_min or rate > rate_max:
+            return None
+
+        as_of = dados["asOf"]
+        if not isinstance(as_of, str) or not as_of.strip():
+            return None
+
+        return rate, as_of
+\end{lstlisting}
+\column{.46\textwidth}
+\footnotesize \textbf{Limitações}
+\begin{itemize}
+\item Taxa falsa \textbf{dentro} de [5,0; 6,0] passa.
+\item Preço sem teto prévio (\cd{clientes.py:84--104}): valor fora de escala só é barrado pelo \cd{InvalidOperation} (\cd{compra.py:178--186}).
+\item Se \cd{EXCHANGE\_MIN/MAX} mudarem sem ajustar \cd{RATE\_*}, taxas válidas são recusadas ou inválidas aceitas.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+% ===================================================== M3
+\begin{frame}{M3 · Caches de preço e taxa com idade máxima}
+\footnotesize
+\textbf{Padrão:} Data Reset (41) e Marked Data (56), por aproximação.
+\textbf{Falha:} Tempo (\cd{/flight}), Resposta (\cd{/convert}), disjuntor aberto. \textbf{Garante:} P6; P2 (só guarda dado validado).
+\begin{columns}[T]
+\column{.55\textwidth}
+\begin{itemize}
+\item \textbf{Detecta:} a dependência é consultada primeiro; se falha ou o disjuntor está aberto, \cd{CACHE\_*.obter} confere \cd{idade\_s <= idade\_max\_s} (relógio monotônico).
+\item \textbf{Age:} dentro da idade, usa o valor e marca \cd{price-from-cache} / \cd{rate-from-cache}, mantendo o \cd{rateAsOf} original; frio ou vencido, 503 \cd{price-unavailable} / \cd{rate-unavailable} antes de vender.
+\item \textbf{Volta:} toda resposta \cd{ok} regrava o cache (\cd{compra.py:123, 160}).
+\end{itemize}
+\column{.43\textwidth}
+\scriptsize
+\begin{tabular}{@{}l r p{1.75cm}@{}}
+\toprule
+Variável & Valor & Justificativa \\
+\midrule
+\cd{PRICE\_CACHE\_MAX\_AGE\_S} & 3600 & preço de (voo, dia) é determinístico; P6 exige idade declarada \\
+\cd{RATE\_CACHE\_MAX\_AGE\_S} & 60 & $\le$ 0,3\% a cada 10 s: $\approx$ 1,8\% em 60 s \\
+\bottomrule
+\end{tabular}
+\end{columns}
+\end{frame}
+
+\begin{frame}[fragile]{M3 · Código e limitações}
+\begin{columns}[T]
+\column{.52\textwidth}
+\scriptsize \cd{imdtravel/app/caches.py:26--38}
+\begin{lstlisting}[firstnumber=26]
+        with self._lock:
+            self._entradas[chave] = (valor, as_of, self._relogio())
+
+    def _obter(self, chave: object, idade_max_s: float) -> Entrada | None:
+        with self._lock:
+            registro = self._entradas.get(chave)
+            if registro is None:
+                return None
+            valor, as_of, gravado_em_s = registro
+            idade_s = max(0.0, self._relogio() - gravado_em_s)
+            if idade_s > idade_max_s:
+                return None
+            return Entrada(valor=valor, as_of=as_of, idade_s=idade_s)
+\end{lstlisting}
+\scriptsize Uso: \cd{compra.py:101--131, 160--176}.
+\column{.46\textwidth}
+\footnotesize \textbf{Limitações}
+\begin{itemize}
+\item Só em memória: frio após reiniciar o IMDTravel (503 honesto).
+\item Chave por (voo, dia): um par nunca vendido não tem preço guardado.
+\item Desvio cambial de até $\approx$ 1,8\% dentro dos 60 s.
+\item Se o Exchange variar mais rápido, os tetos ficam frouxos.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+% ===================================================== M4
+\begin{frame}{M4 · Retentativa limitada: 2 no \cd{/convert}, 0 no \cd{/sell}, recuo no bônus}
+\footnotesize
+\textbf{Padrão:} Limit Retries (35).
+\textbf{Falha:} Resposta (sorteada por requisição), Omissão (repetir venderia 2 assentos), Crash (não martelar o Fidelity). \textbf{Garante:} P3, P5, P6.
+\begin{columns}[T]
+\column{.53\textwidth}
+\begin{itemize}
+\item \textbf{Detecta:} \cd{/convert} com \cd{tipo != "ok"}, disjuntor fechado e orçamento; no worker, falha em \cd{/points} ou \cd{/bonus}.
+\item \textbf{Age:} \cd{/convert} espera \cd{RETRY\_BACKOFF\_MS} + U(0, \cd{RETRY\_JITTER\_MS}) e tenta mais uma vez só se sobrar o \cd{SELL\_TIMEOUT\_MS}; \cd{/sell} \textbf{nunca} é repetido; worker reagenda $\min(\text{MAX}, \text{INITIAL}\cdot 2^n)$ + U(0, INITIAL).
+\item \textbf{Volta:} cada compra começa em tentativa 0; o worker marca \cd{CREDITADO}.
+\end{itemize}
+\column{.45\textwidth}
+\scriptsize
+\begin{tabular}{@{}l r p{1.65cm}@{}}
+\toprule
+Variável & Valor & Justificativa \\
+\midrule
+\cd{CONVERT\_MAX\_ATTEMPTS} & 2 & mais gastaria o prazo do \cd{/sell} \\
+\cd{RETRY\_BACKOFF\_MS} & 100 & prazo total de 5 s \\
+\cd{RETRY\_JITTER\_MS} & 50 & evita tentativas sincronizadas \\
+\cd{BONUS\_BACKOFF\_INITIAL\_MS} & 500 & não martelar o Fidelity \\
+\cd{BONUS\_BACKOFF\_MAX\_MS} & 10000 & janela de crash do \cd{cenario.sh} \\
+\bottomrule
+\end{tabular}
+\end{columns}
+\end{frame}
+
+\begin{frame}[fragile]{M4 · Código e limitações}
+\begin{columns}[T]
+\column{.52\textwidth}
+\scriptsize \cd{imdtravel/app/compra.py:137--151}
+\begin{lstlisting}[firstnumber=137]
+    for tentativa in range(CONFIG.convert_max_attempts):
+        if tentativa > 0:
+            espera_ms = float(CONFIG.retry_backoff_ms) + _aleatorio_ms(
+                float(CONFIG.retry_jitter_ms)
+            )
+            if prazo.restante_ms() - espera_ms - CONFIG.sell_timeout_ms < 1:
+                break
+            _dormir_ms(espera_ms)
+
+        t_taxa = prazo.timeout_ms(
+            CONFIG.convert_timeout_ms,
+            reserva_ms=CONFIG.sell_timeout_ms,
+        )
+        if t_taxa is None:
+            break
+\end{lstlisting}
+\scriptsize \cd{/sell}: \cd{clientes.py:295--360} (uma chamada, sem laço). Worker: \cd{bonus\_worker.py:18--26, 106--130}.
+\column{.46\textwidth}
+\footnotesize \textbf{Limitações}
+\begin{itemize}
+\item Falha contínua no \cd{/convert}: a 2ª tentativa também falha; só o cache resolve.
+\item Worker sem limite de tentativas (intervalo máx. 10 s + jitter).
+\item 1º reagendamento feito na compra é sem jitter (\cd{compra.py:360}).
+\end{itemize}
+\end{columns}
+\end{frame}
+
+% ===================================================== M5
+\begin{frame}{M5 · Idempotência e estado da compra em SQLite}
+\footnotesize
+\textbf{Padrão:} Checkpoint (37), What to Save (38), Remote Storage (39); a chave de idempotência não tem padrão numerado.
+\textbf{Falha:} Omissão no \cd{/sell} seguida de repetição; queda do processo durante a venda. \textbf{Garante:} P3; apoia P4.
+\begin{columns}[T]
+\column{.55\textwidth}
+\begin{itemize}
+\item \textbf{Detecta:} busca pela chave \cd{(cid, flight, day, user)} (\cd{compra.py:94}); \cd{UNIQUE} no \cd{INSERT} com \cd{BEGIN IMMEDIATE}; na subida, linhas em \cd{SELLING}.
+\item \textbf{Age:} compra terminada devolve o status e o corpo guardados sem chamar dependências; \cd{SELLING} dá 503 \cd{purchase-in-progress}; nada vendido apaga a linha; órfã \cd{SELLING} vira \cd{UNCERTAIN} (200 \cd{unknown}).
+\item \textbf{Volta:} \cd{cid} novo, linha nova, fluxo normal.
+\end{itemize}
+\column{.43\textwidth}
+\scriptsize
+\begin{tabular}{@{}l p{1.45cm} p{1.45cm}@{}}
+\toprule
+Variável & Valor & Justificativa \\
+\midrule
+\cd{DB\_PATH} & \cd{/data/ imdtravel.db} & volume \cd{sales-data}: sobrevive ao reinício \\
+\cd{DEADLINE\_MS} & 5000 & lease inicial do bônus: 5 s + 1 s \\
+\bottomrule
+\end{tabular}
+\vspace{1mm}
+
+Estados: \cd{SELLING}, \cd{SOLD}, \cd{UNCERTAIN}, \cd{NOT\_SOLD}.
+\end{columns}
+\end{frame}
+
+\begin{frame}[fragile]{M5 · Código e limitações}
+\begin{columns}[T]
+\column{.52\textwidth}
+\scriptsize \cd{imdtravel/app/estado.py:182--196} (\cd{iniciar\_compra})
+\begin{lstlisting}[firstnumber=182]
+        with contextlib.closing(self._conectar()) as conn:
+            conn.execute("BEGIN IMMEDIATE")
+            try:
+                conn.execute(
+                    """
+                    INSERT INTO compras (
+                        cid, flight, day, user, estado,
+                        bonus_estado, bonus_tentativas, criado_em, atualizado_em
+                    )
+                    VALUES (?, ?, ?, ?, 'SELLING', 'NA', 0, ?, ?)
+                    """,
+                    (cid, flight, day, user, agora, agora),
+                )
+                conn.execute("COMMIT")
+                return True, None
+\end{lstlisting}
+\scriptsize Órfãs: \cd{estado.py:501--541}; resposta guardada: \cd{compra.py:47--55}.
+\column{.46\textwidth}
+\footnotesize \textbf{Limitações}
+\begin{itemize}
+\item Sem \cd{X-Correlation-Id}: UUID novo, não idempotente.
+\item Mesmo \cd{cid} com outro voo, dia ou usuário é outra compra.
+\item \cd{docker compose down -v} apaga o histórico.
+\item Queda entre \cd{concluir\_vendida} e \cd{vendas.registrar} não é reconciliada em \cd{/sales}.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+% ===================================================== M6
+\begin{frame}{M6 · Resposta honesta e tratamento uniforme de erros}
+\footnotesize
+\textbf{Padrão:} Marked Data (56), Final Handling (50), Error Handler (30).
+\textbf{Falha:} as quatro, mais falhas internas e de SQLite. \textbf{Garante:} P4; apoia P6.
+\begin{columns}[T]
+\column{.55\textwidth}
+\begin{itemize}
+\item \textbf{Detecta:} \cd{degradations} acumuladas; desfecho do \cd{/sell} classificado em \cd{ok}, \cd{definitivo}, \cd{falha\_segura}, \cd{incerto}; \cd{try/finally} no \cd{/sell}; \cd{errorhandler} global.
+\item \textbf{Age:} 201 com \cd{degraded}/\cd{degradations}; 200 \cd{outcome:"unknown"} sem \cd{transactionId} nem valores; 503 \cd{outcome:"not-sold"} com \cd{Retry-After}; 500 só para exceção inesperada.
+\item \textbf{Volta:} sem degradação, 201 com os campos normais.
+\end{itemize}
+\column{.43\textwidth}
+\scriptsize
+\begin{tabular}{@{}l r l@{}}
+\toprule
+Variável & Valor & Justificativa \\
+\midrule
+\cd{RETRY\_AFTER\_S} & 1 & cliente não repete na hora \\
+\bottomrule
+\end{tabular}
+\vspace{2mm}
+
+\textbf{Valores de \cd{degradations}:} \cd{price-from-cache}, \cd{rate-from-cache}, \cd{bonus-deferred}, \cd{sale-unconfirmed}.
+\end{columns}
+\end{frame}
+
+\begin{frame}[fragile]{M6 · Código e limitações}
+\begin{columns}[T]
+\column{.52\textwidth}
+\scriptsize \cd{imdtravel/app/compra.py:301--310}
+\begin{lstlisting}[firstnumber=301]
+        elif res_venda.tipo == "falha_segura":
+            _tentar_liberar(cid, flight, day, user)
+            concluida = True
+            return 503, recusa_503("sell-unavailable", cid)
+        else:
+            corpo_incerto = corpo_202(cid, flight, day, user, degradations)
+            _tentar_concluir_incerta(cid, flight, day, user, corpo_incerto)
+            concluida = True
+            log("venda.incerta", cid=cid, motivo=res_venda.motivo)
+            return STATUS_VENDA_INCERTA, corpo_incerto
+\end{lstlisting}
+\scriptsize \cd{STATUS\_VENDA\_INCERTA = 200} (\cd{resposta.py:8--9}); \cd{corpo\_202} é nome histórico.
+\column{.46\textwidth}
+\footnotesize \textbf{Limitações}
+\begin{itemize}
+\item Cliente que trate todo 2xx como sucesso lê o 200 \cd{unknown} como venda.
+\item Sem reconciliação posterior: o AirlinesHub não tem consulta de venda nem chave de idempotência.
+\item Exceção inesperada dentro do \cd{try} do \cd{/sell}: grava \cd{UNCERTAIN}, mas responde 500.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+% ===================================================== M7
+\begin{frame}{M7 · Bônus assíncrono: fila persistente, reconciliação e vigilância}
+\footnotesize
+\textbf{Padrão:} 13, Deferrable Work (43), Queue for Resources (46), 37--39, Protective Automatic Controls (48); vigilância: Watchdog (18), Restart (31).
+\textbf{Falha:} Crash (\cd{/bonus}). \textbf{Garante:} P5; apoia P4.
+\begin{columns}[T]
+\column{.55\textwidth}
+\begin{itemize}
+\item \textbf{Detecta:} a venda \cd{SOLD} já nasce com bônus \cd{PENDENTE}; a tentativa na hora falha, não tem tempo ou encontra o disjuntor aberto.
+\item \textbf{Age:} 201 com \cd{bonus-deferred}; o worker consulta \cd{GET /points}: \cd{cid} presente, marca creditado; ausente, envia \cd{POST /bonus}; falha, recuo (M4). Fila cheia: 503 \cd{overloaded} antes de vender.
+\item \textbf{Volta:} o worker drena os pendentes quando o Fidelity volta.
+\item \textbf{Vigilância:} \cd{/health} reinicia a thread do worker se ela morreu; \cd{restart: unless-stopped} só age se o processo terminar.
+\end{itemize}
+\column{.43\textwidth}
+\scriptsize
+\begin{tabular}{@{}l r p{1.35cm}@{}}
+\toprule
+Variável & Valor & Justificativa \\
+\midrule
+\cd{BONUS\_INLINE\_TIMEOUT\_MS} & 800 & máx. medido 62 ms \\
+\cd{BONUS\_QUEUE\_MAX} & 1000 & limite explícito da fila \\
+\cd{BONUS\_BACKOFF\_INITIAL\_MS} & 500 & ver M4 \\
+\cd{BONUS\_BACKOFF\_MAX\_MS} & 10000 & ver M4 \\
+\cd{BONUS\_WORKER\_TIMEOUT\_MS} & 2000 & só protege a thread \\
+\bottomrule
+\end{tabular}
+\end{columns}
+\end{frame}
+
+\begin{frame}[fragile]{M7 · Código e limitações}
+\begin{columns}[T]
+\column{.5\textwidth}
+\scriptsize \cd{imdtravel/app/bonus\_worker.py:67--78}
+\begin{lstlisting}[firstnumber=67]
+        if res_pontos.tipo == "ok" and res_pontos.dados is not None:
+            cids = res_pontos.dados["cids"]
+            assert isinstance(cids, frozenset)
+            if pendente.cid in cids:
+                self._estado.marcar_bonus_creditado(
+                    pendente.cid,
+                    pendente.flight,
+                    pendente.day,
+                    pendente.user,
+                )
+                log("bonus.reconciliado", cid=pendente.cid)
+                return True
+\end{lstlisting}
+\scriptsize \cd{docker-compose.yml:64}
+\begin{lstlisting}[language={},firstnumber=64]
+    restart: unless-stopped
+\end{lstlisting}
+\column{.48\textwidth}
+\scriptsize \textbf{Limitações}
+\begin{itemize}
+\item O \textbf{BonusWorker não passa pelo disjuntor} (\cd{bonus\_worker.py:62--85}): com o disjuntor \cd{bonus} aberto, segue tentando.
+\item \textbf{4xx em \cd{/bonus} é reagendado sem fim} (\cd{bonus.rejeitado}, \cd{bonus\_worker.py:100--130}).
+\item \textbf{Worker morto não reinicia o container}; o IMDTravel não tem \cd{healthcheck}, então a thread só volta quando alguém chama \cd{/health}.
+\item \cd{docker pause} no Fidelity pode creditar duas vezes.
+\item Mesmo \cd{cid} em duas compras do mesmo usuário perde o 2º bônus.
+\item Limite da fila aproximado (até \cd{MAX\_INFLIGHT} a mais).
+\end{itemize}
+\end{columns}
+\end{frame}
+
+% ===================================================== M8
+\begin{frame}{M8 · Disjuntor por dependência (balde furado, sonda única)}
+\footnotesize
+\textbf{Padrão:} Leaky Bucket Counter (27), Riding Over Transients (26), Realistic Threshold (19), Quarantine (28), Reassess Overload Decision (44).
+\textbf{Falha:} as quatro, quando persistentes. \textbf{Garante:} P7; apoia P1 e P6.
+\begin{columns}[T]
+\column{.5\textwidth}
+\begin{itemize}
+\item \textbf{Detecta:} \cd{falha\_segura}/\cd{incerto} soma 1 ao balde, que vaza continuamente; abre com nível $\ge$ limiar. \cd{ok} e \cd{definitivo} contam como sucesso.
+\item \textbf{Age:} aberto, a chamada não sai: \cd{/flight}/\cd{/convert} vão ao cache, \cd{/sell} dá 503 \cd{sell-unavailable} antes de gravar \cd{SELLING}, \cd{/bonus} (na compra) vai à fila.
+\item \textbf{Volta:} após \cd{BREAKER\_OPEN\_S}, meio-aberto libera \textbf{uma} sonda: sucesso fecha e zera; falha reabre.
+\end{itemize}
+\column{.48\textwidth}
+\centering
+\begin{tikzpicture}[font=\tiny, s/.style={draw, circle, minimum size=9mm, align=center}, ar/.style={-{Stealth}}]
+\node[s, fill=green!10] (f) {FECHADO};
+\node[s, fill=red!10, right=14mm of f] (a) {ABERTO};
+\node[s, fill=yellow!15, below=6mm of $(f)!.5!(a)$] (m) {MEIO\\ABERTO};
+\draw[ar] (f) -- node[above]{nível $\ge$ 2} (a);
+\draw[ar] (a) -- node[right]{10 s} (m);
+\draw[ar] (m) -- node[left]{sonda ok} (f);
+\draw[ar] (m.north east) to[bend left=10] node[below right]{falha} (a.south);
+\end{tikzpicture}
+\scriptsize
+\begin{tabular}{@{}l r p{2.4cm}@{}}
+\toprule
+\cd{BREAKER\_THRESHOLD} & 2 & na prática abre na 3ª falha em poucos s \\
+\cd{BREAKER\_LEAK\_PER\_S} & 0,1 & falhas espaçadas não somam \\
+\cd{BREAKER\_OPEN\_S} & 10 & janela típica do \cd{cenario.sh} \\
+\bottomrule
+\end{tabular}
+\end{columns}
+\end{frame}
+
+\begin{frame}[fragile]{M8 · Código e limitações}
+\begin{columns}[T]
+\column{.5\textwidth}
+\scriptsize \cd{imdtravel/app/disjuntor.py:83--95}
+\begin{lstlisting}[firstnumber=83]
+    def permite(self) -> bool:
+        with self._lock:
+            agora = self._relogio()
+            self._vazar(agora)
+            if self._estado == FECHADO:
+                return True
+            if self._estado == ABERTO:
+                if agora - self._aberto_em < self._aberto_s:
+                    return False
+                self._estado = MEIO_ABERTO
+                self._sonda_desde = agora
+                log("disjuntor.meio_aberto", alvo=self._nome)
+                return True
+\end{lstlisting}
+\scriptsize Uso: \cd{compra.py:117, 154, 162, 197--199, 221, 328--332}.
+\column{.48\textwidth}
+\footnotesize \textbf{Limitações}
+\begin{itemize}
+\item Estado em memória: recomeça fechado no reinício.
+\item A sonda do \cd{/sell} é uma compra real ($\le$ 1 assento ou 1 \cd{unknown}).
+\item 4xx no \cd{/bonus} conta como sucesso.
+\item Falhas mais espaçadas que 10 s nunca abrem.
+\item O BonusWorker fica fora do disjuntor (M7).
+\end{itemize}
+\end{columns}
+\end{frame}
+
+% ===================================================== M9
+\begin{frame}[fragile]{M9 · Controle de admissão (sem fila)}
+\footnotesize
+\textbf{Padrão:} Protective Automatic Controls (48), Shed Load (49), Queue for Resources (46) com fila zero.
+\textbf{Falha:} sobrecarga de \cd{POST /buyTicket}. \textbf{Garante:} P7; apoia P1.
+\begin{columns}[T]
+\column{.5\textwidth}
+\begin{itemize}
+\item \textbf{Detecta:} antes de ler o JSON (\cd{rotas.py:48}), um contador de compras em andamento, protegido por \cd{Lock}, é comparado ao limite.
+\item \textbf{Age:} sem vaga, recusa na hora, sem fila e sem espera: \cd{admissao.recusou} e 503 \cd{overloaded} com \cd{Retry-After}.
+\item \textbf{Volta:} \cd{finally: ADMISSAO.sair()} decrementa o contador (\cd{rotas.py:77--78}).
+\end{itemize}
+\scriptsize
+\begin{tabular}{@{}l r p{3.4cm}@{}}
+\toprule
+\cd{MAX\_INFLIGHT} & 50 & acima das 25 simultâneas do \cd{testes.sh} \\
+\cd{RETRY\_AFTER\_S} & 1 & ver M6 \\
+\bottomrule
+\end{tabular}\\[1mm]
+Valor em \cd{config.py:172} e \cd{docker-compose.yml:94}.
+
+\footnotesize \textbf{Limitações}
+\begin{itemize}
+\item Limite por processo; vários processos multiplicariam o limite.
+\item Não distingue repetição idempotente de compra nova.
+\item Mesmo 503 \cd{overloaded} da fila de bônus cheia.
+\end{itemize}
+\column{.48\textwidth}
+\scriptsize \cd{imdtravel/app/admissao.py:9--27}
+\begin{lstlisting}[firstnumber=9]
+class Admissao:
+    """Limite de requisições simultâneas, sem fila e sem espera."""
+
+    def __init__(self, limite: int) -> None:
+        self._limite = limite
+        self._em_andamento = 0
+        self._lock = threading.Lock()
+
+    def tentar_entrar(self) -> bool:
+        with self._lock:
+            if self._em_andamento < self._limite:
+                self._em_andamento += 1
+                return True
+            return False
+
+    def sair(self) -> None:
+        with self._lock:
+            if self._em_andamento > 0:
+                self._em_andamento -= 1
+\end{lstlisting}
+\end{columns}
+\end{frame}
+
+% ===================================================== Procedimento
+\begin{frame}[fragile]{Procedimento de execução}
+\footnotesize
+\begin{columns}[T]
+\column{.52\textwidth}
+\scriptsize
+\begin{itemize}
+\item \textbf{Script:} \cd{evidencias/comparar.py} (Python 3, sem dependências externas). Cria um \cd{git worktree} temporário para cada tag, sobe projetos Compose isolados na porta 18080, liga as 4 falhas ao mesmo tempo e coleta \cd{/sales}, \cd{/points}, o estoque dos 21 pares e os logs JSON. Trocar de versão não exige editar código.
+\item BASELINE = \cd{485d086}; FAULT-TOLERANT = \cd{cca2c4e}; \cd{IMAGE\_TAG=parte2}.
+\item 3 rodadas oficiais: 300 compras, \cd{INTERVALO=0.2} s, \cd{CATALOG\_SEATS=100}, \cd{ESPERA\_S=90}, \cd{CLIENTE\_TIMEOUT\_S=120.0}, prazo 5000 ms.
+\item \textbf{Estado limpo:} antes de cada versão, \cd{down -v --remove-orphans} e \cd{up -d --wait --force-recreate} (\cd{comparar.py:208--209}); no fim, \cd{down -v} (\cd{comparar.py:436}). Dependências recriadas, \cd{/sales} e SQLite vazios.
+\item \cd{GET /status} responde 404 na \ft: a evidência vem de \cd{log-imdtravel.jsonl}, \cd{/sales}, \cd{/points} e estoque.
+\item Máquina: Linux 7.0.0-42-generic x86\_64, 16 CPUs, 22,9 GiB; Python 3.12.3; Docker 29.1.3; Compose 2.40.3.
+\end{itemize}
+\column{.46\textwidth}
+\scriptsize
+\textbf{Falhas ligadas ao mesmo tempo (iguais nas duas versões)}\\[1mm]
+\begin{tabular}{@{}l l r r@{}}
+\toprule
+Falha & Endpoint & $p$ & TTL (s) \\
+\midrule
+Tempo & \cd{GET /flight} & 0,02 & 6 \\
+Omissão & \cd{POST /sell} & 0,02 & 4 \\
+Resposta & \cd{GET /convert} & 0,10 & 0 \\
+Crash & \cd{POST /bonus} & 0,04 & 4 \\
+\bottomrule
+\end{tabular}
+
+\vspace{2mm}
+\textbf{Comandos (raiz do repositório)}
+\begin{lstlisting}[language=bash,numbers=none,basicstyle=\ttfamily\tiny]
+# oficiais (3x) -> evidencias/comparacao/20261210-100436, -101031, -101627
+python3 evidencias/comparar.py
+# complementar: rajada -> evidencias/comparacao/20261210-102225
+INTERVALO=0 COMPRAS=150 python3 evidencias/comparar.py
+# complementar: órfãs -> evidencias/orfas/20261210-103502
+python3 evidencias/orfas.py
+# complementar: prazo -> evidencias/p1-prazo.txt
+./tests/parte2/p1-prazo.sh
+\end{lstlisting}
+\end{columns}
+\end{frame}
+
+% ===================================================== Tabela 1
+\begin{frame}{Comparação (1/2): respostas e tempos}
+\scriptsize
+\centering
+\begin{tabular}{@{}l rr rr rr@{}}
+\toprule
+& \multicolumn{2}{c}{Rodada 1} & \multicolumn{2}{c}{Rodada 2} & \multicolumn{2}{c}{Rodada 3} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Medida & \bs & \ft & \bs & \ft & \bs & \ft \\
+\midrule
+Compras tentadas & 300 & 300 & 300 & 300 & 300 & 300 \\
+Concluídas (201) & 137 & \textbf{165} & 127 & \textbf{205} & 97 & \textbf{104} \\
+200 \cd{unknown} & 0 & 24 & 0 & 24 & 0 & 38 \\
+500 & 163 & \textbf{0} & 173 & \textbf{0} & 203 & \textbf{0} \\
+503 & 0 & 111 & 0 & 71 & 0 & 158 \\
+409 / 502 / 504 / sem resposta$^{*}$ & 0 & 0 & 0 & 0 & 0 & 0 \\
+\midrule
+Tempo médio (ms) & 2248 & 630 & 1661 & 732 & 3091 & 532 \\
+p95 (ms) & 6628 & 2025 & 5277 & 2025 & 8288 & 2024 \\
+Máximo (ms) & 10075 & 3184 & 6918 & 3038 & 10089 & 2257 \\
+Acima do prazo (5000 ms) & 40 & \textbf{0} & 17 & \textbf{0} & 67 & \textbf{0} \\
+Concorrência máxima & 46 & 14 & 32 & 12 & 38 & 11 \\
+\bottomrule
+\end{tabular}
+
+\vspace{1mm}
+\tiny $^{*}$ Não listados no resumo; 201 + 200 + 500 + 503 = 300 em todas as colunas.
+\end{frame}
+
+% ===================================================== Tabela 2
+\begin{frame}{Comparação (2/2): integridade das vendas e bônus}
+\scriptsize
+\centering
+\begin{tabular}{@{}l rr rr rr@{}}
+\toprule
+& \multicolumn{2}{c}{Rodada 1} & \multicolumn{2}{c}{Rodada 2} & \multicolumn{2}{c}{Rodada 3} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Medida & \bs & \ft & \bs & \ft & \bs & \ft \\
+\midrule
+Vendas em \cd{/sales} & 137 & 165 & 127 & 205 & 97 & 104 \\
+Vendas com taxa inválida & 12 & \textbf{0} & 12 & \textbf{0} & 5 & \textbf{0} \\
+Assentos consumidos & 300 & 189 & 300 & 229 & 300 & 142 \\
+Assentos sem venda registrada & 163 & 24 & 173 & 24 & 203 & 38 \\
+\quad dos quais \cd{/sell} omitido & 89 & 24 & 82 & 24 & 141 & 38 \\
+\midrule
+Bônus devidos (\cd{/sales}) & 137 & 165 & 127 & 205 & 97 & 104 \\
+Bônus devidos (assentos) & 300 & 189 & 300 & 229 & 300 & 142 \\
+Bônus creditados (\cd{/points}) & 143 & \textbf{165} & 133 & \textbf{205} & 98 & \textbf{104} \\
+Compras 201 sem bônus & 0 & 0 & 0 & 0 & 0 & 0 \\
+Créditos sem 201 & 6 & 0 & 6 & 0 & 1 & 0 \\
+Créditos duplicados & 0 & 0 & 0 & 0 & 0 & 0 \\
+\bottomrule
+\end{tabular}
+
+\vspace{1mm}
+\footnotesize Na \ft, todo assento sem venda registrada corresponde a um 200 \cd{unknown} declarado (24, 24, 38).
+\end{frame}
+
+% ===================================================== Falhas injetadas
+\begin{frame}{Falhas efetivamente injetadas em cada execução}
+\footnotesize
+\centering
+\begin{tabular}{@{}l rr rr rr@{}}
+\toprule
+& \multicolumn{2}{c}{Rodada 1} & \multicolumn{2}{c}{Rodada 2} & \multicolumn{2}{c}{Rodada 3} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Falha & \bs & \ft & \bs & \ft & \bs & \ft \\
+\midrule
+Tempo \cd{/flight} & 90 & 31 & 61 & 35 & 134 & 16 \\
+Omissão \cd{/sell} & 89 & 24 & 82 & 24 & 141 & 38 \\
+Resposta \cd{/convert} & 32 & 12 & 33 & 12 & 27 & 12 \\
+Crash \cd{/bonus} & 5 & 3 & 6 & 11 & 3 & 6 \\
+\bottomrule
+\end{tabular}
+
+\vspace{3mm}
+\begin{itemize}
+\item As quatro falhas ocorreram várias vezes nas duas versões, com os mesmos $p$ e TTL.
+\item As contagens diferem porque a \ft{} faz menos chamadas: com o disjuntor aberto (M8) a chamada não sai, e janelas de Tempo e Omissão atingem menos requisições.
+\end{itemize}
+\end{frame}
+
+% ===================================================== Mecanismos em ação
+\begin{frame}{Os mecanismos em ação: eventos no log da \ft}
+\scriptsize
+\centering
+\begin{tabular}{@{}l l rrr@{}}
+\toprule
+Mec. & Evento (\cd{log-imdtravel.jsonl}) & R1 & R2 & R3 \\
+\midrule
+M3, M6, M7 & \cd{compra.degradada} (todas as degradações) & 123 & 203 & 103 \\
+M1, M4, M6 & \cd{venda.incerta} (timeout / conexão interrompida) & 24 (20/4) & 24 (22/2) & 38 (30/8) \\
+M7 & \cd{bonus.adiado} (inclui reagendamentos do worker) & 88 & 697 & 318 \\
+M7 & \cd{bonus.escalonado} & -- & 109 & 11 \\
+M7 & \cd{bonus.creditado} (worker) & 32 & 183 & 92 \\
+\midrule
+M8 & \cd{disjuntor.abriu} (flight/convert/sell/bonus) & 4/4/2/1 & 4/4/2/4 & 2/4/3/3 \\
+M8 & \cd{disjuntor.meio\_aberto} & 3/3/2/-- & 3/4/1/3 & 2/3/2/2 \\
+M8 & \cd{disjuntor.fechou} & 3/3/2/-- & 3/4/1/1 & 2/3/2/1 \\
+M8 & \cd{disjuntor.recusou} & 171/160/111/29 & 161/197/53/175 & 100/162/158/85 \\
+\bottomrule
+\end{tabular}
+
+\vspace{1mm}
+\tiny ``--'': não consta no resumo. Trechos de log com \cd{cid} nos três frames seguintes.
+\end{frame}
+
+% ===================================================== Trechos de log 1
+\begin{frame}[fragile]{Trechos de log da \ft{} (1/3): orçamento de prazo e caches · rodada 2}
+\lstset{language={},numbers=none,frame=none,basicstyle=\ttfamily\tiny,
+  backgroundcolor=\color{gray!8},aboveskip=1pt,belowskip=5pt,breaklines=true}
+\scriptsize
+\textbf{M1 · timeout dinâmico.} Sem cache de preço, o nominal é \cd{DEADLINE\_MS} (\cd{compra.py:103--108}) e \cd{prazo.py:42} calcula $\min(\text{nominal}, \text{restante} - 2500) \approx 2{,}0$ s: \cd{/flight} cortado em 2003,4 ms, resposta 503 em 2004,14 ms.
+\begin{lstlisting}
+{"ts": "2026-12-10T13:13:47.760Z", "svc": "imdtravel", "cid": "cmp101031-0016", "event": "dependencia.falha", "ms": 2003.4, "alvo": "airlineshub", "path": "/flight", "erro": "HTTPConnectionPool(host='airlineshub', port=8080): Read timed out. (read timeout=1.999694026002544)", "tipo": "falha_segura", "motivo": "timeout"}
+\end{lstlisting}
+\textbf{M3 · cache de preço.} Com cache quente, \cd{/flight} é cortado no teto \cd{FLIGHT\_TIMEOUT\_MS} = 1000 ms e a compra conclui 201 com o preço do cache.
+\begin{lstlisting}
+{"ts": "2026-12-10T13:13:48.516Z", "svc": "imdtravel", "cid": "cmp101031-0022", "event": "compra.degradada", "ms": 0, "degradations": ["price-from-cache", "bonus-deferred"]}
+\end{lstlisting}
+\textbf{M3 + M8 + M6 · degradação combinada.} Timeout no \cd{/flight} e disjuntor aberto no \cd{/convert} e no \cd{/bonus}: 201 com as três degradações declaradas.
+\begin{lstlisting}
+{"ts": "2026-12-10T13:13:49.694Z", "svc": "imdtravel", "cid": "cmp101031-0027", "event": "compra.degradada", "ms": 0, "degradations": ["price-from-cache", "rate-from-cache", "bonus-deferred"]}
+\end{lstlisting}
+\end{frame}
+
+% ===================================================== Trechos de log 2
+\begin{frame}[fragile]{Trechos de log da \ft{} (2/3): validação, venda incerta, órfãs}
+\lstset{language={},numbers=none,frame=none,basicstyle=\ttfamily\tiny,
+  backgroundcolor=\color{gray!8},aboveskip=1pt,belowskip=5pt,breaklines=true}
+\scriptsize
+\textbf{M2 + M4 · taxa corrompida barrada; a 2ª tentativa, 107 ms depois, retorna \cd{ok}} (rodada 2)
+\begin{lstlisting}
+{"ts": "2026-12-10T13:13:48.376Z", "svc": "imdtravel", "cid": "cmp101031-0024", "event": "dependencia.resposta", "ms": 16.88, "alvo": "exchange", "path": "/convert", "status": 200, "tipo": "falha_segura", "motivo": "taxa_invalida"}
+\end{lstlisting}
+\textbf{M4 (limite zero) + M5 + M6 · venda incerta.} Timeout de 2,0 s ou conexão interrompida no \cd{/sell} grava \cd{UNCERTAIN} e responde 200 \cd{unknown}, sem repetir a venda (ex.: \cd{cmp101031-0081}, \cd{cmp101031-0092}).
+\begin{lstlisting}
+{"ts": "2026-12-10T13:14:00.779Z", "svc": "imdtravel", "cid": "cmp101031-0081", "event": "venda.incerta", "ms": 0, "motivo": "timeout"}
+\end{lstlisting}
+\textbf{M5 · órfã recuperada e repetição idempotente} (complementar, \cd{orfas.py}). Após \cd{kill} com a venda em voo e \cd{start}, a repetição devolve 200 \cd{unknown} sem novo \cd{/sell}.
+\begin{lstlisting}
+{"ts": "2026-12-10T13:35:19.123Z", "svc": "imdtravel", "cid": "orfa-1796909703", "event": "venda.incerta.recuperada", "ms": 0}
+{"ts": "2026-12-10T13:35:20.048Z", "svc": "imdtravel", "cid": "orfa-1796909703", "event": "compra.repetida", "ms": 0, "estado": "UNCERTAIN"}
+\end{lstlisting}
+\end{frame}
+
+% ===================================================== Trechos de log 3
+\begin{frame}[fragile]{Trechos de log da \ft{} (3/3): bônus, disjuntor, admissão}
+\lstset{language={},numbers=none,frame=none,basicstyle=\ttfamily\tiny,
+  backgroundcolor=\color{gray!8},aboveskip=1pt,belowskip=5pt,breaklines=true}
+\scriptsize
+\textbf{M7 + M4 · bônus adiado, reagendado com recuo e creditado depois} (rodada 2). \cd{cmp101031-0005}: creditado na 4ª tentativa. \cd{cmp101031-0144}: escalonado na 5ª, creditado na 10ª, 51 s após o escalonamento. Escalonar não é desistir; antes de reenviar, o worker reconcilia por \cd{GET /points} (\cd{bonus\_worker.py:62--70}).
+\begin{lstlisting}
+{"ts": "2026-12-10T13:13:43.932Z", "svc": "imdtravel", "cid": "cmp101031-0005", "event": "bonus.adiado", "ms": 0, "tentativas": 1, "motivo": "conexao_recusada"}
+{"ts": "2026-12-10T13:14:27.746Z", "svc": "imdtravel", "cid": "cmp101031-0144", "event": "bonus.escalonado", "ms": 0, "tentativas": 5}
+{"ts": "2026-12-10T13:15:19.191Z", "svc": "imdtravel", "cid": "cmp101031-0144", "event": "bonus.creditado", "ms": 0, "tentativas": 10}
+\end{lstlisting}
+\textbf{M8 · sonda do disjuntor \cd{sell} fecha o circuito} (ciclo completo nos 4 alvos; contagens no frame anterior)
+\begin{lstlisting}
+{"ts": "2026-12-10T13:14:11.367Z", "svc": "imdtravel", "cid": "cmp101031-0144", "event": "disjuntor.meio_aberto", "ms": 0, "alvo": "sell"}
+{"ts": "2026-12-10T13:14:11.955Z", "svc": "imdtravel", "cid": "cmp101031-0144", "event": "disjuntor.fechou", "ms": 0, "alvo": "sell"}
+\end{lstlisting}
+\textbf{M9 · admissão recusa com 50 compras em andamento} (rajada complementar)
+\begin{lstlisting}
+{"ts": "2026-12-10T13:24:49.731Z", "svc": "imdtravel", "cid": "cmp102225-0050", "event": "admissao.recusou", "ms": 0, "em_andamento": 50}
+\end{lstlisting}
+\end{frame}
+
+% ===================================================== Consistências
+\begin{frame}{O que o log e o balanço confirmam juntos}
+\footnotesize
+\begin{itemize}
+\item \textbf{M4 (limite zero) + M5 + M6:} Omissões injetadas no \cd{/sell} = \cd{venda.incerta} = 200 \cd{unknown} = assentos sem venda: 24, 24 e 38. Nenhuma compra consumiu mais de um assento: assentos = 201 + \cd{unknown} (189 = 165 + 24; 229 = 205 + 24; 142 = 104 + 38).
+\item \textbf{M8 + M7:} \cd{disjuntor.recusou} do \cd{bonus} = \cd{bonus.adiado} por \cd{disjuntor\_aberto}: 29, 175, 85.
+\item \textbf{M8 no \cd{/sell}:} nas rodadas 1 e 3, os 503 coincidem com as recusas do disjuntor do \cd{/sell} (111 e 158); na rodada 2, 53 dos 71.
+\item \textbf{M7:} bônus creditados = vendas 201 (165, 205, 104), 0 duplicados, 0 créditos sem 201.
+\item \textbf{M8 volta sozinho:} \cd{flight} e \cd{convert} abriram e fecharam várias vezes em cada rodada.
+\item \textbf{M1:} p95 da \ft{} $\approx$ 2025 ms, compatível com \cd{SELL\_TIMEOUT\_MS} = 2000 nas vendas incertas.
+\end{itemize}
+\end{frame}
+
+% ===================================================== Complementares
+\begin{frame}[fragile]{Demonstrações complementares (fora da rodada unificada)}
+\footnotesize
+\begin{columns}[T]
+\column{.42\textwidth}
+\textbf{Rajada: controle de admissão (M9)}\\
+\scriptsize \cd{evidencias/comparacao/20261210-102225}, 150 compras, \cd{INTERVALO=0}\\[1mm]
+\begin{tabular}{@{}l rr@{}}
+\toprule
+Medida & \bs & \ft \\
+\midrule
+Concorrência máxima & 150 & 150 \\
+Concluídas (201) & 6 & 21 \\
+200 \cd{unknown} & 0 & 29 \\
+500 & 144 & 0 \\
+503 & 0 & 100 \\
+Acima de 5000 ms & 45 & 0 \\
+\bottomrule
+\end{tabular}\\[1mm]
+\cd{admissao.recusou} = 100: exatamente as requisições acima de \cd{MAX\_INFLIGHT} = 50.\\[2mm]
+\footnotesize\textbf{Orçamento de prazo (M1)}\\
+\scriptsize \cd{tests/parte2/p1-prazo.sh} $\to$ \cd{evidencias/p1-prazo.txt}: 6 casos (dependências pausadas e as 4 falhas), \cd{== PASSOU}, máximo 3047 ms $<$ 5000 ms, nenhum 500 nem \cd{000}.
+\column{.56\textwidth}
+\textbf{Recuperação de órfãs (M5)}\\
+\scriptsize \cd{evidencias/orfas.py}, saída em \cd{evidencias/orfas/20261210-103502}
+\begin{enumerate}
+\item \cd{FAULT\_SELL\_P=1}; compra \cd{orfa-1796909703} com o \cd{/sell} em voo; \cd{docker compose kill imdtravel}: cliente sem resposta (\cd{000}).
+\item \cd{docker compose start imdtravel}, mesmo volume SQLite: na subida, \cd{recuperar\_orfas()} converte \cd{SELLING} em \cd{UNCERTAIN}:
+\end{enumerate}
+\begin{lstlisting}[language={},numbers=none,basicstyle=\ttfamily\tiny]
+{"ts": "2026-12-10T13:35:19.123Z", "svc": "imdtravel", "cid": "orfa-1796909703", "event": "venda.incerta.recuperada", "ms": 0}
+\end{lstlisting}
+\begin{enumerate}\setcounter{enumi}{2}
+\item Repetição com o mesmo \cd{X-Correlation-Id}: 200 com \cd{outcome} \cd{unknown}, \cd{degraded} \cd{true} e \cd{degradations} = [\cd{sale-unconfirmed}], sem reenviar o \cd{/sell}.
+\item Balanço: 1 \cd{/sell} no AirlinesHub, 1 assento consumido (20 $\to$ 19), compra ausente de \cd{/sales}.
+\end{enumerate}
+\end{columns}
+\end{frame}
+
+% ===================================================== Ligação
+\begin{frame}{Cada diferença e o mecanismo que a explica}
+\scriptsize
+\centering
+\begin{tabular}{@{}p{4.6cm} c c p{5.4cm}@{}}
+\toprule
+Diferença (soma das 3 rodadas) & \bs & \ft & Mecanismo \\
+\midrule
+Compras acima do prazo & 124 & 0 & M1 (orçamento), M8 (aberto não espera) \\
+Respostas 500 & 539 & 0 & M6 (desfecho definido), M7 (bônus não derruba a compra) \\
+Vendas com taxa inválida & 29 & 0 & M2 (validação), M3 (cache só com dado válido) \\
+Créditos de bônus sem 201 & 13 & 0 & M2 recusa antes de vender; na \bs, taxa não numérica dá 500 \textbf{depois} do \cd{/sell} e do \cd{/bonus} \\
+Assentos sem venda registrada & 539 & 86 & M4 (\cd{/sell} sem repetição), M5, M6: os 86 são 200 \cd{unknown} declarados, sem bônus \\
+Bônus das vendas 201 & -- & 474 de 474 & M7 (fila persistente + reconciliação), sem duplicados \\
+Concluídas (201) & 361 & 474 & M3 (cache), M4 (2ª tentativa), M7 (bônus adiado) \\
+Recusas 503 & 0 & 340 & M8 (sobretudo \cd{/sell}), M1, M3 frio: recusa antes de vender \\
+Chamadas atingidas por Tempo / Omissão & 285 / 312 & 82 / 86 & M8: com o disjuntor aberto a chamada não chega à dependência \\
+Rajada: respostas 500 & 144 & 0 & M9 (100 recusas \cd{overloaded} na borda) \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+% ===================================================== Avaliação
+\begin{frame}{Avaliação}
+\scriptsize
+\begin{columns}[T]
+\column{.48\textwidth}
+\textbf{O que melhorou}
+\begin{itemize}
+\item P1: 0 compras acima de 5 s (\bs: 124); máximo 3184 ms nas rodadas e 3047 ms no \cd{p1-prazo.sh}.
+\item P2: 0 vendas com taxa inválida (\bs: 29).
+\item P3/P4: nenhum 500; os assentos das compras 200 \cd{unknown} (24, 24, 38) foram consumidos sem venda em \cd{/sales} e sem bônus, e a resposta declarou a incerteza.
+\item P5: 100\% das vendas 201 receberam bônus, sem duplicidade.
+\item P7: disjuntores abriram e fecharam sozinhos nos 4 alvos; rajada sem 500.
+\end{itemize}
+\column{.5\textwidth}
+\textbf{O que não melhorou como esperado, e por quê}
+\begin{itemize}
+\item Rodada 3: 104 vendas contra 97 na \bs, margem menor que nas rodadas 1 e 2, por 158 recusas 503 do disjuntor do \cd{/sell}. Limiar 2 e 10 s aberto contra janelas de Omissão de 4 s: custo real de disponibilidade, aceito para não vender às cegas.
+\item Com $p$ e TTL idênticos, a \ft{} sofreu menos Tempo e Omissão porque o disjuntor barra a chamada na borda: o ganho vem em parte de \textbf{evitar} a falha.
+\item \cd{bonus.adiado} alto na rodada 2 (697): o worker segue tentando sem passar pelo disjuntor (M7).
+\item Cache frio após reinício ainda gera 503 (M3).
+\end{itemize}
+\end{columns}
+\vspace{1mm}
+\textbf{Achado na \bs:} com taxa não numérica (\cd{abc}, \cd{5,50}), o 500 (\cd{decimal.ConversionSyntax}) sai \textbf{depois} de vender o assento no \cd{/sell} e creditar o bônus no \cd{/bonus}, ao contrário do que o \cd{FALHAS.md} afirma (``500 antes de vender'').
+\end{frame}
+
+% ===================================================== Ordem
+\begin{frame}{Ordem em que os mecanismos agem em \cd{POST /buyTicket}}
+\scriptsize
+\begin{columns}[T]
+\column{.5\textwidth}
+\begin{enumerate}
+\item \cd{before\_request}: \cd{X-Correlation-Id}, \cd{g.inicio\_s}, \cd{requisicao.recebida}.
+\item \textbf{M9} admissão, antes de ler o JSON (\cd{rotas.py:48}).
+\item Validação do corpo: 400.
+\item \textbf{M1} \cd{Prazo(4500)} em \cd{comprar()} (\cd{compra.py:91}).
+\item \textbf{M5} busca pela chave: devolve a resposta guardada.
+\item \cd{GET /flight}: \textbf{M8} $\to$ \textbf{M1} timeout $\to$ \textbf{M2} $\to$ \textbf{M3} cache.
+\end{enumerate}
+\column{.48\textwidth}
+\begin{enumerate}\setcounter{enumi}{6}
+\item \cd{GET /convert}: \textbf{M4} até 2 tentativas, \textbf{M8}, \textbf{M1}, \textbf{M2}, \textbf{M3}; valor em BRL validado.
+\item Portão: \textbf{M1} \cd{cabe(1000)}, \textbf{M8} \cd{sell}, \textbf{M7} fila cheia, \textbf{M5} \cd{SELLING}.
+\item \cd{POST /sell}: \textbf{M8}, \textbf{M4} (0), \textbf{M5} \cd{SOLD}/\cd{UNCERTAIN}, \textbf{M6} 201/200/503.
+\item \cd{POST /bonus}: na hora ($\le$ 800 ms) ou \textbf{M7} fila + \cd{bonus-deferred}.
+\item \textbf{M6} resposta: \cd{Retry-After} nos 503, \cd{resposta.enviada}; libera a vaga (\textbf{M9}).
+\end{enumerate}
+\end{columns}
+\end{frame}
+
+\end{document}
