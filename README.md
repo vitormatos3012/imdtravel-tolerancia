@@ -26,7 +26,7 @@ Projeto da disciplina DIM0534 (Tópicos Especiais em Engenharia de Software IV, 
 
 | Slides | Conteúdo |
 |---|---|
-| 1–3 | Objetivo, os nove mecanismos (M1–M9) com os padrões do catálogo de HANMER e as propriedades P1–P7, e o caminho de uma compra |
+| 1–3 | Capa, os nove mecanismos (M1–M9) com os padrões do catálogo de HANMER e as propriedades P1–P7, e o caminho de uma compra |
 | 4–20 | Cada mecanismo, em dois slides: funcionamento e parâmetros; código e limitações |
 | 21 | Procedimento da comparação e execução real de `python3 evidencias/comparar.py` com as duas versões |
 | 22–24 | Tabela de comparação das três rodadas oficiais e falhas efetivamente injetadas |
@@ -77,7 +77,7 @@ O que o script faz:
 4. Liga as quatro falhas ao mesmo tempo, com os mesmos valores nas duas versões, dispara as 300 compras (uma a cada 0,2 s), espera 90 s para o Fidelity voltar e os bônus pendentes serem creditados, e lê o estoque dos 21 pares (voo, dia).
 5. Coleta `/sales`, `/points`, o estoque e os logs JSON, e imprime a tabela comparativa, seguida das falhas injetadas, dos parâmetros e da máquina.
 
-As saídas ficam em `evidencias/comparacao/<AAAAMMDD-HHMMSS>/` (o script imprime o caminho na última linha). A versão tolerante responde 404 em `GET /status`; por isso as evidências vêm dos logs estruturados (`log-imdtravel.jsonl`), de `/sales`, de `/points` e do estoque.
+As saídas ficam em `evidencias/comparacao/<AAAAMMDD-HHMMSS>/` (o script imprime o caminho na última linha). As duas versões respondem 404 em `GET /status`; por isso as evidências vêm dos logs estruturados (`log-imdtravel.jsonl`), de `/sales`, de `/points` e do estoque.
 
 **Demonstrações complementares** (slide 30):
 
@@ -118,7 +118,7 @@ Para a FAULT-TOLERANT, na raiz do repositório: `docker compose up -d --build --
 | Omissão, `POST /sell` (AirlinesHub) | `FAULT_SELL_P=0.02`, `FAULT_SELL_TTL_SEC=4` |
 | Resposta, `GET /convert` (Exchange) | `FAULT_CONVERT_P=0.1`, `FAULT_CONVERT_TTL_SEC=0` |
 | Crash, `POST /bonus` (Fidelity) | `FAULT_BONUS_P=0.04`, `FAULT_BONUS_TTL_SEC=4` |
-| Volume e catálogo | `COMPRAS=300`, `INTERVALO=0.2`, `CATALOG_SEATS=100` |
+| Volume e catálogo | `COMPRAS=300`, `INTERVALO=0.2` (carga fixa; a concorrência máxima observada é resultado, não parâmetro), `CATALOG_SEATS=100` |
 | Espera e prazos | `ESPERA_S=90`, `CLIENTE_TIMEOUT_S=120.0`, prazo da compra 5000 ms |
 | Imagens das dependências | `IMAGE_TAG=parte2` nas duas versões |
 | Commits | BASELINE `485d086`, FAULT-TOLERANT `cca2c4e` |
@@ -181,11 +181,11 @@ As quatro falhas ocorreram várias vezes nas duas versões. A versão tolerante 
 | Bônus devidos / creditados | 184 / 186 | 73 / 73 |
 | Créditos sem 201 | 2 | 0 |
 
-Nesta execução a versão tolerante concluiu menos vendas que a BASELINE (73 contra 184): 181 compras foram recusadas com 503, antes de vender, e o sorteio levou mais Omissão para ela (46 contra 30). Nas três rodadas oficiais ocorreu o contrário. Em todas as execuções, a versão tolerante teve zero respostas 500, zero compras acima de 5000 ms e zero vendas com taxa inválida.
+Nesta execução a versão tolerante concluiu menos vendas que a BASELINE (73 contra 184): 181 compras foram recusadas com 503, antes de vender, e o sorteio levou mais Omissão para ela (46 contra 30). Nas três rodadas oficiais ocorreu o contrário. Nas três rodadas oficiais e na execução exibida no slide 21, a versão tolerante teve zero respostas 500, zero compras acima de 5000 ms e zero vendas com taxa inválida.
 
 ### 4.3 Demonstrações complementares (slide 30)
 
-- **Rajada** (`evidencias/comparacao/20261210-102225`, `INTERVALO=0`, `COMPRAS=150`): concorrência máxima 150 nas duas versões. BASELINE: 6 respostas 201, 144 respostas 500, 45 compras acima de 5000 ms. FAULT-TOLERANT: 21 respostas 201, 29 respostas 200 `unknown`, 100 respostas 503, nenhum 500 e nenhuma compra acima do prazo. O log registra `admissao.recusou` 100 vezes, as requisições acima de `MAX_INFLIGHT = 50`.
+- **Rajada** (`evidencias/comparacao/20261210-102225`, `INTERVALO=0`, `COMPRAS=150`): concorrência máxima 150 nas duas versões. BASELINE: 6 respostas 201, 144 respostas 500, 45 compras acima de 5000 ms. FAULT-TOLERANT: 21 respostas 201, 29 respostas 200 `unknown`, 100 respostas 503, nenhum 500 e nenhuma compra acima do prazo. O log registra `admissao.recusou` 100 vezes, as requisições acima de `MAX_INFLIGHT = 50`. Aviso no `resumo.md` dessa pasta: a rodada se marca como `ESTA RODADA NAO VALE` porque a falha `Tempo /flight` não foi sorteada na versão tolerante (100 das 150 requisições foram recusadas na admissão com `MAX_INFLIGHT = 50` e as 50 restantes não atingiram `FAULT_FLIGHT_P=0.02`).
 - **Recuperação de órfãs** (`evidencias/orfas/20261210-103502`, compra `orfa-1796909703`):
   1. Com `FAULT_SELL_P=1`, o container `imdtravel` é derrubado (`docker compose kill imdtravel`) com a venda em voo; o cliente fica sem resposta (`000`).
   2. Com `docker compose start imdtravel` e o mesmo volume SQLite, `recuperar_orfas()` emite `venda.incerta.recuperada`.
@@ -202,12 +202,12 @@ Nesta execução a versão tolerante concluiu menos vendas que a BASELINE (73 co
 | M3 Caches com idade máxima | Data Reset (41), Marked Data (56) | Tempo, Resposta | P6, P2 | `imdtravel/app/caches.py:26-38` |
 | M4 Retentativa limitada | Limit Retries (35) | Resposta, Omissão, Crash | P3, P5, P6 | `imdtravel/app/compra.py:137-151` |
 | M5 Idempotência e estado em SQLite | Checkpoint (37), What to Save (38), Remote Storage (39) | Omissão, queda do processo | P3, P4 | `imdtravel/app/estado.py:182-196` |
-| M6 Resposta honesta | Marked Data (56), Final Handling (50), Error Handler (30) | todas | P4 | `imdtravel/app/compra.py:301-315` |
-| M7 Bônus assíncrono e vigilância | 13, Deferrable Work (43), Queue for Resources (46), 37–39, Protective Automatic Controls (48), Watchdog (18), Restart (31) | Crash | P5 | `imdtravel/app/bonus_worker.py:67-81`, `docker-compose.yml:64` |
-| M8 Disjuntor por dependência | Leaky Bucket Counter (27), Riding Over Transients (26), Realistic Threshold (19), Quarantine (28), Reassess Overload Decision (44) | todas, quando persistentes | P7, P1, P6 | `imdtravel/app/disjuntor.py:83-96` |
-| M9 Controle de admissão | Protective Automatic Controls (48), Shed Load (49), Queue for Resources (46) | sobrecarga | P7, P1 | `imdtravel/app/admissao.py:9-28` (`MAX_INFLIGHT = 50`: `config.py:172`, `docker-compose.yml:94`) |
+| M6 Resposta honesta | Marked Data (56), Final Handling (50), Error Handler (30) | todas | P4 | `imdtravel/app/compra.py:301-310` |
+| M7 Bônus assíncrono e vigilância | 13, Deferrable Work (43), Queue for Resources (46), 37–39, Protective Automatic Controls (48), Watchdog (18), Restart (31) | Crash | P5 | `imdtravel/app/bonus_worker.py:67-78`, `docker-compose.yml:64` |
+| M8 Disjuntor por dependência | Leaky Bucket Counter (27), Riding Over Transients (26), Realistic Threshold (19), Quarantine (28), Reassess Overload Decision (44) | todas, quando persistentes | P7, P1, P6 | `imdtravel/app/disjuntor.py:83-95` |
+| M9 Controle de admissão | Protective Automatic Controls (48), Shed Load (49), Queue for Resources (46) | sobrecarga | P7, P1 | `imdtravel/app/admissao.py:9-27` (`MAX_INFLIGHT = 50`: `imdtravel/app/config.py:172`, `docker-compose.yml:94`) |
 
-Ordem em que agem numa compra: admissão (M9), prazo (M1), idempotência (M5), `GET /flight` e `GET /convert` com disjuntor, validação e cache (M8, M2, M3, M4), portão antes da venda, `POST /sell` sem repetição (M4, M5, M6), `POST /bonus` na hora ou na fila (M7) e a resposta honesta (M6).
+Ordem em que agem numa compra: leitura e validação do JSON da requisição, admissão (M9), prazo (M1), idempotência (M5), `GET /flight` e `GET /convert` com disjuntor, validação e cache (M8, M2, M3, M4), portão antes da venda, `POST /sell` sem repetição (M4, M5, M6), `POST /bonus` na hora ou na fila (M7) e a resposta honesta (M6).
 
 ## 6. Evidência de cada mecanismo em ação
 
@@ -247,24 +247,24 @@ Somando as três rodadas oficiais (BASELINE / FAULT-TOLERANT):
 | Diferença | BASELINE | FAULT-TOLERANT | Mecanismo |
 |---|---|---|---|
 | Compras acima do prazo | 124 | 0 | M1 (orçamento), M8 (aberto não espera) |
-| Respostas 500 | 539 | 0 | M6 (desfecho definido), M7 (bônus não derruba a compra) |
+| Respostas 500 | 539 | 0 | M2 (`ConversionSyntax` barrado na fronteira), M6 (desfecho definido), M7 (bônus não derruba a compra) |
 | Vendas com taxa inválida | 29 | 0 | M2 (validação), M3 (cache só com dado válido) |
 | Créditos de bônus sem 201 | 13 | 0 | M2 recusa antes de vender; na BASELINE, taxa não numérica dá 500 depois do `/sell` e do `/bonus` |
-| Assentos sem venda registrada | 539 | 86 | M4 (`/sell` sem repetição), M5, M6: os 86 são 200 `unknown` declarados |
+| Assentos sem venda registrada | 539 | 86 | M4 (`/sell` sem repetição), M5, M6 e M7 (na BASELINE, parte dos 500 ocorre em `/bonus` após `/sell`); os 86 são 200 `unknown` declarados |
 | Bônus das vendas 201 | — | 474 de 474 | M7 (fila persistente e reconciliação por `/points`), sem duplicados |
 | Concluídas (201) | 361 | 474 | M3 (cache), M4 (2ª tentativa), M7 (bônus adiado) |
 | Recusas 503 | 0 | 340 | M8 (sobretudo `/sell`), M1, M3 com cache frio: recusa antes de vender |
 | Chamadas atingidas por Tempo / Omissão | 285 / 312 | 82 / 86 | M8: com o disjuntor aberto a chamada não chega à dependência |
-| Rajada: respostas 500 | 144 | 0 | M9 (100 recusas `overloaded` na borda) |
+| Rajada (complementar): respostas 500 | 144 | 0 | M9 (100 recusas `overloaded` na borda) |
 
-Achado na BASELINE: quando o Exchange retorna taxa não numérica (`abc`, `5,50`), o HTTP 500 (`decimal.ConversionSyntax`) ocorre depois de o assento já ter sido vendido no `/sell` e o bônus creditado no `/bonus`. Isso contraria o `FALHAS.md`, que afirmava "500 antes de vender".
+Achado na BASELINE: quando o Exchange retorna taxa não numérica (`abc`, `5,50`), o HTTP 500 (`decimal.ConversionSyntax`) ocorre depois de o assento já ter sido vendido no `/sell` e o bônus creditado no `/bonus`. Isso contraria a expectativa de que a taxa não numérica produzisse HTTP 500 antes de vender.
 
 ## 8. Limitações declaradas
 
 - **O `BonusWorker` não passa pelo disjuntor:** com o disjuntor `bonus` aberto, ele continua tentando consultar `/points` e creditar `/bonus` no seu próprio ritmo.
 - **4xx em `/bonus` é reagendado sem fim:** o worker registra `bonus.rejeitado` e deixa o item pendente na fila.
 - **O `Prazo` começa em `comprar()`**, e não na chegada da requisição: o que se gasta antes disso só fica coberto pela margem de 500 ms.
-- **Watchdog:** o `/health` reinicia a thread do worker se ela morreu, mas o IMDTravel não tem `healthcheck`, e `restart: unless-stopped` só age quando o processo termina. Um worker morto não reinicia o container.
+- **Watchdog:** o `healthcheck` do compose chama `/health` a cada 5 s e, se a thread do worker morreu, o `/health` a reinicia. Mas um worker que não volte (`bonus_worker_dead`, 503) não reinicia o container: `restart: unless-stopped` só age quando o processo termina, e o estado `unhealthy` não dispara reinício.
 - **Caches e disjuntores ficam em memória:** depois de um reinício, o cache começa frio, e a compra recebe um 503 honesto.
 - **A sonda do disjuntor do `/sell` é uma compra real,** que pode consumir um assento.
 - **Sem `X-Correlation-Id`,** a requisição recebe um id novo e não é idempotente.
