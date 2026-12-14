@@ -580,7 +580,7 @@ Variável & Valor & Justificativa \\
 \begin{columns}[T]
 \column{.5\textwidth}
 \begin{itemize}
-\item \textbf{Detecta:} depois de ler e validar o JSON (\cd{rotas.py:80--82}), um contador de compras em andamento, protegido por \cd{Lock}, é comparado ao limite. O \cd{finally} que libera a vaga está em \cd{rotas.py:91--92}.
+\item \textbf{Detecta:} depois de ler e validar o JSON (\cd{rotas.py:80--82}), um contador de compras em andamento, protegido por \cd{Lock}, é comparado ao limite.
 \item \textbf{Age:} sem vaga, recusa na hora, sem fila e sem espera: \cd{admissao.recusou} e 503 \cd{overloaded} com \cd{Retry-After}.
 \item \textbf{Volta:} \cd{finally: ADMISSAO.sair()} decrementa o contador (\cd{rotas.py:91--92}).
 \end{itemize}
